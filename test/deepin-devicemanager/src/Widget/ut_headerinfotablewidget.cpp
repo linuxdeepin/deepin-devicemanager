@@ -20,25 +20,26 @@
  *
  * 分支清单（来源：MCP get_code_snippet，headerinfotablewidget.cpp 26-125 行）：
  *   updateData:
- *   B1: wnd = DApplication::activeWindow() 为空 → cg = Inactive
+ *   B1: （已移除）颜色不再在 updateData 中烤入 item，取色逻辑移至
+ *       HeaderInfoDelegate 绘制时实时获取（BUG-384733）
  *   B2: for 循环逐行建 item（0 次 / 1 次 / N 次）
- *   B3: i % 2 == 0 → colorEven，否则 colorOdd（背景交替）
+ *   B3: item 不携带 BackgroundRole（交替背景由委托绘制时实时取色）
  *   B4: nRow > 0 → setFixedHeight(ROW_HEIGHT*nRow+2)，否则 setFixedHeight(0)
  *   paintEvent:
  *   B5: wnd 非空 → cg = Active
  *   用例映射：
  *   - updateData_EmptyList_ClearsOldRowsAndZeroHeight      → B2(0次)+B4(else)
- *   - updateData_SingleRow_ItemsFlagsAndHeightCorrect      → B2(1次)+B3(偶)+B4(then)
+ *   - updateData_SingleRow_ItemsFlagsAndHeightCorrect      → B2(1次)+B4(then)
  *   - updateData_FourRows_TextsInOrderAndHeightScales      → B2(N次)
- *   - updateData_OddRowCount_BackgroundAlternatesEvenOdd   → B3(偶+奇)
+ *   - updateData_MultiRows_NoBakedBackgrounds              → B3（BUG-384733 回归保护）
  *   - updateData_RepeatedCall_StaleRowsCleared             → B2+B4
  *   - paintEvent_ActiveWindowStubbed_StatePreserved        → B5
  *   - paintEvent_NoActiveWindow_StatePreserved             → B1
  * 打桩策略（外部依赖全部 stub，不依赖真实窗口环境）：
  *   - QApplication::activeWindow（静态继承成员）→ static_cast 消歧后 set_lamda，
  *     控制 Active/Inactive 分支，不依赖窗口管理器状态；
- *   - DPaletteHelper/DFontSizeManager 为 DTK 进程内服务，offscreen 下可正常工作，
- *     背景色断言用同一 DPaletteHelper 取色镜像源码逻辑，主题无关。
+ *   - DPaletteHelper/DFontSizeManager 为 DTK 进程内服务，offscreen 下可正常工作；
+ *   - 背景色由 HeaderInfoDelegate 绘制时实时取色，见 ut_headerinfotabledelegate.cpp。
  */
 
 #include "headerinfotablewidget.h"
@@ -172,28 +173,24 @@ TEST_F(UT_HeaderInfoTableWidget, updateData_FourRows_TextsInOrderAndHeightScales
     EXPECT_EQ(ROW_HEIGHT * 4 + 2, m_widget->height());
 }
 
-// updateData 奇数行数：偶/奇行背景在 colorEven/colorOdd 间交替（B3）
-TEST_F(UT_HeaderInfoTableWidget, updateData_OddRowCount_BackgroundAlternatesEvenOdd)
+// updateData 多行：背景色不烤入 item（B3）——交替背景由 HeaderInfoDelegate
+// 绘制时实时取色，主题切换后无需重新加载数据即可生效（BUG-384733 回归保护）
+TEST_F(UT_HeaderInfoTableWidget, updateData_MultiRows_NoBakedBackgrounds)
 {
-    // Arrange：3 行数据；窗口打桩为空 → 走 Inactive 分支（B1），取色可镜像
-    stub.set_lamda(static_cast<QWidget *(*)()>(&QApplication::activeWindow),
-                   []() -> QWidget * { return nullptr; });
-    const auto palette = Dtk::Widget::DPaletteHelper::instance()->palette(m_widget);
-    const QColor colorEven = palette.color(Dtk::Gui::DPalette::Inactive, Dtk::Gui::DPalette::Base);
-    const QColor colorOdd = palette.color(Dtk::Gui::DPalette::Inactive, Dtk::Gui::DPalette::ItemBackground);
-    ASSERT_NE(colorEven, colorOdd);
+    // Arrange：3 行数据
+    const auto data = makeData(3);
 
     // Act
-    m_widget->updateData(makeData(3));
+    m_widget->updateData(data);
 
-    // Assert：第 0/2 行（偶）背景同色，第 1 行（奇）为另一色
-    const QBrush bg0 = m_widget->item(0, 0)->background();
-    const QBrush bg1 = m_widget->item(1, 0)->background();
-    const QBrush bg2 = m_widget->item(2, 0)->background();
-    EXPECT_EQ(QBrush(colorEven), bg0);
-    EXPECT_EQ(QBrush(colorOdd), bg1);
-    EXPECT_EQ(QBrush(colorEven), bg2);
-    EXPECT_NE(bg0, bg1);
+    // Assert：所有 item 不携带 BackgroundRole（Qt::NoBrush），
+    // 避免颜色固定在数据里导致主题切换后仍显示旧主题颜色
+    for (int i = 0; i < 3; ++i) {
+        ASSERT_NE(nullptr, m_widget->item(i, 0));
+        ASSERT_NE(nullptr, m_widget->item(i, 1));
+        EXPECT_EQ(Qt::NoBrush, m_widget->item(i, 0)->background().style());
+        EXPECT_EQ(Qt::NoBrush, m_widget->item(i, 1)->background().style());
+    }
 }
 
 // updateData 重复调用：3 行 → 1 行，旧行被清空不残留（B2 + B4 回归）

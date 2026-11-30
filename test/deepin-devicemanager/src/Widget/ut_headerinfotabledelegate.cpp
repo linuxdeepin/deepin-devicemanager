@@ -2,13 +2,13 @@
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 
-// 覆盖 HeaderInfoDelegate::paint 的活动/非活动调色板与选中/普通四种组合。
+// 覆盖 HeaderInfoDelegate::paint 的活动/非活动调色板、选中/普通及交替背景五种组合。
 //
 // 用例计数声明表：
 //
 // | method | level | factors | min | actual |
 // | --- | --- | --- | --- | --- |
-// | HeaderInfoDelegate::paint | low | B1(活动窗口),B2(State_Selected) | 4 | 4 |
+// | HeaderInfoDelegate::paint | low | B1(活动窗口),B2(State_Selected),B3(交替背景) | 4 | 5 |
 //
 // 通过 stub DPaletteHelper::palette 注入可控调色板、stub DApplication::activeWindow
 // 控制活动窗口、stub QStyledItemDelegate::paint 捕获委托最终使用的调色板颜色，
@@ -147,6 +147,34 @@ protected:
 };
 
 }  // namespace
+
+// ---- paint: 交替背景实时取色（BUG-384733） -------------------------------
+// 偶数行取 Base、奇数行取 ItemBackground，均在绘制时从调色板实时获取，
+// 主题切换后无需重新加载数据即可立即生效
+TEST_F(HeaderInfoDelegateTest, Paint_AlternatingBackground_UsesFreshPaletteColors)
+{
+    // Arrange: 注入可区分的 Base/ItemBackground 颜色，并准备两行数据
+    crafted_palette.setColor(DPalette::Active, DPalette::Base, QColor(Qt::green));
+    crafted_palette.setColor(DPalette::Active, DPalette::ItemBackground, QColor(Qt::yellow));
+    model->setItem(1, 0, new QStandardItem(QStringLiteral("row1")));
+
+    QStyleOptionViewItem option;
+    option.widget = active_wnd;
+    option.rect = QRect(0, 0, 80, 24);
+
+    // Act: 依次绘制偶数行（row 0）与奇数行（row 1）
+    delegate->paint(painter, option, model->index(0, 0));
+    const QColor evenColor = image.pixelColor(1, 1);
+
+    image.fill(Qt::white);
+    delegate->paint(painter, option, model->index(1, 0));
+    const QColor oddColor = image.pixelColor(1, 1);
+
+    // Assert: 偶行取 Base、奇行取 ItemBackground，且两色交替不同
+    EXPECT_EQ(QColor(Qt::green), evenColor);
+    EXPECT_EQ(QColor(Qt::yellow), oddColor);
+    EXPECT_NE(evenColor, oddColor);
+}
 
 // ---- paint: 选中 + 有活动窗口（B1=true, B2=true） ---------------------------
 TEST_F(HeaderInfoDelegateTest, Paint_SelectedWithActiveWindow_UsesActiveHighlightColor)
