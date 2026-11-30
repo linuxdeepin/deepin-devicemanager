@@ -7,6 +7,7 @@
 #include "MacroDefinition.h"
 
 #include <DApplication>
+#include <DGuiApplicationHelper>
 #include <DPaletteHelper>
 
 #include <QHeaderView>
@@ -29,20 +30,14 @@ void HeaderInfoTableWidget::updateData(const QList<QPair<QString, QString>> &dat
     int nRow = data.size();
     setRowCount(nRow);
 
-    QWidget *wnd = DApplication::activeWindow();
-    DPalette::ColorGroup cg = wnd ? DPalette::Active : DPalette::Inactive;
-    auto palette = DPaletteHelper::instance()->palette(this);
-    QColor colorEven = palette.color(cg, DPalette::Base);
-    QColor colorOdd = palette.color(cg, DPalette::ItemBackground);
-
+    // 注意：不要把主题颜色 setBackground 烤进 item（BUG-384733）。
+    // 交替背景色由 HeaderInfoDelegate 在绘制时实时取色，主题切换后立即生效。
     for (int i = 0; i < nRow; ++i) {
         QTableWidgetItem *itemFirst = new QTableWidgetItem(data[i].first);
         itemFirst->setFlags(itemFirst->flags() & ~Qt::ItemIsSelectable);
-        itemFirst->setBackground(i % 2 == 0 ? colorEven : colorOdd);
         setItem(i, 0, itemFirst);
         QTableWidgetItem *itemSecond = new QTableWidgetItem(data[i].second);
         itemSecond->setFlags(itemSecond->flags() & ~Qt::ItemIsSelectable);
-        itemSecond->setBackground(i % 2 == 0 ? colorEven : colorOdd);
         setItem(i, 1, itemSecond);
     }
 
@@ -78,6 +73,10 @@ void HeaderInfoTableWidget::initUI()
     this->horizontalHeader()->setDefaultSectionSize(180);
     this->setAttribute(Qt::WA_TranslucentBackground);
     this->setWindowFlags(Qt::FramelessWindowHint);
+
+    // 主题切换时触发重绘，保证委托绘制时实时取色的背景/边框立即刷新
+    connect(DGuiApplicationHelper::instance(), &DGuiApplicationHelper::themeTypeChanged,
+            this, [this]() { update(); });
 }
 
 void HeaderInfoTableWidget::paintEvent(QPaintEvent *event)
