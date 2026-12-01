@@ -43,7 +43,17 @@ mkdir -p report
 test_exit_code=0
 
 # 重置历史覆盖率计数,避免多轮运行累加污染统计
-lcov --directory "${build_path}" --zerocounters >/dev/null 2>&1 || true
+# CI 镜像 lcov 为 2.x：对 gcov 计数器与源码不一致（inconsistent/mismatch）
+# 直接报错中断，任一阶段失败都会导致覆盖率无法产出。
+# 因此每一步 lcov/genhtml 都需要带上 --ignore-errors
+# （lcov 1.x 不支持 --ignore-errors，保持原行为）。
+LCOV_MAJOR=$(lcov --version 2>/dev/null | grep -oE '[0-9]+(\.[0-9]+)+' | head -1 | cut -d. -f1)
+LCOV_IGN=""
+if [ "${LCOV_MAJOR:-0}" -ge 2 ]; then
+    LCOV_IGN="--ignore-errors inconsistent,mismatch"
+fi
+
+lcov $LCOV_IGN --directory "${build_path}" --zerocounters >/dev/null 2>&1 || true
 
 # 生成asan日志和ut测试xml结果
 # NOTE: 不使用 set -e: 覆盖率采集各步骤失败只应降级(缺覆盖率数据),
@@ -113,19 +123,19 @@ fi
 workdir="${build_path}"
 
 #统计代码覆盖率并生成html报告 (各步骤失败仅降级,不中断)
-lcov -d "${workdir}" -c -o ./coverage.info || true
+lcov $LCOV_IGN -d "${workdir}" -c -o ./coverage.info || true
 
-lcov --extract ./coverage.info '*/src/*' -o ./coverage.info || true
+lcov $LCOV_IGN --extract ./coverage.info '*/src/*' -o ./coverage.info || true
 
 # 测试代码已外移至顶层 test/（原为各子项目 tests/），过滤模式同步调整，
 # 避免测试源码自身(位于 test/*/src/)被计入项目覆盖率
-lcov --remove ./coverage.info '*/test/*' -o ./coverage.info || true
+lcov $LCOV_IGN --remove ./coverage.info '*/test/*' -o ./coverage.info || true
 
 # 排除第三方 vendored 代码（QtXlsxWriter/docx），其路径中的 /src/ 会被上面的
 # extract 模式误匹配，导致项目自身覆盖率被拉低
-lcov --remove ./coverage.info '*/3rdparty/*' -o ./coverage.info || true
+lcov $LCOV_IGN --remove ./coverage.info '*/3rdparty/*' -o ./coverage.info || true
 
-genhtml -o ./html ./coverage.info || true
+genhtml $LCOV_IGN -o ./html ./coverage.info || true
 
 mv ./html/index.html ./html/cov_deepin-devicemanager.html 2>/dev/null || true
 
