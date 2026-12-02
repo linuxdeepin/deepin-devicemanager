@@ -11,7 +11,7 @@
     <message>
         <location filename="../src/Widget/BtnLabel.cpp" line="44"/>
         <source>Feedback</source>
-        <translation type="unfinished"></translation>
+        <translation>پىكىر بېرىش</translation>
     </message>
     <message>
         <location filename="../src/Widget/BtnLabel.cpp" line="56"/>
@@ -33,17 +33,17 @@
     <message>
         <location filename="../src/Tool/commontools.cpp" line="101"/>
         <source>EC_NOTIFY_NETWORK</source>
-        <translation type="unfinished"></translation>
+        <translation>EC_NOTIFY_NETWORK</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="102"/>
         <source>EC_REINSTALL</source>
-        <translation type="unfinished"></translation>
+        <translation>EC_REINSTALL</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="103"/>
         <source>EC_6</source>
-        <translation type="unfinished"></translation>
+        <translation>EC_6</translation>
     </message>
 </context>
 <context>
@@ -115,7 +115,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="971"/>
         <source>Alias</source>
-        <translation type="unfinished"></translation>
+        <translation>باشقا نام</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="972"/>
@@ -261,7 +261,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1000"/>
         <source>Clock</source>
-        <translation type="unfinished"></translation>
+        <translation>ۋاقىت چاستوتىسى</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1001"/>
@@ -721,7 +721,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1092"/>
         <source>KernelModeDriver</source>
-        <translation type="unfinished"></translation>
+        <translation>يادرو ھالىتىدىكى قوزغاتقۇچ</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1093"/>
@@ -852,7 +852,7 @@
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1118"/>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1244"/>
         <source>Max Frequency</source>
-        <translation type="unfinished"></translation>
+        <translation>ئەڭ يۇقىرى چاستوتا</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1119"/>
@@ -1140,7 +1140,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1177"/>
         <source>Product Date</source>
-        <translation type="unfinished"></translation>
+        <translation>مەھسۇلات چېسلاسى</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1178"/>
@@ -1165,7 +1165,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1182"/>
         <source>Refresh Rate</source>
-        <translation type="unfinished"></translation>
+        <translation>يېڭىلاش چاستوتىسى</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1183"/>
@@ -1180,7 +1180,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1185"/>
         <source>Revision</source>
-        <translation type="unfinished"></translation>
+        <translation>تۈزىتىلگەن نۇسخىسى</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1186"/>
@@ -1331,7 +1331,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1215"/>
         <source>SysFS_Path</source>
-        <translation type="unfinished"></translation>
+        <translation>SysFS يولى</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1216"/>
@@ -1346,7 +1346,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1218"/>
         <source>temperature</source>
-        <translation type="unfinished"></translation>
+        <translation>تېمپېراتۇرا</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1219"/>
@@ -1453,7 +1453,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1239"/>
         <source>Width</source>
-        <translation type="unfinished"></translation>
+        <translation>كەڭلىكى</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1240"/>
@@ -1468,7 +1468,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1243"/>
         <source>Frequency</source>
-        <translation type="unfinished"></translation>
+        <translation>چاستوتا</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1248"/>
@@ -2509,12 +2509,12 @@
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="400"/>
         <source>Hardware</source>
-        <translation type="unfinished"></translation>
+        <translation>قاتتىق دېتال</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="400"/>
         <source>Drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>قوزغاتقۇچ</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="552"/>
@@ -2567,13 +2567,13 @@
         <location filename="../src/Page/PageDriverBackupInfo.cpp" line="93"/>
         <location filename="../src/Page/PageDriverBackupInfo.cpp" line="104"/>
         <source>Current Version</source>
-        <translation type="unfinished"></translation>
+        <translation>نۆۋەتتىكى نەشرى</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverBackupInfo.cpp" line="93"/>
         <location filename="../src/Page/PageDriverBackupInfo.cpp" line="104"/>
         <source>Driver Platform Version</source>
-        <translation type="unfinished"></translation>
+        <translation>قوزغاتقۇچ سۇپىسى نەشرى</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverBackupInfo.cpp" line="94"/>
@@ -2583,17 +2583,17 @@
     <message>
         <location filename="../src/Page/PageDriverBackupInfo.cpp" line="94"/>
         <source>Action</source>
-        <translation type="unfinished"></translation>
+        <translation>مەشغۇلات</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverBackupInfo.cpp" line="179"/>
         <source>Backupable Drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>زاپاسلىغىلى بولىدىغان قوزغاتقۇچ</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverBackupInfo.cpp" line="180"/>
         <source>Backed up Drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>زاپاسلانغان قوزغاتقۇچ</translation>
     </message>
 </context>
 <context>
@@ -2746,7 +2746,7 @@
     <message>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="114"/>
         <source>Version Available</source>
-        <translation type="unfinished"></translation>
+        <translation>قاچىلىغىلى بولىدىغان نەشرى</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="115"/>
@@ -2764,32 +2764,32 @@
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="117"/>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="130"/>
         <source>Action</source>
-        <translation type="unfinished"></translation>
+        <translation>مەشغۇلات</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="127"/>
         <source>New Version</source>
-        <translation type="unfinished"></translation>
+        <translation>يېڭىلىغىلى بولىدىغان نەشرى</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="139"/>
         <source>Current Version</source>
-        <translation type="unfinished"></translation>
+        <translation>نۆۋەتتىكى نەشرى</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="223"/>
         <source>Missing drivers (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>قاچىلىغىلى بولىدىغان قوزغاتقۇچ (%1)</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="224"/>
         <source>Outdated drivers (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>يېڭىلىغىلى بولىدىغان قوزغاتقۇچ (%1)</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="225"/>
         <source>Up-to-date drivers (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>يېڭىلاش زۆرۈر بولمىغان قوزغاتقۇچ (%1)</translation>
     </message>
 </context>
 <context>
@@ -2799,7 +2799,7 @@
         <location filename="../src/Page/PageDriverManager.cpp" line="111"/>
         <location filename="../src/Page/PageDriverManager.cpp" line="483"/>
         <source>Driver Install</source>
-        <translation type="unfinished"></translation>
+        <translation>قوزغاتقۇچ قاچىلاش</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverManager.cpp" line="95"/>
@@ -2807,13 +2807,13 @@
         <location filename="../src/Page/PageDriverManager.cpp" line="112"/>
         <location filename="../src/Page/PageDriverManager.cpp" line="485"/>
         <source>Driver Backup</source>
-        <translation type="unfinished"></translation>
+        <translation>قوزغاتقۇچ زاپاسلاش</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverManager.cpp" line="113"/>
         <location filename="../src/Page/PageDriverManager.cpp" line="487"/>
         <source>Driver Restore</source>
-        <translation type="unfinished"></translation>
+        <translation>قوزغاتقۇچنى ئەسلىگە كەلتۈرۈش</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverManager.cpp" line="629"/>
@@ -2823,7 +2823,7 @@
     <message>
         <location filename="../src/Page/PageDriverManager.cpp" line="630"/>
         <source>Feedback</source>
-        <translation type="unfinished"></translation>
+        <translation>پىكىر بېرىش</translation>
     </message>
 </context>
 <context>
@@ -2831,12 +2831,12 @@
     <message>
         <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="93"/>
         <source>You do not have any drivers to restore, please backup first</source>
-        <translation type="unfinished"></translation>
+        <translation>ئەسلىگە كەلتۈرۈشكە بولىدىغان قوزغاتقۇچ يوق، ئاۋۋال زاپاسلاڭ</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="96"/>
         <source>Go to Backup Driver</source>
-        <translation type="unfinished"></translation>
+        <translation>قوزغاتقۇچ زاپاسلاشقا بېرىش</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="122"/>
@@ -2846,22 +2846,22 @@
     <message>
         <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="123"/>
         <source>Current Version</source>
-        <translation type="unfinished"></translation>
+        <translation>نۆۋەتتىكى نەشرى</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="124"/>
         <source>Backup Version</source>
-        <translation type="unfinished"></translation>
+        <translation>زاپاسلاش نەشرى</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="125"/>
         <source>Action</source>
-        <translation type="unfinished"></translation>
+        <translation>مەشغۇلات</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="167"/>
         <source>Restorable Drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>ئەسلىگە كەلتۈرگىلى بولىدىغان قوزغاتقۇچ</translation>
     </message>
 </context>
 <context>
@@ -2884,17 +2884,17 @@
     <message>
         <location filename="../src/Page/PageListView.cpp" line="111"/>
         <source>Driver Install</source>
-        <translation type="unfinished"></translation>
+        <translation>قوزغاتقۇچ قاچىلاش</translation>
     </message>
     <message>
         <location filename="../src/Page/PageListView.cpp" line="111"/>
         <source>Driver Backup</source>
-        <translation type="unfinished"></translation>
+        <translation>قوزغاتقۇچ زاپاسلاش</translation>
     </message>
     <message>
         <location filename="../src/Page/PageListView.cpp" line="111"/>
         <source>Driver Restore</source>
-        <translation type="unfinished"></translation>
+        <translation>قوزغاتقۇچنى ئەسلىگە كەلتۈرۈش</translation>
     </message>
 </context>
 <context>
@@ -2918,7 +2918,7 @@
         <location filename="../src/Page/PageMultiInfo.cpp" line="169"/>
         <location filename="../src/Page/PageMultiInfo.cpp" line="177"/>
         <source>Monitor</source>
-        <translation type="unfinished"></translation>
+        <translation>كۆرسىتىش ئۈسكۈنىسى</translation>
     </message>
     <message>
         <location filename="../src/Page/PageMultiInfo.cpp" line="211"/>
@@ -3005,7 +3005,7 @@
     <message>
         <location filename="../src/Page/PageSingleInfo.cpp" line="48"/>
         <source>Allow it to wake the computer</source>
-        <translation type="unfinished"></translation>
+        <translation>كومپيۇتېرنى ئويغىتىشقا رۇخسەت قىلىش</translation>
     </message>
     <message>
         <location filename="../src/Page/PageSingleInfo.cpp" line="206"/>
@@ -3108,18 +3108,18 @@
     <message>
         <location filename="../src/Page/PageDriverManager.cpp" line="627"/>
         <source>Driver restore failed!</source>
-        <translation type="unfinished"></translation>
+        <translation>قوزغاتقۇچنى ئەسلىگە كەلتۈرۈش مەغلۇپ بولدى!</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverManager.cpp" line="623"/>
         <location filename="../src/Widget/BtnLabel.cpp" line="35"/>
         <source>Please try again or give us feedback</source>
-        <translation type="unfinished"></translation>
+        <translation>قايتا سىناڭ ياكى بىزگە پىكىر بېرىڭ</translation>
     </message>
     <message>
         <location filename="../src/Widget/BtnLabel.cpp" line="41"/>
         <source>Driver backup failed!</source>
-        <translation type="unfinished"></translation>
+        <translation>قوزغاتقۇچنى زاپاسلاش مەغلۇپ بولدى!</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1579"/>
@@ -3358,12 +3358,12 @@
     <message>
         <location filename="../src/main.cpp" line="177"/>
         <source>New drivers available! Install or update them now.</source>
-        <translation type="unfinished"></translation>
+        <translation>قاچىلىغىلى/يېڭىلىغىلى بولىدىغان قوزغاتقۇچ بار.</translation>
     </message>
     <message>
         <location filename="../src/main.cpp" line="178"/>
         <source>View</source>
-        <translation type="unfinished"></translation>
+        <translation>كۆرۈش</translation>
     </message>
     <message>
         <location filename="../src/Widget/GetDriverPathWidget.cpp" line="14"/>
@@ -3378,166 +3378,166 @@
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="97"/>
         <source>%1 driver updates available</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 دانە قوزغاتقۇچنى قاچىلاش/يېڭىلاش بايقالدى</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="103"/>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="373"/>
         <source>Time checked: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>تەكشۈرۈش ۋاقتى: %1</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="153"/>
         <source>Downloading drivers for %1...</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 قوزغاتقۇچىنى چۈشۈرۈۋاتىدۇ…</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="155"/>
         <source>Download speed: %1 Downloaded %2/%3</source>
-        <translation type="unfinished"></translation>
+        <translation>چۈشۈرۈش سۈرئىتى: %1 تاماملانغىنى %2/%3</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="201"/>
         <source>Installing drivers for %1...</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 قوزغاتقۇچىنى قاچىلاۋاتىدۇ…</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="243"/>
         <source>%1 drivers installed, %2 drivers failed</source>
-        <translation type="unfinished"></translation>
+        <translation>قوزغاتقۇچ قاچىلاش مۇۋەپپەقىيەتلىك %1، مەغلۇپ %2</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="245"/>
         <source>%1 drivers installed</source>
-        <translation type="unfinished"></translation>
+        <translation>جەمئىي %1 قوزغاتقۇچ مۇۋەپپەقىيەتلىك قاچىلاندى</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="285"/>
         <source>Failed to install drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>قوزغاتقۇچ قاچىلاش مەغلۇپ بولدى</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="327"/>
         <source>Network error. Reconnecting...</source>
-        <translation type="unfinished"></translation>
+        <translation>تور خاتالىقى، قايتا ئۇلىنىۋاتىدۇ…</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="329"/>
         <source>Download speed: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>چۈشۈرۈش سۈرئىتى: %1</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="370"/>
         <source>Your drivers are up to date</source>
-        <translation type="unfinished"></translation>
+        <translation>قوزغاتقۇچلىرىڭىز ئەڭ يېڭى</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="460"/>
         <source>All drivers have been backed up</source>
-        <translation type="unfinished"></translation>
+        <translation>بارلىق قوزغاتقۇچلار زاپاسلاندى</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="462"/>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="504"/>
         <source>A total of %1 drivers, of which %2 have been backed up</source>
-        <translation type="unfinished"></translation>
+        <translation>جەمئىي %1 قوزغاتقۇچ، بۇنىڭ ئىچىدە %2سى زاپاسلاندى</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="500"/>
         <source>You have %1 drivers that can be backed up, it is recommended to do so immediately</source>
-        <translation type="unfinished"></translation>
+        <translation>سىزدە زاپاسلىغىلى بولىدىغان %1 قوزغاتقۇچ بار، دەرھال زاپاسلاشنى تەۋسىيە قىلىمىز</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="503"/>
         <source>You have %1 drivers that can be backed up</source>
-        <translation type="unfinished"></translation>
+        <translation>سىزدە زاپاسلىغىلى بولىدىغان %1 قوزغاتقۇچ بار</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="548"/>
         <source>Backing up the %1 driver, a total of %2 drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>%1-قوزغاتقۇچنى زاپاسلاۋاتىدۇ، جەمئىي %2</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="549"/>
         <source>Backing up: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>زاپاسلاۋاتىدۇ: %1</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="587"/>
         <source>%1 drivers backed up, %2 drivers failed</source>
-        <translation type="unfinished"></translation>
+        <translation>قوزغاتقۇچ زاپاسلاش مۇۋەپپەقىيەتلىك %1، مەغلۇپ %2</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="589"/>
         <source>Failed to backup drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>قوزغاتقۇچ زاپاسلاش مەغلۇپ بولدى</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="591"/>
         <source>%1 drivers backed up</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 قوزغاتقۇچ زاپاسلاندى</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="630"/>
         <source>You have %1 drivers that can be restored</source>
-        <translation type="unfinished"></translation>
+        <translation>سىزدە ئەسلىگە كەلتۈرگىلى بولىدىغان %1 قوزغاتقۇچ بار</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="631"/>
         <source>Please select a driver to restore</source>
-        <translation type="unfinished"></translation>
+        <translation>ئەسلىگە كەلتۈرۈش ئۈچۈن قوزغاتقۇچنى تاللاڭ</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="661"/>
         <source>Driver is restoring...</source>
-        <translation type="unfinished"></translation>
+        <translation>قوزغاتقۇچ ئەسلىگە كەلتۈرۈلۈۋاتىدۇ…</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="662"/>
         <source>Restoring: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>ئەسلىگە كەلتۈرۈۋاتىدۇ: %1</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="805"/>
         <source>reboot</source>
-        <translation type="unfinished"></translation>
+        <translation>كومپيۇتېرنى قايتا قوزغىتىش</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="806"/>
         <source>Please %1 for the installed drivers to take effect</source>
-        <translation type="unfinished"></translation>
+        <translation>قاچىلانغان قوزغاتقۇچ كۈچكە ئىگە بولۇشى ئۈچۈن %1 قىلىڭ</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="814"/>
         <source>View backup path</source>
-        <translation type="unfinished"></translation>
+        <translation>زاپاسلاش يولىنى كۆرۈش</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="827"/>
         <source>Backup All</source>
-        <translation type="unfinished"></translation>
+        <translation>ھەممىنى زاپاسلاش</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="809"/>
         <location filename="../src/Widget/DriverScanWidget.cpp" line="283"/>
         <source>submit feedback</source>
-        <translation type="unfinished"></translation>
+        <translation>پىكىر بېرىش</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="810"/>
         <source>Please try again or %1 to us</source>
-        <translation type="unfinished"></translation>
+        <translation>قايتا سىناڭ ياكى بىزگە %1 قىلىڭ</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="817"/>
         <source>Install All</source>
-        <translation type="unfinished"></translation>
+        <translation>ھەممىنى قاچىلاش</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="822"/>
         <location filename="../src/Widget/DriverScanWidget.cpp" line="287"/>
         <source>Scan Again</source>
-        <translation type="unfinished"></translation>
+        <translation>قايتا تەكشۈرۈش</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="832"/>
@@ -3547,45 +3547,45 @@
     <message>
         <location filename="../src/Widget/DriverScanWidget.cpp" line="66"/>
         <source>Scanning hardware device drivers, please wait...</source>
-        <translation type="unfinished"></translation>
+        <translation>قاتتىق دېتال قوزغاتقۇچلىرىنى سايىلاۋاتىدۇ، سەل كۈتۈڭ...</translation>
     </message>
     <message>
         <location filename="../src/Widget/DriverScanWidget.cpp" line="74"/>
         <location filename="../src/Widget/DriverScanWidget.cpp" line="354"/>
         <source>Scanning %1</source>
-        <translation type="unfinished"></translation>
+        <translation>سايىلاۋاتىدۇ: %1</translation>
     </message>
     <message>
         <location filename="../src/Widget/DriverScanWidget.cpp" line="130"/>
         <source>Scan failed</source>
-        <translation type="unfinished"></translation>
+        <translation>تەكشۈرۈش مەغلۇپ بولدى</translation>
     </message>
     <message>
         <location filename="../src/Widget/DriverScanWidget.cpp" line="188"/>
         <source>Network unavailable</source>
-        <translation type="unfinished"></translation>
+        <translation>تور يوق</translation>
     </message>
     <message>
         <location filename="../src/Widget/DriverScanWidget.cpp" line="192"/>
         <source>Please check your network connection</source>
-        <translation type="unfinished"></translation>
+        <translation>تور ئۇلىنىشىنى تەكشۈرۈڭ</translation>
     </message>
     <message>
         <location filename="../src/Widget/DriverScanWidget.cpp" line="284"/>
         <source>Please scan again or %1 to us</source>
-        <translation type="unfinished"></translation>
+        <translation>قايتا تەكشۈرۈڭ ياكى بىزگە %1 قىلىڭ</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="680"/>
         <source>You are installing a driver, which will be interrupted if you exit.</source>
-        <translation type="unfinished"></translation>
+        <translation>ھازىر قوزغاتقۇچ قاچىلاۋاتىسىز، چىقىپ كەتسىڭىز ۋەزىپە ئۈزۈلۈپ قالىدۇ</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="681"/>
         <location filename="../src/Page/MainWindow.cpp" line="694"/>
         <location filename="../src/Page/MainWindow.cpp" line="707"/>
         <source>Are you sure you want to exit?</source>
-        <translation type="unfinished"></translation>
+        <translation>چىقىشنى جەزىملەمسىز؟</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="684"/>
@@ -3593,7 +3593,7 @@
         <location filename="../src/Page/MainWindow.cpp" line="710"/>
         <source>Exit</source>
         <comment>button</comment>
-        <translation type="unfinished"></translation>
+        <translation>چىقىش</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="685"/>
@@ -3606,103 +3606,103 @@
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="693"/>
         <source>You are backing up drivers, which will be interrupted if you exit.</source>
-        <translation type="unfinished"></translation>
+        <translation>ھازىر قوزغاتقۇچ زاپاسلاۋاتىسىز، چىقىپ كەتسىڭىز ۋەزىپە ئۈزۈلۈپ قالىدۇ</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="706"/>
         <source>You are restoring drivers, which will be interrupted if you exit.</source>
-        <translation type="unfinished"></translation>
+        <translation>ھازىر قوزغاتقۇچنى ئەسلىگە كەلتۈرۈۋاتىسىز، چىقىپ كەتسىڭىز ۋەزىپە ئۈزۈلۈپ قالىدۇ</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="52"/>
         <source>Bluetooth adapter</source>
-        <translation type="unfinished"></translation>
+        <translation>كۆك چىش ماسلاشتۇرغۇچ</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="53"/>
         <location filename="../src/Tool/commontools.cpp" line="60"/>
         <source>Imaging device</source>
-        <translation type="unfinished"></translation>
+        <translation>رەسىم ئۈسكۈنىسى</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="54"/>
         <source>Display adapter</source>
-        <translation type="unfinished"></translation>
+        <translation>كۆرسەتكۈچ ماسلاشتۇرغۇچ</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="56"/>
         <source>Sound card</source>
-        <translation type="unfinished"></translation>
+        <translation>ئاۋاز كارتىسى</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="58"/>
         <source>Network adapter</source>
-        <translation type="unfinished"></translation>
+        <translation>تور ماسلاشتۇرغۇچ</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="62"/>
         <source>Wireless network adapter</source>
-        <translation type="unfinished"></translation>
+        <translation>سىمسىز تور ماسلاشتۇرغۇچ</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="82"/>
         <source>Installation successful</source>
-        <translation type="unfinished"></translation>
+        <translation>قاچىلاش مۇۋەپپەقىيەتلىك بولدى</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="83"/>
         <source>Installation failed</source>
-        <translation type="unfinished"></translation>
+        <translation>قاچىلاش مەغلۇپ بولدى</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="84"/>
         <source>Downloading</source>
-        <translation type="unfinished"></translation>
+        <translation>چۈشۈرۈۋاتىدۇ</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="85"/>
         <source>Installing</source>
-        <translation type="unfinished"></translation>
+        <translation>قاچىلاۋاتىدۇ</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="86"/>
         <source>Not installed</source>
-        <translation type="unfinished"></translation>
+        <translation>قوزغاتقۇچ قاچىلانمىغان</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="87"/>
         <source>Out-of-date</source>
-        <translation type="unfinished"></translation>
+        <translation>قوزغاتقۇچنى يېڭىلىغىلى بولىدۇ</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="88"/>
         <source>Waiting</source>
-        <translation type="unfinished"></translation>
+        <translation>كۈتۈۋاتىدۇ</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="89"/>
         <source>Not backed up</source>
-        <translation type="unfinished"></translation>
+        <translation>قوزغاتقۇچ زاپاسلانمىغان</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="90"/>
         <source>Backing up</source>
-        <translation type="unfinished"></translation>
+        <translation>زاپاسلاۋاتىدۇ</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="91"/>
         <source>Backup failed</source>
-        <translation type="unfinished"></translation>
+        <translation>زاپاسلاش مەغلۇپ بولدى</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="92"/>
         <source>Backup successful</source>
-        <translation type="unfinished"></translation>
+        <translation>زاپاسلاش مۇۋەپپەقىيەتلىك بولدى</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="93"/>
         <source>Restoring</source>
-        <translation type="unfinished"></translation>
+        <translation>ئەسلىگە كەلتۈرۈۋاتىدۇ</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="97"/>
@@ -3712,17 +3712,17 @@
     <message>
         <location filename="../src/Tool/commontools.cpp" line="98"/>
         <source>Network error</source>
-        <translation type="unfinished"></translation>
+        <translation>تور خاتالىقى</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="99"/>
         <source>Canceled</source>
-        <translation type="unfinished"></translation>
+        <translation>بىكار قىلىندى</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="100"/>
         <source>Failed to get driver files</source>
-        <translation type="unfinished"></translation>
+        <translation>قوزغاتقۇچ ھۆججەتلىرىنى ئېلىش مەغلۇپ بولدى</translation>
     </message>
     <message>
         <location filename="../src/Widget/driveritem.cpp" line="235"/>
@@ -3732,17 +3732,17 @@
     <message>
         <location filename="../src/Widget/driveritem.cpp" line="240"/>
         <source>Backup</source>
-        <translation type="unfinished"></translation>
+        <translation>زاپاسلاش</translation>
     </message>
     <message>
         <location filename="../src/Widget/driveritem.cpp" line="245"/>
         <source>Restore</source>
-        <translation type="unfinished"></translation>
+        <translation>ئەسلىگە كەلتۈرۈش</translation>
     </message>
     <message>
         <location filename="../src/Widget/driveritem.cpp" line="231"/>
         <source>Install</source>
-        <translation type="unfinished"></translation>
+        <translation>قاچىلاش</translation>
     </message>
 </context>
 <context>
@@ -3776,7 +3776,7 @@
     <message>
         <location filename="../src/Widget/TableWidget.cpp" line="39"/>
         <source>Allow it to wake the computer</source>
-        <translation type="unfinished"></translation>
+        <translation>كومپيۇتېرنى ئويغىتىشقا رۇخسەت قىلىش</translation>
     </message>
     <message>
         <location filename="../src/Widget/TableWidget.cpp" line="214"/>
