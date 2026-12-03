@@ -26,6 +26,7 @@
 #include "DeviceManager/DeviceInput.h"
 #include "MacroDefinition.h"
 #include "DDLog.h"
+#include "commontools.h"
 
 // Dtk头文件
 #include <DSysInfo>
@@ -33,6 +34,8 @@
 // Qt库文件
 #include <QLoggingCategory>
 #include <QDir>
+#include <QFileInfo>
+#include <QFile>
 #include <QRegularExpression>
 #include <QProcess>
 #include <QRegExp>
@@ -263,6 +266,40 @@ void DeviceGenerator::generatorGpuDevice()
     getGpuInfoFromHwinfo();
     getGpuInfoFromLshw();
     getGpuSizeFromDmesg();
+
+    // 兜底：常规来源(hwinfo/lshw)一个显卡都没识别到时，使用 glxinfo/定制接口获取。
+    // 用于 hwinfo/lshw 无法识别显卡的 ACPI 平台机型（如 Phytium）；正常机能识别到显卡，不会进入此分支，零影响。
+    if (DeviceManager::instance()->convertDeviceList(DT_Gpu).isEmpty())
+        getGpuInfoFromCustom();
+}
+
+void DeviceGenerator::getGpuInfoFromCustom()
+{
+    // 复用定制机型的显卡信息获取方式（glxinfo + 定制接口），与 CustomGenerator 保持一致
+    QString tmpGpuInfo = CommonTools::preGenerateGpuInfo();
+    if (tmpGpuInfo.isEmpty()) {
+        qWarning() << "Failed to get gpu info from preGenerateGpuInfo!";
+        return;
+    }
+
+    QStringList mapBlocks = tmpGpuInfo.split("\n\n");
+    for (const QString &block : mapBlocks) {
+        QMap<QString, QString> infoMap;
+        const QStringList lines = block.split("\n");
+        for (const QString &line : lines) {
+            int colonIndex = line.indexOf(':');
+            if (colonIndex != -1)
+                infoMap.insert(line.left(colonIndex).trimmed(), line.mid(colonIndex + 1).trimmed());
+        }
+        if (infoMap.isEmpty())
+            continue;
+
+        DeviceGpu *device = new DeviceGpu();
+        device->setCanUninstall(false);
+        device->setForcedDisplay(true);
+        device->setGpuInfoByCustom(infoMap);
+        DeviceManager::instance()->addGpuDevice(device);
+    }
 }
 
 void DeviceGenerator::generatorMonitorDevice()
@@ -272,6 +309,33 @@ void DeviceGenerator::generatorMonitorDevice()
 
     // 从xrandr --verbose获取无EDID的已连接显示器信息（补充hwinfo未识别的显示器）
     getMonitorWithoutEdidFromXrandr();
+
+    // 兜底：常规来源(hwinfo/xrandr)一个显示器都没识别到时，直接解析 /sys/class/drm 的 EDID。
+    // 用于 hwinfo/xrandr 无法识别显示设备的 ACPI 平台机型；正常机能识别到显示器，不会进入此分支，零影响。
+    if (DeviceManager::instance()->convertDeviceList(DT_Monitor).isEmpty())
+        getMonitorInfoFromSysfsEdid();
+}
+
+void DeviceGenerator::getMonitorInfoFromSysfsEdid()
+{
+    QDir drmDir("/sys/class/drm");
+    if (!drmDir.exists())
+        return;
+
+    const QFileInfoList fileInfoList = drmDir.entryInfoList(QDir::NoFilter, QDir::Name);
+    for (const QFileInfo &fileInfo : fileInfoList) {
+        const QString fileName = fileInfo.fileName();
+        if (fileName == "." || fileName == ".." || !fileName.startsWith("card"))
+            continue;
+        if (!QFile::exists(fileInfo.filePath() + "/edid"))
+            continue;
+
+        QStringList allEdids;
+        allEdids.append(fileInfo.filePath() + "/edid");
+        QString interface = QString(fileName);
+        interface.remove("card0-").remove("card1-").remove("card2-");
+        CommonTools::parseEDID(allEdids, interface, true);
+    }
 }
 
 bool isValidLogicalName(const QString& logicalName)
