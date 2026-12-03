@@ -213,6 +213,13 @@ protected:
      */
     virtual void getGpuSizeFromDmesg();
 
+    /**
+     * @brief getGpuInfoFromCustom:兜底方案，通过 glxinfo/定制接口获取显卡信息（与 CustomGenerator 一致）。
+     * 仅当 hwinfo/lshw 均未识别到任何显卡时调用，用于 hwinfo/lshw 无法识别显卡的 ACPI 平台机型，
+     * 正常机能识别到显卡时不会触发，不影响既有行为
+     */
+    virtual void getGpuInfoFromCustom();
+
     /**@brief:generator monitor info*/
     /**
      * @brief getMonitorInfoFromHwinfo:从hwinfo获取显示设备信息
@@ -230,6 +237,13 @@ protected:
      * 补充 hwinfo / xrandr(EDID) 未识别的显示器
      */
     virtual void getMonitorWithoutEdidFromXrandr();
+
+    /**
+     * @brief getMonitorInfoFromSysfsEdid:兜底方案，直接解析 /sys/class/drm 下的 EDID 生成显示设备。
+     * 仅当 hwinfo/xrandr 均未识别到任何显示器时调用，用于 hwinfo/xrandr 无法识别的 ACPI 平台机型，
+     * 正常机能识别到显示器时不会触发，不影响既有行为
+     */
+    virtual void getMonitorInfoFromSysfsEdid();
 
     /**@brief:generator audio info*/
     /**
