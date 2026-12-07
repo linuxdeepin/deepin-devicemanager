@@ -6,9 +6,14 @@
 #include "DDLog.h"
 #include "EDIDParser.h"
 #include "DeviceMonitor.h"
+#include "commondefine.h"
 
 #include <QLoggingCategory>
 #include <QDateTime>
+#include <QDBusArgument>
+#include <QDBusConnection>
+#include <QDBusMessage>
+#include <QDBusVariant>
 #include <QDBusInterface>
 #include <QDBusReply>
 #include <QFile>
@@ -263,7 +268,7 @@ void CommonTools::parseEDID(const QStringList &allEDIDS, const QString &input, b
                 mapInfo.insert("Model",edidParser.model());
             } else {
                 mapInfo.insert("Model",edidParser.monitorName());
-                if (Common::specialComType == Common::kSpecialType12) {
+                if (getBoardName() == kSpecialBoardName) {
                     const QString monitorName = getMonitorNameFromEdidFile(edid);
                     if (!monitorName.isEmpty())
                         mapInfo.insert("Name", monitorName);
@@ -381,6 +386,53 @@ QString CommonTools::getMonitorNameFromEdidFile(const QString &edidPath)
         qCWarning(appLog) << "no monitor name from edid:" << edidPath;
 
     return name;
+}
+
+QString CommonTools::getBoardName()
+{
+    // DMIInfo 在系统服务中是 (ssssssssssss) 结构体，第 4 个字段(索引 3)为 board name
+    static constexpr int kBoardNameIndex = 3;
+    static constexpr int kDmiInfoTimeoutMs = 3000;
+
+    QDBusMessage msg = QDBusMessage::createMethodCall("com.deepin.system.SystemInfo",
+                                                      "/com/deepin/system/SystemInfo",
+                                                      "org.freedesktop.DBus.Properties",
+                                                      "Get");
+    msg << QString("com.deepin.system.SystemInfo") << QString("DMIInfo");
+
+    const QDBusMessage reply = QDBusConnection::systemBus().call(msg, QDBus::Block, kDmiInfoTimeoutMs);
+    if (reply.type() != QDBusMessage::ReplyMessage || reply.arguments().isEmpty()) {
+        qCWarning(appLog) << "get DMIInfo failed:" << reply.errorName() << reply.errorMessage();
+        return QString();
+    }
+
+    const QVariant variant = qvariant_cast<QDBusVariant>(reply.arguments().first()).variant();
+    if (variant.userType() != qMetaTypeId<QDBusArgument>()) {
+        qCWarning(appLog) << "unexpected DMIInfo type:" << variant.typeName();
+        return QString();
+    }
+
+    const QDBusArgument arg = variant.value<QDBusArgument>();
+    if (arg.currentType() != QDBusArgument::StructureType) {
+        qCWarning(appLog) << "DMIInfo is not a structure:" << arg.currentSignature();
+        return QString();
+    }
+
+    QStringList dmiInfo;
+    arg.beginStructure();
+    while (!arg.atEnd()) {
+        QString item;
+        arg >> item;
+        dmiInfo << item;
+    }
+    arg.endStructure();
+
+    if (dmiInfo.size() <= kBoardNameIndex) {
+        qCWarning(appLog) << "DMIInfo has too few fields:" << dmiInfo.size();
+        return QString();
+    }
+
+    return dmiInfo.at(kBoardNameIndex);
 }
 
 QString CommonTools::preGenerateGpuInfo()

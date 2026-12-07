@@ -99,6 +99,13 @@ public:
      * @return 监视器名称，解析失败返回空
      */
     static QString getMonitorNameFromEdidFile(const QString &edidPath);
+
+    /**
+     * @brief getBoardName:通过系统 D-Bus 服务获取主板名称
+     * @return 主板名称，获取失败返回空
+     */
+    static QString getBoardName();
+
     static QString preGenerateGpuInfo();
     static bool hasPciGraphicsCard();
 
