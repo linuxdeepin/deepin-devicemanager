@@ -24,3 +24,5 @@ constexpr const char* AUTH_ACTION = "com.deepin.deepin-devicemanager.checkAuthen
 constexpr char kCheckAuthFailed[] { "CheckAuthFailed" };
 constexpr char kServerIsRunning[] { "1" };
 constexpr char kServerNotRunning[] { "0" };
+
+constexpr char kSpecialBoardName[] { "LXKT-FTD3-N8" };

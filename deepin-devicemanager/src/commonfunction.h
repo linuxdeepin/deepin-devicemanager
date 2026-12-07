@@ -28,8 +28,7 @@ public:
         kSpecialType8,
         kSpecialType9,
         kSpecialType10,
-        kSpecialType11,
-        kSpecialType12
+        kSpecialType11
     };
 
     enum SpecialCpuType {

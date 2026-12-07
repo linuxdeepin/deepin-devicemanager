@@ -152,9 +152,6 @@ QString Common::checkBoardVendorFlag()
             // 讯飞机型，非华为定制机型，保持默认(空)板卡厂商
             boardVendorKey = "";
             break;
-        case kSpecialType12:
-            boardVendorKey = "kSpecialType12";
-            break;
         default:
             boardVendorKey = "PGUW";
             break;
@@ -222,7 +219,7 @@ void Common::tomlFilesNameSet(const QString &name)
 
 bool Common::isHwPlatform()
 {
-    if (specialComType == Unknow || specialComType == NormalCom || specialComType == kSpecialType8 || specialComType == kSpecialType12)
+    if (specialComType == Unknow || specialComType == NormalCom || specialComType == kSpecialType8)
         return false;
     return true;
 }

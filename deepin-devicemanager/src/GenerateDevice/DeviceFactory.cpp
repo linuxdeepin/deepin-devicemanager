@@ -43,7 +43,7 @@ DeviceGenerator *DeviceFactory::getDeviceGenerator()
                 generator = new HWGenerator();
             else if (type == "PGUX")
                 generator = new HWGenerator();
-            else if (type == "CustomType" || type == "kSpecialType12") {
+            else if (type == "CustomType") {
                 if (CommonTools::hasPciGraphicsCard()) {
                     generator = new ArmGenerator();
                 } else {
