@@ -1,5 +1,4 @@
-// Copyright (C) 2019 ~ 2020 Uniontech Software Technology Co.,Ltd.
-// SPDX-FileCopyrightText: 2022 UnionTech Software Technology Co., Ltd.
+// SPDX-FileCopyrightText: 2019 - 2026 UnionTech Software Technology Co., Ltd.
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 
@@ -12,6 +11,7 @@
 #include <QMap>
 #include <QPixmap>
 #include <QIcon>
+#include <QByteArray>
 
 #include <DWidget>
 
@@ -79,6 +79,26 @@ public:
     static QString getBackupPath();
 
     static void parseEDID(const QStringList &allEDIDS, const QString &input, bool isHW = true);
+    /**
+     * @brief parseMonitorNameFromEdidDecode:从 edid-decode 的输出中提取监视器名称
+     * @param decodeOutput edid-decode 的输出内容
+     * @return 监视器名称；优先取 Monitor name 字段，没有则取最后一个 ASCII string 字段
+     */
+    static QString parseMonitorNameFromEdidDecode(const QString &decodeOutput);
+
+    /**
+     * @brief getMonitorNameFromEdidData:通过 edid-decode 从 EDID 原始数据中解析监视器名称
+     * @param edidData EDID 原始数据
+     * @return 监视器名称，解析失败返回空
+     */
+    static QString getMonitorNameFromEdidData(const QByteArray &edidData);
+
+    /**
+     * @brief getMonitorNameFromEdidFile:通过 edid-decode 解析 edid 文件获取监视器名称
+     * @param edidPath edid 文件路径
+     * @return 监视器名称，解析失败返回空
+     */
+    static QString getMonitorNameFromEdidFile(const QString &edidPath);
     static QString preGenerateGpuInfo();
     static bool hasPciGraphicsCard();
 

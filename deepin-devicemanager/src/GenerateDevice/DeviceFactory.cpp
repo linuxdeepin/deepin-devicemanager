@@ -1,4 +1,4 @@
-// SPDX-FileCopyrightText: 2022 UnionTech Software Technology Co., Ltd.
+// SPDX-FileCopyrightText: 2022 - 2026 UnionTech Software Technology Co., Ltd.
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 
@@ -43,7 +43,7 @@ DeviceGenerator *DeviceFactory::getDeviceGenerator()
                 generator = new HWGenerator();
             else if (type == "PGUX")
                 generator = new HWGenerator();
-            else if (type == "CustomType") {
+            else if (type == "CustomType" || type == "kSpecialType12") {
                 if (CommonTools::hasPciGraphicsCard()) {
                     generator = new ArmGenerator();
                 } else {

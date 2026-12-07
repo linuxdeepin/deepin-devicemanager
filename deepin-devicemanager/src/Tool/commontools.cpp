@@ -18,6 +18,7 @@
 #include <QMutexLocker>
 #include <QRegularExpression>
 #include <QRegularExpressionMatch>
+#include <QStandardPaths>
 #include <DConfig>
 
 DWIDGET_USE_NAMESPACE
@@ -258,10 +259,16 @@ void CommonTools::parseEDID(const QStringList &allEDIDS, const QString &input, b
 
             QMap<QString, QString> mapInfo;
             mapInfo.insert("Vendor",edidParser.vendor());
-            if (isHW)
+            if (isHW) {
                 mapInfo.insert("Model",edidParser.model());
-            else
+            } else {
                 mapInfo.insert("Model",edidParser.monitorName());
+                if (Common::specialComType == Common::kSpecialType12) {
+                    const QString monitorName = getMonitorNameFromEdidFile(edid);
+                    if (!monitorName.isEmpty())
+                        mapInfo.insert("Name", monitorName);
+                }
+            }
             mapInfo.insert("Size",edidParser.screenSize());
             mapInfo.insert("Display Input",input);
 
@@ -273,6 +280,107 @@ void CommonTools::parseEDID(const QStringList &allEDIDS, const QString &input, b
             DeviceManager::instance()->addMonitor(device);
         }
     }
+}
+
+QString CommonTools::parseMonitorNameFromEdidDecode(const QString &decodeOutput)
+{
+    // 兼容两种输出风格：
+    //   旧版(xorg edid-decode)：Monitor name: XXX / ASCII string: XXX
+    //   新版(linuxtv edid-decode)：Display Product Name: 'XXX' / Alphanumeric Data String: 'XXX'
+    static const QStringList nameKeys = {QStringLiteral("Monitor name"),
+                                         QStringLiteral("Display Product Name")};
+    static const QStringList asciiKeys = {QStringLiteral("ASCII string"),
+                                          QStringLiteral("Alphanumeric Data String")};
+
+    auto extractValue = [](const QString &line) {
+        int pos = line.indexOf(":");
+        if (pos < 0)
+            return QString();
+
+        // 新版输出会把字符串放在单引号中，如 "Display Product Name: 'XXX'"
+        static const QRegExp reQuoted("^'(.*)'$");
+        const QString value = line.mid(pos + 1).trimmed();
+        return reQuoted.exactMatch(value) ? reQuoted.cap(1).trimmed() : value;
+    };
+
+    QString monitorName;
+    QString lastAsciiString;
+
+    const QStringList lines = decodeOutput.split("\n", QString::SkipEmptyParts);
+    for (const QString &line : lines) {
+        const QString content = line.trimmed();
+
+        for (const QString &key : nameKeys) {
+            if (content.startsWith(key + ":", Qt::CaseInsensitive)) {
+                // 0xFC(Display Product Name)描述符，优先使用
+                if (monitorName.isEmpty())
+                    monitorName = extractValue(content);
+                break;
+            }
+        }
+
+        for (const QString &key : asciiKeys) {
+            if (content.startsWith(key + ":", Qt::CaseInsensitive)) {
+                // 0xFE 描述符，存在多项时取最后一项
+                lastAsciiString = extractValue(content);
+                break;
+            }
+        }
+    }
+
+    return monitorName.isEmpty() ? lastAsciiString : monitorName;
+}
+
+QString CommonTools::getMonitorNameFromEdidData(const QByteArray &edidData)
+{
+    if (edidData.isEmpty())
+        return QString();
+
+    // 先确认 edid-decode 存在，避免逐台显示器重复尝试启动失败
+    const QString edidDecodePath = QStandardPaths::findExecutable("edid-decode");
+    if (edidDecodePath.isEmpty()) {
+        qCWarning(appLog) << "edid-decode not found, skip parsing edid";
+        return QString();
+    }
+
+    QProcess process;
+    process.start(edidDecodePath, QStringList() << "-");
+    if (!process.waitForStarted(3000)) {
+        qCWarning(appLog) << "edid-decode start failed:" << process.errorString();
+        return QString();
+    }
+
+    process.write(edidData);
+    process.closeWriteChannel();
+
+    if (!process.waitForFinished(3000)) {
+        process.kill();
+        process.waitForFinished();
+        qCWarning(appLog) << "edid-decode timeout";
+        return QString();
+    }
+
+    // 新版 edid-decode 在 EDID 不符合规范时也会返回非 0，因此不以退出码判断解析是否成功，
+    // 只要输出了可用的名称就采用
+    return parseMonitorNameFromEdidDecode(QString::fromLocal8Bit(process.readAllStandardOutput()));
+}
+
+QString CommonTools::getMonitorNameFromEdidFile(const QString &edidPath)
+{
+    // edid 是 sysfs 虚拟文件，stat() 报告的大小恒为 0，不能用 size() 判断是否为空，
+    // 只能实际读取内容判断；读到的数据直接作为 edid-decode 的标准输入
+    QFile edidFile(edidPath);
+    if (!edidFile.open(QIODevice::ReadOnly))
+        return QString();
+
+    const QByteArray edidData = edidFile.readAll();
+    edidFile.close();
+
+    const QString name = getMonitorNameFromEdidData(edidData);
+    if (name.isEmpty())
+        qCWarning(appLog) << "no monitor name from edid:" << edidPath;
+
+    return name;
 }
 
 QString CommonTools::preGenerateGpuInfo()
