@@ -201,7 +201,11 @@ void DeviceMonitor::setInfoFromEdidForCustom(const QMap<QString, QString> &mapIn
     setAttribute(mapInfo, "Date", m_ProductionWeek);
     setAttribute(mapInfo, "Display Input", m_DisplayInput);
     setAttribute(mapInfo, "Model", m_Model);
-    m_Name = m_Model;
+    // 名称优先使用 edid-decode 解析出的结果，未提供时回落到内置解析器的产品名
+    setAttribute(mapInfo, "Name", m_Name);
+    if (m_Name.isEmpty())
+        m_Name = m_Model;
+
     getOtherMapInfo(mapInfo);
 }
 
