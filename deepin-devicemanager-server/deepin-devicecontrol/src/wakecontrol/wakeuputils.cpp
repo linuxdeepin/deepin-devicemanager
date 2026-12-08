@@ -11,6 +11,7 @@
 #include <QFile>
 #include <QSaveFile>
 #include <QDir>
+#include <QFileInfo>
 #include <QLoggingCategory>
 #include <QCryptographicHash>
 
@@ -73,12 +74,23 @@ void WakeupUtils::updateWakeupDeviceInfo(const QString &info)
 
 bool WakeupUtils::wakeupPath(const QString &syspath, QString &wakeuppath)
 {
+    if (syspath.contains("..")) {
+        return false;
+    }
+
     int index = syspath.lastIndexOf('/');
     if (index < 1) {
         return false;
     }
 
     wakeuppath = QString("/sys") + syspath.left(index) + QString("/power/wakeup");
+
+    QFileInfo fi(wakeuppath);
+    QString canonical = fi.canonicalFilePath();
+    if (canonical.isEmpty() || !canonical.startsWith("/sys/")) {
+        return false;
+    }
+
     if (!QFile::exists(wakeuppath))
         return false;
     return true;

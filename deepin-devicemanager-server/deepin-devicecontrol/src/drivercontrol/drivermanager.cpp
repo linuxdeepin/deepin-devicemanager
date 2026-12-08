@@ -1,4 +1,4 @@
-// SPDX-FileCopyrightText: 2019 ~ 2023 UnionTech Software Technology Co., Ltd.
+// SPDX-FileCopyrightText: 2019 ~ 2026 UnionTech Software Technology Co., Ltd.
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 
@@ -37,6 +37,7 @@
 #include <QDir>
 #include <QFileInfoList>
 #include <QLoggingCategory>
+#include <QRegularExpression>
 
 #include <fstream>
 #include <string>
@@ -675,6 +676,8 @@ static bool qdelDirectory(QString toDir)
             //递归调用拷贝
             if (!qdelDirectory(toDir_.filePath(fileInfo.fileName())))
                 return false;
+            if (!toDir_.rmdir(fileInfo.fileName()))
+                return false;
         } else {
             toDir_.remove(fileInfo.fileName());
             qCInfo(appLog) << "del remove";
@@ -725,8 +728,20 @@ static bool qCopyDirectory(QString fromDir, QString toDir, bool bCoverIfFileExis
     return true;
 }
 
+// 备份目录只允许单段名称，禁止路径分隔符与 "."/".."
+static bool isSafeBackupName(const QString &name)
+{
+    static const QRegularExpression safeName(QLatin1String("^[A-Za-z0-9._+~-]{1,200}$"));
+    return !name.isEmpty() && !name.startsWith(QLatin1Char('.')) && safeName.match(name).hasMatch();
+}
+
 bool DriverManager::delDeb(const QString &debname)
 {
+    if (!isSafeBackupName(debname)) {
+        qCWarning(appLog) << "Invalid component name rejected:" << debname;
+        return false;
+    }
+
     QString backupPath =  QString("%1/driver/%2").arg(DB_PATH).arg(debname);
     QDir destdir(backupPath);
     if (destdir.exists()) {
@@ -769,6 +784,10 @@ bool DriverManager::backupDeb(const QString &debpath)
         return false;
     }
     QString debname = debpath.right(cnt - i - 1);
+    if (!isSafeBackupName(debname)) {
+        qCWarning(appLog) << "Invalid backup name rejected:" << debname;
+        return false;
+    }
 
     QString backupPath =  QString("%1/driver/%2").arg(DB_PATH).arg(debname);
     QDir destdir(backupPath);
