@@ -9,6 +9,7 @@
 #include <QStringList>
 #include <QMap>
 #include <QFile>
+#include <QFileInfo>
 #include <QSaveFile>
 #include <QDir>
 #include <QLoggingCategory>
@@ -78,15 +79,29 @@ bool WakeupUtils::wakeupPath(const QString &syspath, QString &wakeuppath)
         return false;
     }
 
-    wakeuppath = QString("/sys") + syspath.left(index) + QString("/power/wakeup");
-    if (!QFile::exists(wakeuppath))
+    const QString candidate = QStringLiteral("/sys") + syspath.left(index) + QStringLiteral("/power/wakeup");
+    const QFileInfo info(candidate);
+    if (!info.exists() || info.isSymLink())
         return false;
+
+    // 解析真实路径，确保 ".." 或符号链接无法逃出 /sys
+    const QString canonical = info.canonicalFilePath();
+    if (canonical.isEmpty() || !canonical.startsWith(QStringLiteral("/sys/")))
+        return false;
+
+    wakeuppath = canonical;
     return true;
 }
 
 bool WakeupUtils::writeWakeupFile(const QString &path, bool wakeup)
 {
-    QFile file(path);
+    const QFileInfo info(path);
+    const QString canonical = info.canonicalFilePath();
+    if (!info.exists() || info.isSymLink()
+        || canonical.isEmpty() || !canonical.startsWith(QStringLiteral("/sys/")))
+        return false;
+
+    QFile file(canonical);
     if (!file.open(QIODevice::ReadWrite)) {
         return false;
     }

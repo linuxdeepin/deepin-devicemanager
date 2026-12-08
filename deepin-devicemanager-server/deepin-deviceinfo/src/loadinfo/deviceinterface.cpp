@@ -28,6 +28,11 @@ bool DeviceInterface::getUserAuthorPasswd()
     return true;
 #endif
     const QString service = message().service();
+    if (service.isEmpty()) {
+        qWarning() << "D-Bus caller is empty, deny access";
+        return false;
+    }
+
     auto uidReply = connection().interface()->serviceUid(service);
     if (uidReply.isValid()) {
         if (uidReply.value() == 0) {

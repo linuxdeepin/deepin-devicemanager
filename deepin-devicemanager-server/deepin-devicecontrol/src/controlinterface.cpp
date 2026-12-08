@@ -25,6 +25,7 @@
 
 // 系统库文件
 #include <cups.h>
+#include <cstring>
 #include <string>
 
 using namespace PolkitQt1;
@@ -34,17 +35,23 @@ bool ControlInterface::getUserAuthorPasswd()
 #ifdef DISABLE_POLKIT
     return true;
 #endif
-    auto uidReply = connection().interface()->serviceUid(message().service());
+    const QString sender = message().service();
+    if (sender.isEmpty()) {
+        qWarning() << "D-Bus caller is empty, deny access";
+        return false;
+    }
+
+    auto uidReply = connection().interface()->serviceUid(sender);
     if (uidReply.isValid()) {
         if (uidReply.value() == 0) {
             return true;
         }
     } else {
-        qWarning() << "D-Bus serviceUid query failed for" << message().service() << ":" << uidReply.error().message();
+        qWarning() << "D-Bus serviceUid query failed for" << sender << ":" << uidReply.error().message();
     }
 
     Authority::Result result = Authority::instance()->checkAuthorizationSync("com.deepin.deepin-devicemanager.checkAuthentication",
-                                                                             SystemBusNameSubject(message().service()),
+                                                                             SystemBusNameSubject(sender),
                                                                              Authority::AllowUserInteraction);
     return result == Authority::Yes;
 }
@@ -409,36 +416,36 @@ bool ControlInterface::ioctlEnableNetwork(const QString &hclass, const QString &
 
 void ControlInterface::construct_uri(char *buffer, size_t buflen, const char *base, const char *value)
 {
-    char *d = buffer;
-    const unsigned char *s = (const unsigned char *)value;
-    if (strlen(base) < buflen) {
-        strcpy(buffer, base);
-        d += strlen(base);
-    } else {
-        strncpy(buffer, base, buflen);
-        d += buflen;
-    }
+    if (!buffer || buflen == 0)
+        return;
 
-    while (*s && d < buffer + buflen) {
-        if (isalpha(*s) || isdigit(*s) || *s == '-')
-            *d++ = *s++;
-        else if (*s == ' ') {
+    // 始终为字符串终止符保留一个字节，避免缓冲区填满后传入未终止的 C 字符串
+    char *const last = buffer + buflen - 1;
+    char *d = buffer;
+
+    const size_t baseLen = base ? qMin(strlen(base), static_cast<size_t>(last - buffer)) : 0;
+    if (baseLen > 0)
+        memcpy(buffer, base, baseLen);
+    d += baseLen;
+
+    const unsigned char *s = reinterpret_cast<const unsigned char *>(value);
+    while (s && *s && d < last) {
+        if (isalpha(*s) || isdigit(*s) || *s == '-') {
+            *d++ = static_cast<char>(*s++);
+        } else if (*s == ' ') {
             *d++ = '+';
-            s++;
+            ++s;
+        } else if (last - d >= 3) {
+            *d++ = '%';
+            *d++ = "0123456789ABCDEF"[(*s & 0xf0) >> 4];
+            *d++ = "0123456789ABCDEF"[*s & 0x0f];
+            ++s;
         } else {
-            if (d + 2 < buffer + buflen) {
-                *d++ = '%';
-                *d++ = "0123456789ABCDEF"[((*s) & 0xf0) >> 4];
-                *d++ = "0123456789ABCDEF"[((*s) & 0x0f)];
-                s++;
-            } else {
-                break;
-            }
+            break;
         }
     }
 
-    if (d < buffer + buflen)
-        *d = '\0';
+    *d = '\0';
 }
 
 void ControlInterface::saveWakeupInfo(const QString &unique_id, const QString &path, bool wakeup)

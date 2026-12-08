@@ -645,30 +645,59 @@ bool DriverManager::unInstallPrinter(const QString &packageName)
     return !printerHasInstalled(packageName);
 }
 
-static bool qdelDirectory(QString toDir)
+// 备份目录只允许单段名称，禁止路径分隔符与 "."/".."
+static bool isSafeBackupName(const QString &name)
 {
+    if (name.isEmpty() || name == QLatin1String(".") || name == QLatin1String(".."))
+        return false;
+
+    for (const QChar ch : name) {
+        if (ch == QLatin1Char('/') || ch == QLatin1Char('\\') || ch == QChar(0))
+            return false;
+    }
+    return true;
+}
+
+// 解析后的路径必须仍位于备份目录内
+static bool isInsideBackupDir(const QString &backupRoot, const QString &path)
+{
+    const QString canonicalRoot = QDir(backupRoot).canonicalPath();
+    const QString canonicalPath = QFileInfo(path).canonicalFilePath();
+    if (canonicalRoot.isEmpty() || canonicalPath.isEmpty())
+        return false;
+    return canonicalPath.startsWith(canonicalRoot + QLatin1Char('/'));
+}
+
+static bool qdelDirectory(const QString &toDir)
+{
+    if (QFileInfo(toDir).isSymLink())
+        return false;
+
     QDir toDir_(toDir);
 
     //如果目的文件夹不存
     if (!toDir_.exists()) {
         return true;
     }
-    //获取当前路径下的所有文件名
-    QFileInfoList fileInfoList = toDir_.entryInfoList();
-    foreach(QFileInfo fileInfo, fileInfoList) {
-        if(fileInfo.fileName() == "." || fileInfo.fileName() == "..")
-            continue;
-
-        //拷贝子目录
-        if (fileInfo.isDir())  {
-            qCInfo(appLog) << "del isDir";
-            //递归调用拷贝
-            if (!qdelDirectory(toDir_.filePath(fileInfo.fileName())))
+    //获取当前路径下的所有文件（含隐藏文件）
+    const QFileInfoList fileInfoList = toDir_.entryInfoList(QDir::AllEntries | QDir::Hidden | QDir::NoDotAndDotDot);
+    for (const QFileInfo &fileInfo : fileInfoList) {
+        // 不跟随符号链接，只删除链接本身
+        if (fileInfo.isSymLink()) {
+            if (!toDir_.remove(fileInfo.fileName()))
                 return false;
-        } else {
-            toDir_.remove(fileInfo.fileName());
-            qCInfo(appLog) << "del remove";
+            continue;
         }
+
+        if (fileInfo.isDir()) {
+            qCInfo(appLog) << "del isDir";
+            if (!qdelDirectory(fileInfo.filePath()) || !toDir_.rmdir(fileInfo.fileName()))
+                return false;
+        } else if (!toDir_.remove(fileInfo.fileName())) {
+            qCWarning(appLog) << "del remove failed" << fileInfo.filePath();
+            return false;
+        }
+        qCInfo(appLog) << "del remove";
     }
     return true;
 }
@@ -717,14 +746,27 @@ static bool qCopyDirectory(QString fromDir, QString toDir, bool bCoverIfFileExis
 
 bool DriverManager::delDeb(const QString &debname)
 {
-    QString backupPath =  QString("%1/driver/%2").arg(DB_PATH).arg(debname);
-    QDir destdir(backupPath);
-    if (destdir.exists()) {
-        qCInfo(appLog) << "delDeb" << backupPath << destdir.absolutePath();
-        qdelDirectory(backupPath);
-        destdir.rmdir(destdir.absolutePath());
+    const QString backupRoot = QStringLiteral("%1/driver").arg(DB_PATH);
+    if (!isSafeBackupName(debname)) {
+        qCWarning(appLog) << "delDeb rejected invalid backup name";
+        return false;
     }
-    return (!destdir.exists());
+
+    const QString backupPath = QStringLiteral("%1/%2").arg(backupRoot, debname);
+    QDir destdir(backupPath);
+    if (!destdir.exists())
+        return true;
+
+    if (!isInsideBackupDir(backupRoot, backupPath)) {
+        qCWarning(appLog) << "delDeb rejected path outside backup directory" << backupPath;
+        return false;
+    }
+
+    qCInfo(appLog) << "delDeb" << backupPath << destdir.canonicalPath();
+    if (!qdelDirectory(destdir.canonicalPath()))
+        return false;
+
+    return QDir().rmdir(destdir.canonicalPath());
 }
 static void cmdAptUpdate()
 {
@@ -759,12 +801,21 @@ bool DriverManager::backupDeb(const QString &debpath)
         return false;
     }
     QString debname = debpath.right(cnt - i - 1);
+    if (!isSafeBackupName(debname)) {
+        qCWarning(appLog) << "backupDeb rejected invalid backup name";
+        return false;
+    }
 
-    QString backupPath =  QString("%1/driver/%2").arg(DB_PATH).arg(debname);
+    const QString backupRoot = QStringLiteral("%1/driver").arg(DB_PATH);
+    const QString backupPath = QStringLiteral("%1/%2").arg(backupRoot, debname);
     QDir destdir(backupPath);
 
     if (destdir.exists()) { //检查备份路径是否存在
-        if (qdelDirectory(backupPath)) {  // delete first
+        if (!isInsideBackupDir(backupRoot, backupPath)) {
+            qCWarning(appLog) << "backupDeb rejected path outside backup directory" << backupPath;
+            return false;
+        }
+        if (qdelDirectory(destdir.canonicalPath())) {  // delete first
             if (!destdir.mkpath(destdir.absolutePath())) // mkdir
                 return false;
         }
