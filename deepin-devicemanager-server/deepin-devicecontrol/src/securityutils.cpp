@@ -109,3 +109,27 @@ bool validateModNameForInstall(const QString &modName, const QString &kernelRele
 
     return true;
 }
+
+bool isValidPackageName(const QString &name)
+{
+    if (name.isEmpty() || name.size() > 200)
+        return false;
+    static const QRegularExpression kPackageName(QLatin1String("^[a-z0-9][a-z0-9+.-]*$"));
+    return kPackageName.match(name).hasMatch();
+}
+
+bool isValidPackageVersion(const QString &version)
+{
+    if (version.isEmpty() || version.size() > 128)
+        return false;
+    static const QRegularExpression kPackageVersion(QLatin1String("^[A-Za-z0-9.+~:_-]+$"));
+    return kPackageVersion.match(version).hasMatch();
+}
+
+bool isRegularFile(const QString &path)
+{
+    if (path.isEmpty())
+        return false;
+    const QFileInfo info(path);
+    return info.exists() && info.isFile();
+}

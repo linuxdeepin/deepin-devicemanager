@@ -6,6 +6,7 @@
 
 #include "debinstaller.h"
 #include "utils.h"
+#include "securityutils.h"
 #include "DDLog.h"
 
 #include <QLoggingCategory>
@@ -32,6 +33,9 @@ bool DebInstaller::isValid()
 
 bool DebInstaller::isArchMatched(const QString &path)
 {
+    // 只解析普通文件，避免目录/FIFO/设备节点阻塞 root 进程
+    if (!isRegularFile(path))
+        return false;
     QApt::DebFile deb(path);
     if (!deb.isValid()) {
         return false;
@@ -49,6 +53,9 @@ bool DebInstaller::isArchMatched(const QString &path)
 
 bool DebInstaller::isDebValid(const QString &path)
 {
+    // 只解析普通文件，避免目录/FIFO/设备节点阻塞 root 进程
+    if (!isRegularFile(path))
+        return false;
     QApt::DebFile deb(path);
     return deb.isValid();
 }

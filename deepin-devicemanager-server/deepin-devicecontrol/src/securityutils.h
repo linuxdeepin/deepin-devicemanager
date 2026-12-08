@@ -62,4 +62,27 @@ bool isSafeSysfsPath(const QString &relativePath);
  */
 bool validateModNameForInstall(const QString &modName, const QString &kernelRelease, QString &errMsg);
 
+/**
+ * @brief 校验 Debian 包名是否合法
+ *
+ * 包名只允许小写字母、数字以及 + . -，且必须以字母或数字开头。
+ * 用于拒绝来自 D-Bus 或远端响应的异常包名，避免被当作命令选项。
+ */
+bool isValidPackageName(const QString &name);
+
+/**
+ * @brief 校验 Debian 包版本号是否合法
+ *
+ * 允许字母、数字以及 . + ~ : _ -，长度受限。
+ */
+bool isValidPackageVersion(const QString &version);
+
+/**
+ * @brief 校验待解析的文件是否为普通文件
+ *
+ * 拒绝目录、FIFO、设备节点等，避免 root 进程在解析不可信输入时被阻塞。
+ * 符号链接会跟随到目标判断。
+ */
+bool isRegularFile(const QString &path);
+
 #endif // SECURITYUTILS_H

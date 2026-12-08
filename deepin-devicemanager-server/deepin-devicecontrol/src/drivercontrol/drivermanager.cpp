@@ -25,6 +25,7 @@
 #include <QJsonObject>
 #include <QNetworkAccessManager>
 #include <QNetworkReply>
+#include <QUrl>
 #include <QJsonDocument>
 #include <QEventLoop>
 #include <QTimer>
@@ -174,6 +175,15 @@ bool DriverManager::unInstallDriver(const QString &modulename)
 {
     bool bsuccess = false;
     sigProgressDetail(5, "");
+    // 模块名来自 D-Bus：允许可选的 .ko 后缀，其余必须是合法模块名
+    QString baseName = modulename;
+    if (baseName.endsWith(QLatin1String(".ko")))
+        baseName.chop(3);
+    if (!isValidModName(baseName)) {
+        errmsg = QString("Invalid module name: %1").arg(modulename);
+        sigFinished(false, errmsg);
+        return false;
+    }
     QString modulePath = mp_modcore->modGetPath(modulename);
     //失败返回空
     QString modulePackageName = Utils::file2PackageName(modulePath);
@@ -319,6 +329,15 @@ bool DriverManager::installDriver(const QString &filepath)
 
 void DriverManager::installDriver(const QString &pkgName, const QString &version)
 {
+    // 包名/版本来自 D-Bus，先做白名单校验，避免异常包名被传给包管理器
+    if (!isValidPackageName(pkgName)) {
+        qCWarning(appLog) << "installDriver: invalid package name:" << pkgName;
+        return;
+    }
+    if (!version.isEmpty() && !isValidPackageVersion(version)) {
+        qCWarning(appLog) << "installDriver: invalid package version:" << version;
+        return;
+    }
     if (!mp_driverOperateThread->isRunning())
         mp_driverOperateThread->start();
     mp_driverInstaller->installPackage(pkgName, version);
@@ -532,8 +551,8 @@ bool DriverManager::uninstallPrinter(const QString &vendor, const QString &model
     };
 
     QString url = "http://drive-pre.uniontech.com/api/v1/drive/search?arch=" + archMap[Utils::machineArch()];
-    url += "&desc=" + model;
-    url += "&deb_manufacturer=" + vendor;
+    url += "&desc=" + QString::fromLatin1(QUrl::toPercentEncoding(model));
+    url += "&deb_manufacturer=" + QString::fromLatin1(QUrl::toPercentEncoding(vendor));
     QNetworkRequest request(url);
     request.setHeader(QNetworkRequest::ContentTypeHeader, "application/json");
     QNetworkAccessManager networkManager;
@@ -567,6 +586,11 @@ bool DriverManager::uninstallPrinter(const QString &vendor, const QString &model
         RETURN_VALUE(false);
 
     QString packageName = lstDrivers[0].strDriver;
+    // 远端返回的包名不可信：只接受合法包名，避免被当作 dpkg 选项或异常包名
+    if (!isValidPackageName(packageName)) {
+        qCWarning(appLog) << "uninstallPrinter: invalid package name from server:" << packageName;
+        RETURN_VALUE(false);
+    }
     //1.若驱动已经删除，但是驱动名还在，会执行孔的卸载，然后删除打印机
     //2.卸载打印机要确保联网状态
     //3.驱动不存在，直接返回false
@@ -620,8 +644,10 @@ QList<DriverManager::TDriverInfo> DriverManager::parsePrinterInfo(const QByteArr
  */
 bool DriverManager::printerHasInstalled(const QString &packageName)
 {
+    if (!isValidPackageName(packageName))
+        return false;
     QProcess p;
-    p.start("dpkg", QStringList() << "-s" << packageName);
+    p.start("dpkg", QStringList() << "-s" << "--" << packageName);
     p.waitForFinished(-1);
 
     QByteArray r = p.readAll();
@@ -635,8 +661,10 @@ bool DriverManager::printerHasInstalled(const QString &packageName)
  */
 bool DriverManager::installPrinter(const QString &packageName)
 {
+    if (!isValidPackageName(packageName))
+        return false;
     QProcess p;
-    p.start("apt", QStringList() << "install" << packageName);
+    p.start("apt", QStringList() << "install" << "--" << packageName);
     p.waitForFinished(-1);
 
     return printerHasInstalled(packageName);
@@ -649,38 +677,44 @@ bool DriverManager::installPrinter(const QString &packageName)
  */
 bool DriverManager::unInstallPrinter(const QString &packageName)
 {
+    if (!isValidPackageName(packageName))
+        return false;
     QProcess p;
-    p.start("dpkg", QStringList() << "-r" << packageName);
+    p.start("dpkg", QStringList() << "-r" << "--" << packageName);
     p.waitForFinished(-1);
 
     return !printerHasInstalled(packageName);
 }
 
-static bool qdelDirectory(QString toDir)
+static bool qdelDirectory(const QString &toDir)
 {
-    QDir toDir_(toDir);
+    // 不跟随符号链接：否则会进入链接目标，删除备份目录外的数据
+    if (QFileInfo(toDir).isSymLink())
+        return false;
+
+    QDir dir(toDir);
 
     //如果目的文件夹不存
-    if (!toDir_.exists()) {
+    if (!dir.exists()) {
         return true;
     }
-    //获取当前路径下的所有文件名
-    QFileInfoList fileInfoList = toDir_.entryInfoList();
-    foreach(QFileInfo fileInfo, fileInfoList) {
-        if(fileInfo.fileName() == "." || fileInfo.fileName() == "..")
+    //获取当前路径下的所有文件（含隐藏文件）
+    const QFileInfoList fileInfoList = dir.entryInfoList(QDir::AllEntries | QDir::Hidden | QDir::NoDotAndDotDot);
+    for (const QFileInfo &fileInfo : fileInfoList) {
+        // 子项是符号链接时只删除链接本身
+        if (fileInfo.isSymLink()) {
+            if (!dir.remove(fileInfo.fileName()))
+                return false;
             continue;
+        }
 
-        //拷贝子目录
-        if (fileInfo.isDir())  {
+        if (fileInfo.isDir()) {
             qCInfo(appLog) << "del isDir";
-            //递归调用拷贝
-            if (!qdelDirectory(toDir_.filePath(fileInfo.fileName())))
+            if (!qdelDirectory(fileInfo.filePath()) || !dir.rmdir(fileInfo.fileName()))
                 return false;
-            if (!toDir_.rmdir(fileInfo.fileName()))
-                return false;
-        } else {
-            toDir_.remove(fileInfo.fileName());
-            qCInfo(appLog) << "del remove";
+        } else if (!dir.remove(fileInfo.fileName())) {
+            qCWarning(appLog) << "del remove failed" << fileInfo.filePath();
+            return false;
         }
     }
     return true;
@@ -735,6 +769,13 @@ static bool isSafeBackupName(const QString &name)
     return !name.isEmpty() && !name.startsWith(QLatin1Char('.')) && safeName.match(name).hasMatch();
 }
 
+// 备份根目录必须是真实目录，不能是符号链接
+static bool isValidBackupRoot(const QString &backupRoot)
+{
+    const QFileInfo info(backupRoot);
+    return info.exists() && info.isDir() && !info.isSymLink();
+}
+
 bool DriverManager::delDeb(const QString &debname)
 {
     if (!isSafeBackupName(debname)) {
@@ -742,14 +783,22 @@ bool DriverManager::delDeb(const QString &debname)
         return false;
     }
 
-    QString backupPath =  QString("%1/driver/%2").arg(DB_PATH).arg(debname);
-    QDir destdir(backupPath);
-    if (destdir.exists()) {
-        qCInfo(appLog) << "delDeb" << backupPath << destdir.absolutePath();
-        qdelDirectory(backupPath);
-        destdir.rmdir(destdir.absolutePath());
+    const QString backupRoot = QStringLiteral("%1/driver").arg(DB_PATH);
+    const QString backupPath = QStringLiteral("%1/%2").arg(backupRoot, debname);
+    const QFileInfo targetInfo(backupPath);
+    if (!targetInfo.exists())
+        return true;
+
+    if (!isValidBackupRoot(backupRoot) || targetInfo.isSymLink()) {
+        qCWarning(appLog) << "delDeb rejected unsafe backup entry:" << backupPath;
+        return false;
     }
-    return (!destdir.exists());
+
+    qCInfo(appLog) << "delDeb" << backupPath;
+    if (!qdelDirectory(backupPath))
+        return false;
+
+    return QDir().rmdir(backupPath);
 }
 static void cmdAptUpdate()
 {
@@ -789,14 +838,28 @@ bool DriverManager::backupDeb(const QString &debpath)
         return false;
     }
 
-    QString backupPath =  QString("%1/driver/%2").arg(DB_PATH).arg(debname);
-    QDir destdir(backupPath);
+    const QString backupRoot = QStringLiteral("%1/driver").arg(DB_PATH);
+    const QFileInfo rootInfo(backupRoot);
+    if (rootInfo.exists() && (rootInfo.isSymLink() || !rootInfo.isDir())) {
+        qCWarning(appLog) << "backupDeb rejected unsafe backup root:" << backupRoot;
+        return false;
+    }
 
-    if (destdir.exists()) { //检查备份路径是否存在
-        if (qdelDirectory(backupPath)) {  // delete first
-            if (!destdir.mkpath(destdir.absolutePath())) // mkdir
-                return false;
+    const QString backupPath = QStringLiteral("%1/%2").arg(backupRoot, debname);
+    const QFileInfo targetInfo(backupPath);
+
+    if (targetInfo.exists()) {
+        if (targetInfo.isSymLink()) {
+            qCWarning(appLog) << "backupDeb rejected symlink backup entry:" << backupPath;
+            return false;
         }
+        // 清理失败直接返回，避免旧备份已删而新备份不完整
+        if (!qdelDirectory(backupPath)) {
+            qCWarning(appLog) << "backupDeb failed to clean old backup:" << backupPath;
+            return false;
+        }
+        if (!QDir().mkpath(backupPath))
+            return false;
     }
     qCInfo(appLog) << "copy  file" << fromPath << backupPath << debname;
     return qCopyDirectory(fromPath, backupPath, true);
