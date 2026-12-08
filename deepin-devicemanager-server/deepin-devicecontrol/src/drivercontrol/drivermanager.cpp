@@ -11,6 +11,7 @@
 #include "driverinstaller.h"
 //#include "DeviceInfoManager.h"
 #include "httpdriverinterface.h"
+#include "securityutils.h"
 #include "DDLog.h"
 
 #include <QThread>
@@ -24,6 +25,7 @@
 #include <QJsonObject>
 #include <QNetworkAccessManager>
 #include <QNetworkReply>
+#include <QUrl>
 #include <QJsonDocument>
 #include <QEventLoop>
 #include <QTimer>
@@ -173,6 +175,16 @@ bool DriverManager::unInstallDriver(const QString &modulename)
 {
     bool bsuccess = false;
     sigProgressDetail(5, "");
+    // 安全校验：模块名来自 D-Bus，允许可选 .ko 后缀，其余必须为合法模块名
+    QString baseName = modulename;
+    if (baseName.endsWith(QLatin1String(".ko")))
+        baseName.chop(3);
+    if (!isValidModName(baseName)) {
+        qCWarning(appLog) << "unInstallDriver rejected invalid module name:" << modulename;
+        errmsg = QString("Invalid module name: %1").arg(modulename);
+        sigFinished(false, errmsg);
+        return false;
+    }
     QString modulePath = mp_modcore->modGetPath(modulename);
     //失败返回空
     QString modulePackageName = Utils::file2PackageName(modulePath);
@@ -214,7 +226,8 @@ bool DriverManager::installDriver(const QString &filepath)
      *4.设置开机自起
      */
     sigProgressDetail(1, "start");
-    if (!QFile::exists(filepath)) {
+    // 只接受普通文件，避免 root 进程被 FIFO/设备节点阻塞
+    if (!isRegularFile(filepath)) {
         sigProgressDetail(5, "file not exist");
         errmsg = QString("%1").arg(E_FILE_NOT_EXISTED);
         sigFinished(false, errmsg);
@@ -256,7 +269,15 @@ bool DriverManager::installDriver(const QString &filepath)
     } else {
         //已判断文件是否存在所以必然存在文件名
         QString filename = fileinfo.fileName();
-        QString installdir = QString("/lib/modules/%1/custom/%2").arg(Utils::kernelRelease()).arg(mp_modcore->modGetName(filepath));
+        QString modName = mp_modcore->modGetName(filepath);
+        // 安全校验：模块名会被拼进安装目录，必须为合法模块名
+        if (!isValidModName(modName)) {
+            qCWarning(appLog) << "installDriver rejected invalid module name:" << modName;
+            errmsg = QString("Invalid module name: %1").arg(modName);
+            sigFinished(false, errmsg);
+            return  false;
+        }
+        QString installdir = QString("/lib/modules/%1/custom/%2").arg(Utils::kernelRelease()).arg(modName);
         QDir installDir(installdir);
         //判断安装路径是否已存在，如果不存在先创建安装目录
         if (installDir.exists() ||
@@ -309,6 +330,17 @@ bool DriverManager::installDriver(const QString &filepath)
 
 void DriverManager::installDriver(const QString &pkgName, const QString &version)
 {
+    // 包名/版本来自 D-Bus，先做白名单校验，避免异常输入被传给包管理器
+    if (!isValidPackageName(pkgName)) {
+        qCWarning(appLog) << "installDriver rejected invalid package name:" << pkgName;
+        sigInstallProgressFinished(false, EC_NULL);
+        return;
+    }
+    if (!version.isEmpty() && !isValidPackageVersion(version)) {
+        qCWarning(appLog) << "installDriver rejected invalid package version:" << version;
+        sigInstallProgressFinished(false, EC_NULL);
+        return;
+    }
     if (!mp_driverOperateThread->isRunning())
         mp_driverOperateThread->start();
     mp_driverInstaller->installPackage(pkgName, version);
@@ -522,8 +554,9 @@ bool DriverManager::uninstallPrinter(const QString &vendor, const QString &model
     };
 
     QString url = "http://drive-pre.uniontech.com/api/v1/drive/search?arch=" + archMap[Utils::machineArch()];
-    url += "&desc=" + model;
-    url += "&deb_manufacturer=" + vendor;
+    // 厂商/型号来自 D-Bus 入参，必须按 UTF-8 编码后再拼接到 URL，避免注入额外查询参数
+    url += "&desc=" + QString::fromUtf8(QUrl::toPercentEncoding(model.toUtf8()));
+    url += "&deb_manufacturer=" + QString::fromUtf8(QUrl::toPercentEncoding(vendor.toUtf8()));
     QNetworkRequest request(url);
     request.setHeader(QNetworkRequest::ContentTypeHeader, "application/json");
     QNetworkAccessManager networkManager;
@@ -557,6 +590,11 @@ bool DriverManager::uninstallPrinter(const QString &vendor, const QString &model
         RETURN_VALUE(false);
 
     QString packageName = lstDrivers[0].strDriver;
+    // 远端返回的包名不可信：只接受合法包名，避免被当作 dpkg 选项
+    if (!isValidPackageName(packageName)) {
+        qCWarning(appLog) << "uninstallPrinter rejected invalid package name from server:" << packageName;
+        RETURN_VALUE(false);
+    }
     //1.若驱动已经删除，但是驱动名还在，会执行孔的卸载，然后删除打印机
     //2.卸载打印机要确保联网状态
     //3.驱动不存在，直接返回false
@@ -610,8 +648,11 @@ QList<DriverManager::TDriverInfo> DriverManager::parsePrinterInfo(const QByteArr
  */
 bool DriverManager::printerHasInstalled(const QString &packageName)
 {
+    // 安全校验：拒绝非法包名，并用 -- 终止选项解析
+    if (!isValidPackageName(packageName))
+        return false;
     QProcess p;
-    p.start("dpkg", QStringList() << "-s" << packageName);
+    p.start("dpkg", QStringList() << "-s" << "--" << packageName);
     p.waitForFinished(-1);
 
     QByteArray r = p.readAll();
@@ -625,8 +666,11 @@ bool DriverManager::printerHasInstalled(const QString &packageName)
  */
 bool DriverManager::installPrinter(const QString &packageName)
 {
+    // 安全校验：拒绝非法包名，并用 -- 终止选项解析
+    if (!isValidPackageName(packageName))
+        return false;
     QProcess p;
-    p.start("apt", QStringList() << "install" << packageName);
+    p.start("apt", QStringList() << "install" << "--" << packageName);
     p.waitForFinished(-1);
 
     return printerHasInstalled(packageName);
@@ -639,8 +683,11 @@ bool DriverManager::installPrinter(const QString &packageName)
  */
 bool DriverManager::unInstallPrinter(const QString &packageName)
 {
+    // 安全校验：拒绝非法包名，并用 -- 终止选项解析
+    if (!isValidPackageName(packageName))
+        return false;
     QProcess p;
-    p.start("dpkg", QStringList() << "-r" << packageName);
+    p.start("dpkg", QStringList() << "-r" << "--" << packageName);
     p.waitForFinished(-1);
 
     return !printerHasInstalled(packageName);
