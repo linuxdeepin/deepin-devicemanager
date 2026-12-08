@@ -1,5 +1,5 @@
 // Copyright (C) 2019 ~ 2026 Uniontech Software Technology Co.,Ltd
-// SPDX-FileCopyrightText: 2019 ~ 2023 UnionTech Software Technology Co., Ltd.
+// SPDX-FileCopyrightText: 2019 ~ 2026 UnionTech Software Technology Co., Ltd.
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 
@@ -35,12 +35,12 @@ bool ControlInterface::getUserAuthorPasswd()
     return true;
 #endif
     auto uidReply = connection().interface()->serviceUid(message().service());
-    if (uidReply.isValid()) {
-        if (uidReply.value() == 0) {
-            return true;
-        }
-    } else {
+    if (!uidReply.isValid()) {
         qWarning() << "D-Bus serviceUid query failed for" << message().service() << ":" << uidReply.error().message();
+        return false;
+    }
+    if (uidReply.value() == 0) {
+        return true;
     }
 
     Authority::Result result = Authority::instance()->checkAuthorizationSync("com.deepin.deepin-devicemanager.checkAuthentication",
@@ -439,6 +439,8 @@ void ControlInterface::construct_uri(char *buffer, size_t buflen, const char *ba
 
     if (d < buffer + buflen)
         *d = '\0';
+    else
+        buffer[buflen - 1] = '\0';
 }
 
 void ControlInterface::saveWakeupInfo(const QString &unique_id, const QString &path, bool wakeup)

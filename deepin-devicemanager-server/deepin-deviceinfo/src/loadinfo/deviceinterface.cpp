@@ -29,12 +29,12 @@ bool DeviceInterface::getUserAuthorPasswd()
 #endif
     const QString service = message().service();
     auto uidReply = connection().interface()->serviceUid(service);
-    if (uidReply.isValid()) {
-        if (uidReply.value() == 0) {
-            return true;
-        }
-    } else {
+    if (!uidReply.isValid()) {
         qWarning() << "D-Bus serviceUid query failed for" << service << ":" << uidReply.error().message();
+        return false;
+    }
+    if (uidReply.value() == 0) {
+        return true;
     }
 
     Authority::Result result = Authority::instance()->checkAuthorizationSync("com.deepin.deepin-devicemanager.checkAuthentication",
