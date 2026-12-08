@@ -12,6 +12,7 @@
 #include "enablesqlmanager.h"
 #include "enableutils.h"
 #include "wakeuputils.h"
+#include "securityutils.h"
 #include "DDLog.h"
 
 #include <QLoggingCategory>
@@ -97,6 +98,12 @@ bool ControlInterface::enable(const QString &hclass, const QString &name, const 
     QRegExp reg("^[0-9a-z]{2}:[0-9a-z]{2}:[0-9a-z]{2}:[0-9a-z]{2}:[0-9a-z]{2}:[0-9a-z]{2}$");
     if (reg.exactMatch(value)) {
         return ioctlEnableNetwork(hclass, name, path, value, enable_device, strDriver);
+    }
+
+    // 安全校验：path 来自 D-Bus 调用方，必须限定在 sysfs 设备子树内，禁止路径穿越
+    if (!isSafeSysfsPath(path)) {
+        qCWarning(appLog) << "enable rejected unsafe sysfs path:" << path;
+        return false;
     }
 
     // 判断是内置设备，还是外设，内置设备通过remove文件禁用，外设通过authorized文件禁用
@@ -263,6 +270,8 @@ void ControlInterface::undoInstallDriver()
 
 QStringList ControlInterface::checkModuleInUsed(const QString &modulename)
 {
+    if (!getUserAuthorPasswd())
+        return QStringList();
     return mp_drivermanager->checkModuleInUsed(modulename);
 }
 
@@ -270,22 +279,36 @@ bool ControlInterface::isDriverPackage(const QString &filepath)
 {
     if (!getUserAuthorPasswd())
         return false;
-    else
-        return mp_drivermanager->isDriverPackage(filepath);
+    // 只解析普通文件，避免 root 进程被 FIFO/设备节点阻塞
+    if (!isRegularFile(filepath))
+        return false;
+    return mp_drivermanager->isDriverPackage(filepath);
 }
 
 bool ControlInterface::isBlackListed(const QString &modName)
 {
+    if (!getUserAuthorPasswd())
+        return false;
     return mp_drivermanager->isBlackListed(modName);
 }
 
 bool ControlInterface::isArchMatched(const QString &filePath)
 {
+    if (!getUserAuthorPasswd())
+        return false;
+    // 只允许解析普通文件，避免 FIFO/设备节点阻塞 root 进程
+    if (!isRegularFile(filePath))
+        return false;
     return mp_drivermanager->isArchMatched(filePath);
 }
 
 bool ControlInterface::isDebValid(const QString &filePath)
 {
+    if (!getUserAuthorPasswd())
+        return false;
+    // 只允许解析普通文件，避免 FIFO/设备节点阻塞 root 进程
+    if (!isRegularFile(filePath))
+        return false;
     return mp_drivermanager->isDebValid(filePath);
 }
 
@@ -328,6 +351,12 @@ bool ControlInterface::aptUpdate()
 #endif
 bool ControlInterface::authorizedEnable(const QString &hclass, const QString &name, const QString &path, const QString &unique_id, bool enable_device, const QString strDriver)
 {
+    // 安全校验：path 来自 D-Bus 或数据库，必须限定在 sysfs 设备子树内
+    if (!isSafeSysfsPath(path)) {
+        qCWarning(appLog) << "authorizedEnable rejected unsafe sysfs path:" << path;
+        return false;
+    }
+
     // A composite USB device may expose keyboard, mouse and control interfaces.
     // Keep their authorization state consistent with the selected physical device.
     if (!UsbAuthorizationUtils::setInterfacesAuthorized(path, enable_device))
@@ -343,6 +372,12 @@ bool ControlInterface::authorizedEnable(const QString &hclass, const QString &na
 
 bool ControlInterface::removeEnable(const QString &hclass, const QString &name, const QString &path, const QString &unique_id, bool enable, const QString strDriver)
 {
+    // 安全校验：path 来自 D-Bus 或数据库，必须限定在 sysfs 设备子树内
+    if (!isSafeSysfsPath(path)) {
+        qCWarning(appLog) << "removeEnable rejected unsafe sysfs path:" << path;
+        return false;
+    }
+
     if (enable) {
         // 1. 先rescan 向rescan写入1,则重新加载
         QFile file("/sys/bus/pci/rescan");
@@ -366,8 +401,13 @@ bool ControlInterface::removeEnable(const QString &hclass, const QString &name, 
         // 由于rescan会将所有的remove数据都回复，因此需要重新禁用其它设备
         QStringList rpList;
         EnableSqlManager::getInstance()->removePathList(rpList);
-        foreach (const QString &path, rpList) {
-            QFile filerp("/sys" + path + QString("/remove"));
+        foreach (const QString &storedPath, rpList) {
+            // 数据库中的历史路径同样不可信，避免旧记录绕过入口校验
+            if (!isSafeSysfsPath(storedPath)) {
+                qCWarning(appLog) << "removeEnable skipped unsafe stored sysfs path:" << storedPath;
+                continue;
+            }
+            QFile filerp("/sys" + storedPath + QString("/remove"));
             if (filerp.open(QIODevice::WriteOnly)) {
                 filerp.write("1");
                 filerp.close();

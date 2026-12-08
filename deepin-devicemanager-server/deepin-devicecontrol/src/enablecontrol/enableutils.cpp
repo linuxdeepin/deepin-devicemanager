@@ -5,6 +5,7 @@
 #include "enableutils.h"
 #include "enablesqlmanager.h"
 #include "usbauthorizationutils.h"
+#include "securityutils.h"
 
 #include <QStringList>
 #include <QMap>
@@ -131,6 +132,11 @@ void EnableUtils::disableOutDevice(const QString &info)
 
         // 先判断设备是否被记录在数据库，如果在则禁用
         if (EnableSqlManager::getInstance()->uniqueIDExisted(uniqueID)) {
+            // 安全校验：设备信息中的 path 不可信，禁止路径穿越
+            if (!isSafeSysfsPath(path)) {
+                qWarning() << "disableOutDevice skipped unsafe sysfs path:" << path;
+                continue;
+            }
             if (!UsbAuthorizationUtils::setInterfacesAuthorized(path, false))
                 continue;
             // 更数据库信息，方式更换usb接口
@@ -158,6 +164,11 @@ void EnableUtils::disableInDevice()
     QList<QPair<QString, QString> > lstRemovePair;
     EnableSqlManager::getInstance()->removePathUniqueIDList(lstRemovePair);
     for (QList<QPair<QString, QString>>::iterator it = lstRemovePair.begin() ; it != lstRemovePair.end(); ++it) {
+        // 安全校验：数据库中的历史路径不可信，避免路径穿越写到 /sys 之外
+        if (!isSafeSysfsPath((*it).first)) {
+            qWarning() << "disableInDevice skipped unsafe sysfs path:" << (*it).first;
+            continue;
+        }
         QString pathT = "/sys" + (*it).first + QString("/remove");
         if (!QFile::exists(pathT)) {
             pathT = "/sys" + (*it).first + QString("/reset");
