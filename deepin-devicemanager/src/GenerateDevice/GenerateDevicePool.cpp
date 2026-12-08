@@ -110,6 +110,12 @@ void GenerateTask::run()
 GenerateDevicePool::GenerateDevicePool()
     : QThreadPool()
 {
+    // 设备生成任务会并发写入 DeviceManager 的设备列表，而 DeviceManager 的
+    // 列表操作没有加锁（只有命令缓存用了 addCmdMutex）。多线程 append/delete
+    // 同一 QList 会破坏堆内存，导致随机的 malloc 崩溃或 glibc abort，因此这里
+    // 强制串行执行。设备信息量不大，串行带来的耗时增加可以接受。
+    setMaxThreadCount(1);
+
     initType();
 }
 
