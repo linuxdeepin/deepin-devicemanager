@@ -1,4 +1,4 @@
-// SPDX-FileCopyrightText: 2019 ~ 2023 UnionTech Software Technology Co., Ltd.
+// SPDX-FileCopyrightText: 2019 ~ 2026 UnionTech Software Technology Co., Ltd.
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 
@@ -717,9 +717,19 @@ static bool qCopyDirectory(QString fromDir, QString toDir, bool bCoverIfFileExis
 
 bool DriverManager::delDeb(const QString &debname)
 {
-    QString backupPath =  QString("%1/driver/%2").arg(DB_PATH).arg(debname);
+    if (debname.contains('/') || debname.contains("..") || debname.contains('\\')) {
+        qCWarning(appLog) << "delDeb: invalid debname contains path separator or traversal:" << debname;
+        return false;
+    }
+    QString backupPath = QString("%1/driver/%2").arg(DB_PATH).arg(debname);
+    QString driverDir = QString("%1/driver").arg(DB_PATH);
     QDir destdir(backupPath);
     if (destdir.exists()) {
+        QString canonicalPath = destdir.canonicalPath();
+        if (!canonicalPath.startsWith(driverDir + '/')) {
+            qCWarning(appLog) << "delDeb: canonical path outside driver dir:" << canonicalPath;
+            return false;
+        }
         qCInfo(appLog) << "delDeb" << backupPath << destdir.absolutePath();
         qdelDirectory(backupPath);
         destdir.rmdir(destdir.absolutePath());

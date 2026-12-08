@@ -1,5 +1,5 @@
 // Copyright (C) 2019 ~ 2026 Uniontech Software Technology Co.,Ltd
-// SPDX-FileCopyrightText: 2019 ~ 2023 UnionTech Software Technology Co., Ltd.
+// SPDX-FileCopyrightText: 2019 ~ 2026 UnionTech Software Technology Co., Ltd.
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 
@@ -439,6 +439,8 @@ void ControlInterface::construct_uri(char *buffer, size_t buflen, const char *ba
 
     if (d < buffer + buflen)
         *d = '\0';
+    else
+        buffer[buflen - 1] = '\0';
 }
 
 void ControlInterface::saveWakeupInfo(const QString &unique_id, const QString &path, bool wakeup)
