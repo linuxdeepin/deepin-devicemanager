@@ -14,6 +14,7 @@
 #include "DDLog.h"
 
 #include <QThread>
+#include <QCoreApplication>
 #include <QFile>
 #include <QMimeDatabase>
 #include <QMimeType>
@@ -668,6 +669,13 @@ static bool isInsideBackupDir(const QString &backupRoot, const QString &path)
     return canonicalPath.startsWith(canonicalRoot + QLatin1Char('/'));
 }
 
+// 备份根目录必须是真实目录，不能是符号链接，否则包含校验会以链接目标为基准
+static bool isValidBackupRoot(const QString &backupRoot)
+{
+    const QFileInfo info(backupRoot);
+    return info.exists() && info.isDir() && !info.isSymLink();
+}
+
 static bool qdelDirectory(const QString &toDir)
 {
     if (QFileInfo(toDir).isSymLink())
@@ -753,20 +761,25 @@ bool DriverManager::delDeb(const QString &debname)
     }
 
     const QString backupPath = QStringLiteral("%1/%2").arg(backupRoot, debname);
-    QDir destdir(backupPath);
-    if (!destdir.exists())
+    const QFileInfo targetInfo(backupPath);
+    if (!targetInfo.exists())
         return true;
+
+    if (!isValidBackupRoot(backupRoot) || targetInfo.isSymLink()) {
+        qCWarning(appLog) << "delDeb rejected unsafe backup entry" << backupPath;
+        return false;
+    }
 
     if (!isInsideBackupDir(backupRoot, backupPath)) {
         qCWarning(appLog) << "delDeb rejected path outside backup directory" << backupPath;
         return false;
     }
 
-    qCInfo(appLog) << "delDeb" << backupPath << destdir.canonicalPath();
-    if (!qdelDirectory(destdir.canonicalPath()))
+    qCInfo(appLog) << "delDeb" << backupPath;
+    if (!qdelDirectory(backupPath))
         return false;
 
-    return QDir().rmdir(destdir.canonicalPath());
+    return QDir().rmdir(backupPath);
 }
 static void cmdAptUpdate()
 {
@@ -807,21 +820,55 @@ bool DriverManager::backupDeb(const QString &debpath)
     }
 
     const QString backupRoot = QStringLiteral("%1/driver").arg(DB_PATH);
-    const QString backupPath = QStringLiteral("%1/%2").arg(backupRoot, debname);
-    QDir destdir(backupPath);
+    const QFileInfo rootInfo(backupRoot);
+    if (rootInfo.exists() && (rootInfo.isSymLink() || !rootInfo.isDir())) {
+        qCWarning(appLog) << "backupDeb rejected unsafe backup root" << backupRoot;
+        return false;
+    }
 
-    if (destdir.exists()) { //检查备份路径是否存在
+    const QString backupPath = QStringLiteral("%1/%2").arg(backupRoot, debname);
+    const QFileInfo targetInfo(backupPath);
+    if (targetInfo.exists()) {
+        if (targetInfo.isSymLink()) {
+            qCWarning(appLog) << "backupDeb rejected symlink backup entry" << backupPath;
+            return false;
+        }
         if (!isInsideBackupDir(backupRoot, backupPath)) {
             qCWarning(appLog) << "backupDeb rejected path outside backup directory" << backupPath;
             return false;
         }
-        if (qdelDirectory(destdir.canonicalPath())) {  // delete first
-            if (!destdir.mkpath(destdir.absolutePath())) // mkdir
-                return false;
+    }
+
+    // 先拷贝到同目录临时位置，成功后再替换旧备份，避免旧备份已删而新备份不完整
+    const QString tmpPath = QStringLiteral("%1.tmp-%2").arg(backupPath).arg(QCoreApplication::applicationPid());
+    const QFileInfo tmpInfo(tmpPath);
+    if (tmpInfo.exists() || tmpInfo.isSymLink()) {
+        if (!tmpInfo.isDir() || tmpInfo.isSymLink() || !isInsideBackupDir(backupRoot, tmpPath)
+            || !qdelDirectory(tmpPath) || !QDir().rmdir(tmpPath)) {
+            qCWarning(appLog) << "backupDeb rejected unsafe temp path" << tmpPath;
+            return false;
         }
     }
+
+    if (!qCopyDirectory(fromPath, tmpPath, true)) {
+        qCWarning(appLog) << "backupDeb failed to copy to temp" << tmpPath;
+        return false;
+    }
+
+    if (targetInfo.exists()) {
+        if (!qdelDirectory(backupPath) || !QDir().rmdir(backupPath)) {
+            qCWarning(appLog) << "backupDeb failed to clean old backup" << backupPath;
+            return false;
+        }
+    }
+
+    if (!QDir().rename(tmpPath, backupPath)) {
+        qCWarning(appLog) << "backupDeb failed to activate new backup" << tmpPath << backupPath;
+        return false;
+    }
+
     qCInfo(appLog) << "copy  file" << fromPath << backupPath << debname;
-    return qCopyDirectory(fromPath, backupPath, true);
+    return true;
 }
 
 #endif // DISABLE_DRIVER
