@@ -5,6 +5,7 @@
 #ifndef DISABLE_DRIVER
 
 #include "modcore.h"
+#include "securityutils.h"
 #include "DDLog.h"
 
 #include <QFile>
@@ -486,6 +487,12 @@ void ModCore::updateInitramfs()
 
 void ModCore::rmModLoadedOnBoot(const QString &modName)
 {
+    // 输入白名单校验：防止路径穿越攻击
+    if (!isValidModName(modName)) {
+        qCWarning(appLog) << "Invalid module name rejected for load-on-boot removal:" << modName;
+        return;
+    }
+
     QString conffile = QString(LOADONBOOT_FILENAME_TEMPLETE).arg(modName);
     QDir bootloaddir(LOADONBOOT_PROBE_DIR);
     QStringList bootconfs = bootloaddir.entryList(QDir::Files | QDir::NoDotAndDotDot | QDir::Readable);
@@ -583,6 +590,12 @@ bool ModCore::isModFile(const QString &filePath)
  */
 bool ModCore::addModBlackList(const QString &modName)
 {
+    // 输入白名单校验：防止路径穿越攻击
+    if (!isValidModName(modName)) {
+        qCWarning(appLog) << "Invalid module name rejected for blacklist:" << modName;
+        return false;
+    }
+
     QString blacklistdir;
     if (QFileInfo::exists(BLACKLISTT_PROBE_DIR_ETC)) {
         blacklistdir = BLACKLISTT_PROBE_DIR_ETC;
@@ -595,6 +608,12 @@ bool ModCore::addModBlackList(const QString &modName)
     //sample: /etc/modprobe.d/blacklist-bnep-drivermanager.conf
     QString basefilename = QString(BLACKLIST_FILENAME_TEMPLETE).arg(modName);
     QString filepath = QString("%1/%2").arg(blacklistdir).arg(basefilename);
+    // 路径边界检查：目标文件可能尚不存在，使用 cleanPath 前缀校验
+    const QString normalizedPath = QDir::cleanPath(filepath);
+    if (!normalizedPath.startsWith(QDir::cleanPath(blacklistdir) + QLatin1Char('/'))) {
+        qCWarning(appLog) << "Path traversal attempt detected in addModBlackList:" << filepath;
+        return false;
+    }
     QFile blackfile(filepath);
     if (!blackfile.open(QIODevice::ReadWrite))
         return  false;
@@ -613,6 +632,12 @@ bool ModCore::addModBlackList(const QString &modName)
  */
 void ModCore::rmFromBlackList(const QString &modName)
 {
+    // 输入白名单校验：防止路径穿越攻击
+    if (!isValidModName(modName)) {
+        qCWarning(appLog) << "Invalid module name rejected for blacklist removal:" << modName;
+        return;
+    }
+
     //移除黑名单配置，查找目录BLACKLISTT_PROBE_DIR_ETC 和BLACKLISTT_PROBE_DIR_USR_LIB
     //1.通过本应用安装可以移除文件
     //2.如果要移除其它的只能遍历其它配置文件进行删除
@@ -652,9 +677,21 @@ void ModCore::rmFromBlackList(const QString &modName)
  */
 bool ModCore::setModLoadedOnBoot(const QString &modName)
 {
+    // 输入白名单校验：防止路径穿越攻击
+    if (!isValidModName(modName)) {
+        qCWarning(appLog) << "Invalid module name rejected for load-on-boot:" << modName;
+        return false;
+    }
+
     QFileInfo fileinfo(LOADONBOOT_PROBE_DIR);
     QString strfilename = QString(LOADONBOOT_FILENAME_TEMPLETE).arg(modName);
     QString filepath = fileinfo.dir().absoluteFilePath(strfilename);
+    // 路径边界检查：目标文件可能尚不存在，使用 cleanPath 前缀校验
+    const QString normalizedPath = QDir::cleanPath(filepath);
+    if (!normalizedPath.startsWith(QDir::cleanPath(LOADONBOOT_PROBE_DIR) + QLatin1Char('/'))) {
+        qCWarning(appLog) << "Path traversal attempt detected in setModLoadedOnBoot:" << filepath;
+        return false;
+    }
     QFile bootconf(filepath);
     if (!bootconf.open(QIODevice::ReadWrite))
         return  false;

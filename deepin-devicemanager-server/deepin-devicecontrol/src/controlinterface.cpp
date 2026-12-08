@@ -12,6 +12,7 @@
 #include "enablesqlmanager.h"
 #include "enableutils.h"
 #include "wakeuputils.h"
+#include "securityutils.h"
 #include "DDLog.h"
 
 #include <QLoggingCategory>
@@ -100,6 +101,11 @@ bool ControlInterface::enable(const QString &hclass, const QString &name, const 
     }
 
     // 判断是内置设备，还是外设，内置设备通过remove文件禁用，外设通过authorized文件禁用
+    // 安全校验：path 来自 D-Bus 调用方，必须限制在 /sys 内的真实设备路径
+    if (!isSafeSysfsPath(path)) {
+        qCWarning(appLog) << "enable: unsafe sysfs path rejected:" << path;
+        return false;
+    }
     bool res = false;
     if (QFile::exists("/sys" + path + QString("/authorized"))) {
         res = authorizedEnable(hclass, name, path, value, enable_device, strDriver);
@@ -328,6 +334,12 @@ bool ControlInterface::aptUpdate()
 #endif
 bool ControlInterface::authorizedEnable(const QString &hclass, const QString &name, const QString &path, const QString &unique_id, bool enable_device, const QString strDriver)
 {
+    // 安全校验：防止 sysfs 路径穿越攻击
+    if (!isSafeSysfsPath(path)) {
+        qCWarning(appLog) << "authorizedEnable: unsafe sysfs path rejected:" << path;
+        return false;
+    }
+
     // A composite USB device may expose keyboard, mouse and control interfaces.
     // Keep their authorization state consistent with the selected physical device.
     if (!UsbAuthorizationUtils::setInterfacesAuthorized(path, enable_device))
@@ -343,6 +355,12 @@ bool ControlInterface::authorizedEnable(const QString &hclass, const QString &na
 
 bool ControlInterface::removeEnable(const QString &hclass, const QString &name, const QString &path, const QString &unique_id, bool enable, const QString strDriver)
 {
+    // 安全校验：防止 sysfs 路径穿越攻击
+    if (!isSafeSysfsPath(path)) {
+        qCWarning(appLog) << "removeEnable: unsafe sysfs path rejected:" << path;
+        return false;
+    }
+
     if (enable) {
         // 1. 先rescan 向rescan写入1,则重新加载
         QFile file("/sys/bus/pci/rescan");
@@ -366,8 +384,13 @@ bool ControlInterface::removeEnable(const QString &hclass, const QString &name, 
         // 由于rescan会将所有的remove数据都回复，因此需要重新禁用其它设备
         QStringList rpList;
         EnableSqlManager::getInstance()->removePathList(rpList);
-        foreach (const QString &path, rpList) {
-            QFile filerp("/sys" + path + QString("/remove"));
+        foreach (const QString &rpPath, rpList) {
+            // 数据库中的历史 path 同样需要校验，避免旧记录绕过入口检查
+            if (!isSafeSysfsPath(rpPath)) {
+                qCWarning(appLog) << "removeEnable: unsafe stored sysfs path rejected:" << rpPath;
+                continue;
+            }
+            QFile filerp("/sys" + rpPath + QString("/remove"));
             if (filerp.open(QIODevice::WriteOnly)) {
                 filerp.write("1");
                 filerp.close();
