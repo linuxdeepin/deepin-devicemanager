@@ -3091,7 +3091,7 @@
         <location filename="../src/Page/PageDriverManager.cpp" line="717"/>
         <location filename="../src/Widget/BtnLabel.cpp" line="41"/>
         <source>Please try again or give us feedback</source>
-        <translation>Försök igen eller skicka återkoppling till oss</translation>
+        <translation>Försök igen eller lämna återkoppling</translation>
     </message>
     <message>
         <location filename="../src/Widget/BtnLabel.cpp" line="47"/>
