@@ -1,4 +1,4 @@
-// SPDX-FileCopyrightText: 2022 UnionTech Software Technology Co., Ltd.
+// SPDX-FileCopyrightText: 2022-2026 UnionTech Software Technology Co., Ltd.
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 
@@ -70,6 +70,13 @@ public:
     static bool setWakeOnLan(const QString& logicalName, bool open);
 
 private:
+    /**
+     * @brief isSafeWakeupPath : judge whether the canonical path is a sysfs wakeup file
+     * @param path : canonical absolute path
+     * @return
+     */
+    static bool isSafeWakeupPath(const QString& path);
+
     /**
      * @brief getMapInfo 解析usb信息
      * @param item
