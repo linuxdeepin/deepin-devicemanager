@@ -759,7 +759,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1315"/>
         <source>latency</source>
-        <translation>latency</translation>
+        <translation>fördröjning</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1316"/>
@@ -819,7 +819,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1327"/>
         <source>logical name</source>
-        <translation>logical name</translation>
+        <translation>Logiskt namn</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1328"/>
@@ -901,12 +901,12 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1343"/>
         <source>Memory Operating Mode Capability</source>
-        <translation>Stöd för minnets driftsläge</translation>
+        <translation>Stöd för minnesdriftlägen</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1344"/>
         <source>Memory Subsystem Controller Manufacturer ID</source>
-        <translation>Tillverkar-ID för styrkretsen i minnesundersystemet</translation>
+        <translation>Tillverkar-ID för styrenheten i minnesundersystemet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1345"/>
@@ -942,7 +942,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1353"/>
         <source>Module Manufacturer ID</source>
-        <translation>Tillverkar-ID för modul</translation>
+        <translation>Modultillverkar-ID</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1354"/>
@@ -983,7 +983,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1361"/>
         <source>Non-Volatile Size</source>
-        <translation>Icke-flyktig storlek</translation>
+        <translation>Icke-flyktig kapacitet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1362"/>
@@ -1028,7 +1028,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1370"/>
         <source>Pairable</source>
-        <translation>Kan paras</translation>
+        <translation>Kan parkopplas</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1371"/>
@@ -1058,7 +1058,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1376"/>
         <source>Physical Memory Array</source>
-        <translation>Fysiskt minnesfält</translation>
+        <translation>Minnesuppsättning</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1377"/>
@@ -1068,7 +1068,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1378"/>
         <source>Powered</source>
-        <translation>Strömförsörjd</translation>
+        <translation>Påslagen</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1379"/>
@@ -1193,7 +1193,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1403"/>
         <source>Runtime Size</source>
-        <translation>Körtidsstorlek</translation>
+        <translation>Storlek vid körning</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1404"/>
@@ -1233,7 +1233,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1411"/>
         <source>Serial ID</source>
-        <translation>Serie-ID</translation>
+        <translation>Serienummer</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1412"/>
@@ -1248,7 +1248,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1414"/>
         <source>Set</source>
-        <translation>Uppsättning</translation>
+        <translation>Uppställning</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1415"/>
@@ -1309,7 +1309,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1426"/>
         <source>SubVendor</source>
-        <translation>Underleverantör</translation>
+        <translation>Undertillverkare</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1427"/>
@@ -1426,7 +1426,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1449"/>
         <source>Volatile Size</source>
-        <translation>Flyktig storlek</translation>
+        <translation>Flyktig kapacitet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1450"/>
@@ -1441,7 +1441,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1452"/>
         <source>Wake-up Type</source>
-        <translation>Uppvakningstyp</translation>
+        <translation>Väckningstyp</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1453"/>
