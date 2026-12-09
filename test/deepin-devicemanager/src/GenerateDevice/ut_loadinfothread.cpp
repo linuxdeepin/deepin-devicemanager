@@ -22,6 +22,9 @@
 // Stub: DBusInterface::getInfo / CmdTool::loadCmdInfo(消除真实命令执行) /
 //   QDateTime::currentMSecsSinceEpoch(忙等立即超时)。QProcess 已由 QProcess 桩覆盖
 //   (CmdTask::run 经 loadCmdInfo 桩后不再触碰命令执行)。
+//   CommonTools::preGenerateGpuInfo(显卡生成的 glxinfo 兜底; 该函数带进程级 static
+//   缓存, 真实 glxinfo 输出会污染后置的 preGenerateGpuInfo 打桩用例, 见
+//   ut_preGenerateGpuInfo)。
 // ============================================================================
 
 //
@@ -65,6 +68,7 @@
 #include "DeviceManager.h"
 #include "CmdTool.h"
 #include "commonfunction.h"
+#include "commontools.h"
 #include "stub.h"
 #include "ut_Head.h"
 
@@ -104,6 +108,16 @@ static void ut_ct_loadCmdInfo(void *obj, const QString &cmd, const QString &file
     ++s_loadCmdCalls;
 }
 
+// 重载路径的 generateDevice 在 hwinfo/lshw 未识别到显卡时走 glxinfo 兜底
+// (DeviceGenerator::getGpuInfoFromCustom -> CommonTools::preGenerateGpuInfo)。
+// preGenerateGpuInfo 的缓存是进程级 static, 真实 glxinfo 的输出一旦在这里写入,
+// 后置的 UT_CommonTools/UT_CommonToolsMore preGenerateGpuInfo 打桩用例就会命中
+// 脏缓存而失败; 因此返回固定内容, 不探测真实硬件。
+static QString ut_preGenerateGpuInfo()
+{
+    return QString::fromUtf8("Model: UT-GPU\nVendor: UT");
+}
+
 static qint64 ut_qdt_now(void *obj)
 {
     Q_UNUSED(obj);
@@ -133,6 +147,8 @@ public:
         m_stub.set(ADDR(CmdTool, loadCmdInfo), ut_ct_loadCmdInfo);
         // 生成器构造走轻量路径, 不触发 dmidecode 子进程(generateDevice 会真实建生成器)
         m_stub.set(ADDR(Common, boardVendorType), ut_boardVendorType);
+        // 显卡生成的 glxinfo 兜底不探测真实硬件(见 ut_preGenerateGpuInfo 注释)
+        m_stub.set(ADDR(CommonTools, preGenerateGpuInfo), ut_preGenerateGpuInfo);
         m_thread = new LoadInfoThread;
         QObject::connect(m_thread, &LoadInfoThread::finished, [&](const QString &msg) {
             ++m_finishEmits;

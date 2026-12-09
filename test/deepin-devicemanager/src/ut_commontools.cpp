@@ -460,7 +460,10 @@ static QDBusMessage ut_if_callWal(QDBusInterface *, QDBus::CallMode, const QStri
                               : QDBusMessage().createErrorReply(QStringLiteral("org.freedesktop.DBus.Error.Failed"), QStringLiteral("stub error reply"));
 }
 
-// 注: preGenerateGpuInfo 内部有 static 缓存, 本用例必须最先执行且只断言一次
+// 注: preGenerateGpuInfo 的缓存是函数局部 static, 测试侧无法重置。大测试二进制内若更早
+// 的用例以真实 glxinfo 调用过它(如经 DeviceGenerator::getGpuInfoFromCustom 兜底), 这里
+// 就会命中脏缓存。已知的间接调用方 UT_LoadInfoThread 重载路径已打桩该函数; 新增会触发
+// 显卡生成的用例时同样需要打桩。
 TEST_F(UT_CommonTools, preGenerateGpuInfo_stubsOk_infoConcatenated)
 {
     // Arrange: glxinfo 正常输出 + DeviceInfo DBus 可用

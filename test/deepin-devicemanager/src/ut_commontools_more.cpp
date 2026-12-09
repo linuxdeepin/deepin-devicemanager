@@ -8,8 +8,10 @@
 //           (静态缓存二次调用)、getGpuBaseInfo(键值解析)、feedback(接口无效)
 // 桩策略: QProcess(启动/等待/读取输出) 注入构造 hexdump/
 //         glxinfo 输出; QDBusInterface::isValid/call 控制分支; addMonitor 采集计数。
-// 注: preGenerateGpuInfo 有函数级 static 缓存, 本文件与 ut_commontools.cpp 的
-//     preGenerateGpuInfo 用例使用相同的 glxinfo/DBus 内容, 保证任意执行顺序下断言一致。
+// 注: preGenerateGpuInfo 有进程级 static 缓存(函数局部 static, 测试侧无法重置), 本文件与
+//     ut_commontools.cpp 的 preGenerateGpuInfo 用例使用相同的 glxinfo/DBus 内容, 保证两者
+//     任意先后顺序下断言一致; 两者都依赖此前没有用例以真实 glxinfo 调用过该函数
+//     (间接调用方须打桩, 见 ut_loadinfothread.cpp 的 ut_preGenerateGpuInfo)。
 //
 // 用例清单(用例数声明, 依据源码分支):
 //  - parseEDID: 空输入列表; isHW 行 token 数不为 9 跳过; -C 非法行跳过;
