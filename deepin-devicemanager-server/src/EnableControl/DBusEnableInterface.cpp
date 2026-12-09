@@ -1,4 +1,4 @@
-// SPDX-FileCopyrightText: 2022 UnionTech Software Technology Co., Ltd.
+// SPDX-FileCopyrightText: 2022-2026 UnionTech Software Technology Co., Ltd.
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 
@@ -7,7 +7,9 @@
 #include "DeviceInfoManager.h"
 #include "MainJob.h"
 #include "EnableUtils.h"
-#include "DriverDBusInterface.h"
+#include "SysfsUtils.h"
+
+#include <QRegularExpression>
 
 #include <QFile>
 #include <QDir>
@@ -15,6 +17,8 @@
 #include <QDateTime>
 #include <QDBusConnection>
 #include <QDBusConnectionInterface>
+
+#include <polkit-qt5-1/PolkitQt1/Authority>
 
 // 系统库文件
 #include <cups.h>
@@ -40,7 +44,7 @@ QString DBusEnableInterface::getAuthorizedInfo()
 
 bool DBusEnableInterface::enable(const QString& hclass, const QString& name, const QString& path, const QString& value, bool enable_device, const QString strDriver)
 {
-    if (!isRootCaller() && !DriverDBusInterface::authority())
+    if (!checkAuthorization())
         return false;
 
     // 网卡通过ioctl禁用
@@ -56,13 +60,17 @@ bool DBusEnableInterface::enable(const QString& hclass, const QString& name, con
         sPath = path;
     }
 
+    const QString canonical = SysfsUtils::canonicalDevicePath(sPath);
+    if (canonical.isEmpty())
+        return false;
+
     // 判断是内置设备，还是外设，内置设备通过remove文件禁用，外设通过authorized文件禁用
     bool res = false;
-    if(QFile::exists("/sys" + sPath + QString("/authorized"))){
+    if(QFile::exists(canonical + QString("/authorized"))){
         modifyPath(sPath);
         res = authorizedEnable(hclass, name, sPath, value, enable_device, strDriver);
     }else/* if(QFile::exists("/sys" + sPath + QString("/remove")))*/{
-        res = removeEnable(hclass, name, path, value, enable_device, strDriver);
+        res = removeEnable(hclass, name, sPath, value, enable_device, strDriver);
     }
     emit update();
     return res;
@@ -70,7 +78,7 @@ bool DBusEnableInterface::enable(const QString& hclass, const QString& name, con
 
 Q_SCRIPTABLE bool DBusEnableInterface::enablePrinter(const QString& hclass, const QString& name, const QString& path, bool enable_device)
 {
-    if (!isRootCaller() && !DriverDBusInterface::authority())
+    if (!checkAuthorization())
         return false;
 
     ipp_op_t op = enable_device ? IPP_OP_RESUME_PRINTER : IPP_OP_PAUSE_PRINTER;
@@ -113,10 +121,10 @@ bool DBusEnableInterface::authorizedEnable(const QString& hclass, const QString&
 {
     // 通过authorized文件启用禁用设备
     // 0:表示禁用 ，1:表示启用
-    QFile file("/sys" + path+QString("/authorized"));
-    if(!file.open(QIODevice::ReadWrite)){
+    if (!SysfsUtils::writeDeviceAttribute(path, QStringLiteral("authorized"),
+                                         enable_device ? "1" : "0"))
         return false;
-    }
+
     if(enable_device){
         /*
          启用的流程为：以 /devices/pci0000:00/0000:00:14.0/usb1/1-5/1-5:1.0 为例
@@ -124,29 +132,13 @@ bool DBusEnableInterface::authorizedEnable(const QString& hclass, const QString&
          第二步: 向 /sys/devices/pci0000:00/0000:00:14.0/usb1/1-5/authorized 文件中写 0
          第三步: 向 /sys/devices/pci0000:00/0000:00:14.0/usb1/1-5/authorized 文件中写 1
          */
-        // 第一步
-        file.write("1");
-        file.close();
-
-        // 第二步
-        QFileInfo fi(path);
-        QString pop = fi.path();
-        QFile fpop("/sys" + pop + QString("/authorized"));
-        if(!fpop.open(QIODevice::ReadWrite))
+        const QString parentPath = QFileInfo(path).path();
+        if (!SysfsUtils::writeDeviceAttribute(parentPath, QStringLiteral("authorized"), "0")
+                || !SysfsUtils::writeDeviceAttribute(parentPath, QStringLiteral("authorized"), "1"))
             return false;
-        fpop.write("0");
-        fpop.close();
-
-        // 第三步
-        if(!fpop.open(QIODevice::ReadWrite))
-            return false;
-        fpop.write("1");
-        fpop.close();
 
         EnableSqlManager::getInstance()->removeDataFromAuthorizedTable(unique_id);
     }else{
-        file.write("0");
-        file.close();
         EnableSqlManager::getInstance()->insertDataToAuthorizedTable(hclass,name,path,unique_id,true, strDriver);
     }
     return true;
@@ -156,21 +148,14 @@ bool DBusEnableInterface::removeEnable(const QString& hclass, const QString& nam
 {
     if(enable){
         // 1. 先rescan 向rescan写入1,则重新加载
-        QFile file("/sys/bus/pci/rescan");
-        if(!file.open(QIODevice::WriteOnly)){
+        if (!SysfsUtils::writeDeviceAttribute(QStringLiteral("/bus/pci"),
+                                              QStringLiteral("rescan"), "1"))
             return false;
-        }
-        file.write("1");
-        file.close();
 
         // platform disable with reset
-        if(path.contains("platform")){
-            QFile filep("/sys" + path + QString("/reset"));
-            if(!filep.open(QIODevice::WriteOnly)){
-                return false;
-            }
-            filep.write("1");
-            filep.close();
+        if(path.contains("platform")
+                && !SysfsUtils::writeDeviceAttribute(path, QStringLiteral("reset"), "1")) {
+            return false;
         }
         EnableSqlManager::getInstance()->removeDateFromRemoveTable(path);
 
@@ -184,24 +169,15 @@ bool DBusEnableInterface::removeEnable(const QString& hclass, const QString& nam
         QStringList rpList;
         EnableSqlManager::getInstance()->removePathList(rpList);
         foreach(const QString& path,rpList){
-            QFile filerp("/sys" + path+QString("/remove"));
-            if(filerp.open(QIODevice::WriteOnly)){
-                filerp.write("1");
-                filerp.close();
-            }
+            SysfsUtils::writeDeviceAttribute(path, QStringLiteral("remove"), "1");
         }
     }else{
         // 1. 直接remove写入
         // 通过remove文件禁用
         // 1:表示禁用 ，0:表示启用
         qInfo() << "" << "/sys" + path + QString("/remove");
-//        return false;
-        QFile file("/sys" + path + QString("/remove"));
-        if(!file.open(QIODevice::WriteOnly)){
+        if (!SysfsUtils::writeDeviceAttribute(path, QStringLiteral("remove"), "1"))
             return false;
-        }
-        file.write("1");
-        file.close();
 
         // 2. 持久化保存
         EnableSqlManager::getInstance()->insertDataToRemoveTable(hclass, name, path, unique_id, strDriver);
@@ -225,6 +201,9 @@ bool DBusEnableInterface::ioctlEnableNetwork(const QString& hclass, const QStrin
 
 void DBusEnableInterface::construct_uri(char *buffer, size_t buflen, const char *base, const char *value)
 {
+    if (!buffer || buflen == 0)
+        return;
+
     char *d = buffer;
     const unsigned char *s = (const unsigned char *)value;
     if (strlen(base) < buflen) {
@@ -255,6 +234,8 @@ void DBusEnableInterface::construct_uri(char *buffer, size_t buflen, const char 
 
     if (d < buffer + buflen)
         *d = '\0';
+    else
+        buffer[buflen - 1] = '\0';
 }
 
 void DBusEnableInterface::modifyPath(QString& path)
@@ -262,9 +243,35 @@ void DBusEnableInterface::modifyPath(QString& path)
     path.replace(QRegExp("[1-9]$"),"0");
 }
 
-bool DBusEnableInterface::isRootCaller()
+bool DBusEnableInterface::isSafeSysfsPath(const QString &path)
 {
-    if (connection().interface()->serviceUid(message().service()).value() == 0)
+    return !SysfsUtils::canonicalDevicePath(path).isEmpty();
+}
+
+bool DBusEnableInterface::writeSysfs(const QString &path, const char *value)
+{
+    const QString devicePath = path.left(path.lastIndexOf('/'));
+    return SysfsUtils::writeDeviceAttribute(devicePath, QFileInfo(path).fileName(), value);
+}
+
+bool DBusEnableInterface::checkAuthorization()
+{
+    const QString sender = message().service();
+    if (sender.isEmpty())
+        return false;
+
+    auto uidReply = connection().interface()->serviceUid(sender);
+    if (!uidReply.isValid()) {
+        qWarning() << "D-Bus serviceUid query failed for" << sender
+                   << ":" << uidReply.error().message();
+        return false;
+    }
+    if (uidReply.value() == 0)
         return true;
-    return false;
+
+    PolkitQt1::Authority::Result result = PolkitQt1::Authority::instance()->checkAuthorizationSync(
+        "com.deepin.deepin-devicemanager.checkAuthentication",
+        PolkitQt1::SystemBusNameSubject(sender),
+        PolkitQt1::Authority::AllowUserInteraction);
+    return result == PolkitQt1::Authority::Yes;
 }

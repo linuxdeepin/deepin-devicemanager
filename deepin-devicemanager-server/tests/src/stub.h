@@ -1,4 +1,4 @@
-// SPDX-FileCopyrightText: 2022 UnionTech Software Technology Co., Ltd.
+// SPDX-FileCopyrightText: 2022-2026 UnionTech Software Technology Co., Ltd.
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 
@@ -66,7 +66,7 @@
 #define REPLACE_FAR(t, fn, fn_stub) \
     *fn = 0x49; \
     *(fn + 1) = 0xbb; \
-    *(long long *)(fn + 2) = (long long)fn_stub; \
+    std::memcpy(fn + 2, &fn_stub, sizeof(fn_stub)); \
     *(fn + 10) = 0x41; \
     *(fn + 11) = 0xff; \
     *(fn + 12) = 0xe3; \
@@ -75,7 +75,8 @@
 //5 byte(jmp rel32)
 #define REPLACE_NEAR(t, fn, fn_stub) \
     *fn = 0xE9; \
-    *(int *)(fn + 1) = (int)(fn_stub - fn - CODESIZE_MIN); \
+    const int offset = (int)(fn_stub - fn - CODESIZE_MIN); \
+    std::memcpy(fn + 1, &offset, sizeof(offset)); \
     //CACHEFLUSH((char *)fn, CODESIZE);
 #endif
 

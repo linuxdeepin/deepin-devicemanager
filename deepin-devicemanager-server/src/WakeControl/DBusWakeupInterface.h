@@ -1,4 +1,4 @@
-// SPDX-FileCopyrightText: 2022 UnionTech Software Technology Co., Ltd.
+// SPDX-FileCopyrightText: 2022-2026 UnionTech Software Technology Co., Ltd.
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 
@@ -41,6 +41,7 @@ public slots:
     Q_SCRIPTABLE int isNetworkWakeup(const QString& logicalName);
 
 private:
+    bool checkAuthorization(bool readOnly = false);
 
     /**
      * @brief saveWakeupInfo 保存数据到数据库

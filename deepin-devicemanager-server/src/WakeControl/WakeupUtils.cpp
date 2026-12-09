@@ -1,15 +1,21 @@
-// SPDX-FileCopyrightText: 2022 UnionTech Software Technology Co., Ltd.
+// SPDX-FileCopyrightText: 2022-2026 UnionTech Software Technology Co., Ltd.
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 #include "WakeupUtils.h"
 #include "EnableSqlManager.h"
+#include "SysfsUtils.h"
 
 #include <QStringList>
 #include <QMap>
 #include <QFile>
+#include <QFileInfo>
 #include <QDebug>
 #include <QCryptographicHash>
+
+#include <sys/stat.h>
+#include <fcntl.h>
+#include <unistd.h>
 
 #define LEAST_NUM 10
 
@@ -68,34 +74,41 @@ void WakeupUtils::updateWakeupDeviceInfo(const QString &info)
 
 bool WakeupUtils::wakeupPath(const QString &syspath, QString &wakeuppath)
 {
+    if (syspath.contains(".."))
+        return false;
+
     int index = syspath.lastIndexOf('/');
     if (index < 1) {
         return false;
     }
 
-    wakeuppath = QString("/sys") + syspath.left(index) + QString("/power/wakeup");
-    if (!QFile::exists(wakeuppath))
+    const QString canonical = SysfsUtils::canonicalDevicePath(syspath.left(index));
+    if (canonical.isEmpty())
         return false;
-    return true;
+
+    wakeuppath = canonical + QStringLiteral("/power/wakeup");
+
+    return QFile::exists(wakeuppath);
 }
 
 bool WakeupUtils::writeWakeupFile(const QString &path, bool wakeup)
 {
-    QFile file(path);
-    if (!file.open(QIODevice::ReadWrite)) {
+    QFile file;
+    const int fd = open(path.toLocal8Bit().constData(), O_RDWR | O_NOFOLLOW | O_CLOEXEC);
+    struct stat fileStat;
+    if (fd < 0 || fstat(fd, &fileStat) != 0 || !S_ISREG(fileStat.st_mode)
+            || !file.open(fd, QIODevice::ReadWrite, QFileDevice::DontCloseHandle)) {
+        if (fd >= 0)
+            ::close(fd);
         return false;
     }
 
-    qint64 size = -1;
-    if (wakeup)
-        size = file.write("enabled");
-    else
-        size = file.write("disabled");
+    const QByteArray value(wakeup ? "enabled" : "disabled");
+    const qint64 size = file.write(value);
     file.close();
+    ::close(fd);
 
-    if (size < 1)
-        return false;
-    return true;
+    return size == value.size();
 }
 
 WakeupUtils::EthStatus WakeupUtils::wakeOnLanIsOpen(const QString &logicalName)
@@ -108,13 +121,15 @@ WakeupUtils::EthStatus WakeupUtils::wakeOnLanIsOpen(const QString &logicalName)
     struct ifreq ifr;
     struct ethtool_wolinfo wolinfo;
     memset(&ifr, 0, sizeof(ifr));
-    strcpy(ifr.ifr_name, logicalName.toStdString().c_str());
+    strncpy(ifr.ifr_name, logicalName.toStdString().c_str(), IFNAMSIZ - 1);
     wolinfo.cmd = ETHTOOL_GWOL;
     ifr.ifr_data = reinterpret_cast<char *>(&wolinfo);
     if (0 != ioctl(fd, SIOCETHTOOL, &ifr)) {
+        close(fd);
         return ES_IOCTL_ERROR;
     }
 
+    close(fd);
     if (47 != wolinfo.supported) {
         return ES_NOT_SUPPORT_WAKE_ON;
     }
@@ -137,7 +152,7 @@ bool WakeupUtils::setWakeOnLan(const QString &logicalName, bool open)
     struct ifreq ifr;
     struct ethtool_wolinfo wolinfo;
     memset(&ifr, 0, sizeof(ifr));
-    strcpy(ifr.ifr_name, logicalName.toStdString().c_str());
+    strncpy(ifr.ifr_name, logicalName.toStdString().c_str(), IFNAMSIZ - 1);
     wolinfo.cmd = ETHTOOL_SWOL;
     if (open)
         wolinfo.wolopts = 0 | WAKE_MAGIC;
@@ -145,9 +160,9 @@ bool WakeupUtils::setWakeOnLan(const QString &logicalName, bool open)
         wolinfo.wolopts = 0;
     ifr.ifr_data = reinterpret_cast<char *>(&wolinfo);
 
-    if (0 == ioctl(fd, SIOCETHTOOL, &ifr))
-        return true;
-    return false;
+    const bool result = ioctl(fd, SIOCETHTOOL, &ifr) == 0;
+    close(fd);
+    return result;
 }
 
 bool WakeupUtils::getMapInfo(const QString &item, QMap<QString, QString> &mapInfo)

@@ -1,9 +1,10 @@
-// SPDX-FileCopyrightText: 2022 UnionTech Software Technology Co., Ltd.
+// SPDX-FileCopyrightText: 2022-2026 UnionTech Software Technology Co., Ltd.
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 #include "EnableUtils.h"
 #include "EnableSqlManager.h"
+#include "SysfsUtils.h"
 
 #include <QStringList>
 #include <QMap>
@@ -93,12 +94,8 @@ void EnableUtils::disableOutDevice(const QString &info)
 
         // 先判断设备是否被记录在数据库，如果在则禁用
         if (EnableSqlManager::getInstance()->uniqueIDExisted(uniqueID)) {
-            QFile file("/sys" + path + QString("/authorized"));
-            if (!file.open(QIODevice::ReadWrite)) {
-                return;
-            }
-            file.write("0");
-            file.close();
+            if (!SysfsUtils::writeDeviceAttribute(path, QStringLiteral("authorized"), "0"))
+                continue;
             // 更数据库信息，方式更换usb接口
             EnableSqlManager::getInstance()->updateDataToAuthorizedTable(uniqueID, path);
         }
@@ -132,16 +129,8 @@ void EnableUtils::disableInDevice()
     QList<QPair<QString, QString> > lstRemovePair;
     EnableSqlManager::getInstance()->removePathUniqueIDList(lstRemovePair);
     for (QList<QPair<QString, QString>>::iterator it = lstRemovePair.begin() ; it != lstRemovePair.end(); ++it) {
-        QString pathT = "/sys" + (*it).first + QString("/remove");
-        if (!QFile::exists(pathT)) {
-            pathT = "/sys" + (*it).first + QString("/reset");
-        }
-
-        QFile file(pathT);
-        if (file.open(QIODevice::WriteOnly)) {
-            file.write("1");
-            file.close();
-        }
+        if (!SysfsUtils::writeDeviceAttribute((*it).first, QStringLiteral("remove"), "1"))
+            SysfsUtils::writeDeviceAttribute((*it).first, QStringLiteral("reset"), "1");
     }
 }
 
@@ -152,7 +141,8 @@ bool EnableUtils::ioctlOperateNetworkLogicalName(const QString &logicalName, boo
     if (fd < 0)
         return false;
     struct ifreq ifr;
-    strcpy(ifr.ifr_name, logicalName.toStdString().c_str());
+    memset(&ifr, 0, sizeof(ifr));
+    strncpy(ifr.ifr_name, logicalName.toStdString().c_str(), IFNAMSIZ - 1);
 
     short flag;
     if (enable) {
@@ -176,6 +166,7 @@ bool EnableUtils::ioctlOperateNetworkLogicalName(const QString &logicalName, boo
         close(fd);
         return false;
     }
+    close(fd);
     return true;
 }
 
