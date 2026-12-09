@@ -1,4 +1,4 @@
-// SPDX-FileCopyrightText: 2022 UnionTech Software Technology Co., Ltd.
+// SPDX-FileCopyrightText: 2022-2026 UnionTech Software Technology Co., Ltd.
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 
@@ -8,6 +8,7 @@
 #include "MainJob.h"
 #include "EnableUtils.h"
 #include "DriverDBusInterface.h"
+#include "SecurityUtils.h"
 
 #include <QFile>
 #include <QDir>
@@ -15,6 +16,8 @@
 #include <QDateTime>
 #include <QDBusConnection>
 #include <QDBusConnectionInterface>
+
+#include <polkit-qt5-1/PolkitQt1/Authority>
 
 // 系统库文件
 #include <cups.h>
@@ -40,7 +43,7 @@ QString DBusEnableInterface::getAuthorizedInfo()
 
 bool DBusEnableInterface::enable(const QString& hclass, const QString& name, const QString& path, const QString& value, bool enable_device, const QString strDriver)
 {
-    if (!isRootCaller() && !DriverDBusInterface::authority())
+    if (!checkAuthorization())
         return false;
 
     // 网卡通过ioctl禁用
@@ -54,6 +57,12 @@ bool DBusEnableInterface::enable(const QString& hclass, const QString& name, con
     QString sPath = EnableSqlManager::getInstance()->authorizedPath(value);
     if(sPath.isEmpty()){
         sPath = path;
+    }
+
+    // 安全校验：path 来自 D-Bus 调用方，必须限制在 /sys 内的真实设备路径
+    if (!isSafeSysfsPath(sPath)) {
+        qWarning() << "enable: unsafe sysfs path rejected:" << sPath;
+        return false;
     }
 
     // 判断是内置设备，还是外设，内置设备通过remove文件禁用，外设通过authorized文件禁用
@@ -70,7 +79,7 @@ bool DBusEnableInterface::enable(const QString& hclass, const QString& name, con
 
 Q_SCRIPTABLE bool DBusEnableInterface::enablePrinter(const QString& hclass, const QString& name, const QString& path, bool enable_device)
 {
-    if (!isRootCaller() && !DriverDBusInterface::authority())
+    if (!checkAuthorization())
         return false;
 
     ipp_op_t op = enable_device ? IPP_OP_RESUME_PRINTER : IPP_OP_PAUSE_PRINTER;
@@ -111,10 +120,21 @@ Q_SCRIPTABLE bool DBusEnableInterface::isDeviceEnabled(const QString& unique_id)
 
 bool DBusEnableInterface::authorizedEnable(const QString& hclass, const QString& name, const QString& path, const QString& unique_id, bool enable_device, const QString strDriver)
 {
+    // 安全校验：防止 sysfs 路径穿越攻击
+    if (!isSafeSysfsPath(path)) {
+        qWarning() << "authorizedEnable: unsafe sysfs path rejected:" << path;
+        return false;
+    }
+
     // 通过authorized文件启用禁用设备
     // 0:表示禁用 ，1:表示启用
     QFile file("/sys" + path+QString("/authorized"));
     if(!file.open(QIODevice::ReadWrite)){
+        return false;
+    }
+    if (!isSafeOpenedFd(static_cast<int>(file.handle()))) {
+        qWarning() << "authorizedEnable: opened fd escapes /sys:" << path;
+        file.close();
         return false;
     }
     if(enable_device){
@@ -134,6 +154,11 @@ bool DBusEnableInterface::authorizedEnable(const QString& hclass, const QString&
         QFile fpop("/sys" + pop + QString("/authorized"));
         if(!fpop.open(QIODevice::ReadWrite))
             return false;
+        if (!isSafeOpenedFd(static_cast<int>(fpop.handle()))) {
+            qWarning() << "authorizedEnable: parent fd escapes /sys:" << pop;
+            fpop.close();
+            return false;
+        }
         fpop.write("0");
         fpop.close();
 
@@ -154,6 +179,12 @@ bool DBusEnableInterface::authorizedEnable(const QString& hclass, const QString&
 
 bool DBusEnableInterface::removeEnable(const QString& hclass, const QString& name, const QString& path, const QString& unique_id, bool enable, const QString strDriver)
 {
+    // 安全校验：防止 sysfs 路径穿越攻击
+    if (!isSafeSysfsPath(path)) {
+        qWarning() << "removeEnable: unsafe sysfs path rejected:" << path;
+        return false;
+    }
+
     if(enable){
         // 1. 先rescan 向rescan写入1,则重新加载
         QFile file("/sys/bus/pci/rescan");
@@ -167,6 +198,11 @@ bool DBusEnableInterface::removeEnable(const QString& hclass, const QString& nam
         if(path.contains("platform")){
             QFile filep("/sys" + path + QString("/reset"));
             if(!filep.open(QIODevice::WriteOnly)){
+                return false;
+            }
+            if (!isSafeOpenedFd(static_cast<int>(filep.handle()))) {
+                qWarning() << "removeEnable: reset fd escapes /sys:" << path;
+                filep.close();
                 return false;
             }
             filep.write("1");
@@ -183,9 +219,19 @@ bool DBusEnableInterface::removeEnable(const QString& hclass, const QString& nam
         // 由于rescan会将所有的remove数据都回复，因此需要重新禁用其它设备
         QStringList rpList;
         EnableSqlManager::getInstance()->removePathList(rpList);
-        foreach(const QString& path,rpList){
-            QFile filerp("/sys" + path+QString("/remove"));
+        foreach(const QString& rpPath,rpList){
+            // 数据库中的历史 path 同样需要校验，避免旧记录绕过入口检查
+            if (!isSafeSysfsPath(rpPath)) {
+                qWarning() << "removeEnable: unsafe stored sysfs path rejected:" << rpPath;
+                continue;
+            }
+            QFile filerp("/sys" + rpPath+QString("/remove"));
             if(filerp.open(QIODevice::WriteOnly)){
+                if (!isSafeOpenedFd(static_cast<int>(filerp.handle()))) {
+                    qWarning() << "removeEnable: replay fd escapes /sys:" << rpPath;
+                    filerp.close();
+                    continue;
+                }
                 filerp.write("1");
                 filerp.close();
             }
@@ -198,6 +244,11 @@ bool DBusEnableInterface::removeEnable(const QString& hclass, const QString& nam
 //        return false;
         QFile file("/sys" + path + QString("/remove"));
         if(!file.open(QIODevice::WriteOnly)){
+            return false;
+        }
+        if (!isSafeOpenedFd(static_cast<int>(file.handle()))) {
+            qWarning() << "removeEnable: remove fd escapes /sys:" << path;
+            file.close();
             return false;
         }
         file.write("1");
@@ -255,6 +306,8 @@ void DBusEnableInterface::construct_uri(char *buffer, size_t buflen, const char 
 
     if (d < buffer + buflen)
         *d = '\0';
+    else
+        buffer[buflen - 1] = '\0';
 }
 
 void DBusEnableInterface::modifyPath(QString& path)
@@ -262,9 +315,29 @@ void DBusEnableInterface::modifyPath(QString& path)
     path.replace(QRegExp("[1-9]$"),"0");
 }
 
-bool DBusEnableInterface::isRootCaller()
+bool DBusEnableInterface::checkAuthorization()
 {
-    if (connection().interface()->serviceUid(message().service()).value() == 0)
+    // 查询失败时必须拒绝，避免 QDBusReply 默认值 0 被当作 root
+    const QString sender = message().service();
+    if (sender.isEmpty()) {
+        qWarning() << "Empty D-Bus caller, rejecting";
+        return false;
+    }
+
+    auto uidReply = connection().interface()->serviceUid(sender);
+    if (!uidReply.isValid()) {
+        qWarning() << "D-Bus serviceUid query failed for" << sender
+                   << "error:" << uidReply.error().name() << ", rejecting";
+        return false;
+    }
+    if (uidReply.value() == 0) {
         return true;
-    return false;
+    }
+
+    // 关键：polkit subject 必须是实际调用方，而不是按进程名找到的 GUI PID
+    PolkitQt1::Authority::Result result = PolkitQt1::Authority::instance()->checkAuthorizationSync(
+        "com.deepin.deepin-devicemanager.checkAuthentication",
+        PolkitQt1::SystemBusNameSubject(sender),
+        PolkitQt1::Authority::AllowUserInteraction);
+    return result == PolkitQt1::Authority::Yes;
 }

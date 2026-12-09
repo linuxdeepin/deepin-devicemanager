@@ -1,5 +1,5 @@
 // Copyright (C) 2019 ~ 2020 Uniontech Software Technology Co.,Ltd.
-// SPDX-FileCopyrightText: 2022 UnionTech Software Technology Co., Ltd.
+// SPDX-FileCopyrightText: 2022-2026 UnionTech Software Technology Co., Ltd.
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 
@@ -116,7 +116,12 @@ private:
      */
     void modifyPath(QString& path);
 
-    bool isRootCaller();
+    /**
+     * @brief checkAuthorization 绑定实际 D-Bus 调用方的权限校验
+     *
+     * UID 查询失败时拒绝；非 root 调用方使用 SystemBusNameSubject 做 polkit 认证。
+     */
+    bool checkAuthorization();
 };
 
 #endif // DBUSENABLEINTERFACE_H

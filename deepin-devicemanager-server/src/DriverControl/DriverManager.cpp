@@ -8,6 +8,7 @@
 #include "DriverManager.h"
 #include "Utils.h"
 #include "ModCore.h"
+#include "SecurityUtils.h"
 #include "DebInstaller.h"
 #include "DriverInstaller.h"
 #include "DeviceInfoManager.h"
@@ -22,6 +23,7 @@
 #include <QDebug>
 #include <QPair>
 #include <QJsonObject>
+#include <QUrl>
 #include <QNetworkAccessManager>
 #include <QNetworkReply>
 #include <QJsonDocument>
@@ -178,6 +180,15 @@ bool DriverManager::unInstallDriver(const QString &modulename)
 {
     bool bsuccess = false;
     sigProgressDetail(5, "");
+    // 模块名来自 D-Bus：允许可选的 .ko 后缀，其余必须是合法模块名
+    QString baseName = modulename;
+    if (baseName.endsWith(QLatin1String(".ko")))
+        baseName.chop(3);
+    if (!isValidModName(baseName)) {
+        errmsg = QString("Invalid module name: %1").arg(modulename);
+        sigFinished(false, errmsg);
+        return false;
+    }
     QString modulePath = mp_modcore->modGetPath(modulename);
     //失败返回空
     QString modulePackageName = Utils::file2PackageName(modulePath);
@@ -309,6 +320,15 @@ bool DriverManager::installDriver(const QString &filepath)
 
 void DriverManager::installDriver(const QString &pkgName, const QString &version)
 {
+    // 包名/版本来自 D-Bus，先做白名单校验
+    if (!isValidPackageName(pkgName)) {
+        qWarning() << "installDriver: invalid package name:" << pkgName;
+        return;
+    }
+    if (!version.isEmpty() && !isValidPackageVersion(version)) {
+        qWarning() << "installDriver: invalid package version:" << version;
+        return;
+    }
     if (!mp_driverOperateThread->isRunning())
         mp_driverOperateThread->start();
     mp_driverInstaller->installPackage(pkgName, version);
@@ -398,6 +418,9 @@ bool DriverManager::isSigned(const QString &filepath)
 }
 bool DriverManager::isArchMatched(const QString &path)
 {
+    // 只解析普通文件，避免目录/FIFO/设备节点阻塞 root 进程
+    if (!isRegularFile(path))
+        return false;
     QMimeDatabase typedb;
     QMimeType filetype = typedb.mimeTypeForFile(path);
     if (filetype.filterString().contains("deb"))
@@ -407,6 +430,9 @@ bool DriverManager::isArchMatched(const QString &path)
 
 bool DriverManager::isDebValid(const QString &filePath)
 {
+    // 只解析普通文件，避免目录/FIFO/设备节点阻塞 root 进程
+    if (!isRegularFile(filePath))
+        return false;
     QMimeDatabase typedb;
     QMimeType filetype = typedb.mimeTypeForFile(filePath);
     if (filetype.filterString().contains("deb"))
@@ -802,8 +828,8 @@ bool DriverManager::uninstallPrinter(const QString &vendor, const QString &model
     };
 
     QString url = "http://drive-pre.uniontech.com/api/v1/drive/search?arch=" + archMap[Utils::machineArch()];
-    url += "&desc=" + model;
-    url += "&deb_manufacturer=" + vendor;
+    url += "&desc=" + QString::fromLatin1(QUrl::toPercentEncoding(model));
+    url += "&deb_manufacturer=" + QString::fromLatin1(QUrl::toPercentEncoding(vendor));
     QNetworkRequest request(url);
     request.setHeader(QNetworkRequest::ContentTypeHeader, "application/json");
     QNetworkAccessManager networkManager;
@@ -890,9 +916,12 @@ QList<DriverManager::TDriverInfo> DriverManager::parsePrinterInfo(const QByteArr
  */
 bool DriverManager::printerHasInstalled(const QString &packageName)
 {
+    // 包名来自远端响应，先做白名单校验，避免被当作 dpkg 选项
+    if (!isValidPackageName(packageName))
+        return false;
+
     QProcess p;
-    QString cmd = "sudo dpkg -s " + packageName;
-    p.start(cmd);
+    p.start("dpkg", QStringList() << "-s" << "--" << packageName);
     p.waitForFinished(-1);
 
     QByteArray r = p.readAll();
@@ -906,8 +935,11 @@ bool DriverManager::printerHasInstalled(const QString &packageName)
  */
 bool DriverManager::installPrinter(const QString &packageName)
 {
+    if (!isValidPackageName(packageName))
+        return false;
+
     QProcess p;
-    p.start("sudo apt install " + packageName);
+    p.start("apt", QStringList() << "install" << "--" << packageName);
     p.waitForFinished(-1);
 
     return printerHasInstalled(packageName);
@@ -920,8 +952,11 @@ bool DriverManager::installPrinter(const QString &packageName)
  */
 bool DriverManager::unInstallPrinter(const QString &packageName)
 {
+    if (!isValidPackageName(packageName))
+        return false;
+
     QProcess p;
-    p.start("sudo dpkg -r " + packageName);
+    p.start("dpkg", QStringList() << "-r" << "--" << packageName);
     p.waitForFinished(-1);
 
     return !printerHasInstalled(packageName);

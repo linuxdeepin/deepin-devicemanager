@@ -1,13 +1,15 @@
-// SPDX-FileCopyrightText: 2022 UnionTech Software Technology Co., Ltd.
+// SPDX-FileCopyrightText: 2022-2026 UnionTech Software Technology Co., Ltd.
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 #include "WakeupUtils.h"
+#include "SecurityUtils.h"
 #include "EnableSqlManager.h"
 
 #include <QStringList>
 #include <QMap>
 #include <QFile>
+#include <QFileInfo>
 #include <QDebug>
 #include <QCryptographicHash>
 
@@ -68,14 +70,29 @@ void WakeupUtils::updateWakeupDeviceInfo(const QString &info)
 
 bool WakeupUtils::wakeupPath(const QString &syspath, QString &wakeuppath)
 {
+    // syspath 来自外部调用，拒绝 ".." 路径穿越
+    if (syspath.contains(QLatin1String(".."))) {
+        qWarning() << "Invalid syspath contains '..':" << syspath;
+        return false;
+    }
+
     int index = syspath.lastIndexOf('/');
     if (index < 1) {
         return false;
     }
 
-    wakeuppath = QString("/sys") + syspath.left(index) + QString("/power/wakeup");
-    if (!QFile::exists(wakeuppath))
+    const QString candidate = QString("/sys") + syspath.left(index) + QString("/power/wakeup");
+
+    // 解析符号链接后必须仍位于 /sys 之下
+    const QString canonical = QFileInfo(candidate).canonicalFilePath();
+    if (canonical.isEmpty() || !canonical.startsWith(QStringLiteral("/sys/"))) {
+        qWarning() << "Wakeup path escapes /sys:" << candidate;
         return false;
+    }
+    if (!QFile::exists(candidate))
+        return false;
+
+    wakeuppath = candidate;
     return true;
 }
 
@@ -83,6 +100,11 @@ bool WakeupUtils::writeWakeupFile(const QString &path, bool wakeup)
 {
     QFile file(path);
     if (!file.open(QIODevice::ReadWrite)) {
+        return false;
+    }
+    if (!isSafeOpenedFd(static_cast<int>(file.handle()))) {
+        qWarning() << "writeWakeupFile: opened fd escapes /sys:" << path;
+        file.close();
         return false;
     }
 
@@ -100,6 +122,11 @@ bool WakeupUtils::writeWakeupFile(const QString &path, bool wakeup)
 
 WakeupUtils::EthStatus WakeupUtils::wakeOnLanIsOpen(const QString &logicalName)
 {
+    if (!isValidInterfaceName(logicalName)) {
+        qWarning() << "Invalid interface name:" << logicalName;
+        return ES_IOCTL_ERROR;
+    }
+
     int fd = socket(AF_INET, SOCK_DGRAM, 0);
     if (fd < 0) {
         return ES_SOCKET_FAILED;
@@ -108,7 +135,8 @@ WakeupUtils::EthStatus WakeupUtils::wakeOnLanIsOpen(const QString &logicalName)
     struct ifreq ifr;
     struct ethtool_wolinfo wolinfo;
     memset(&ifr, 0, sizeof(ifr));
-    strcpy(ifr.ifr_name, logicalName.toStdString().c_str());
+    strncpy(ifr.ifr_name, logicalName.toStdString().c_str(), IFNAMSIZ - 1);
+    ifr.ifr_name[IFNAMSIZ - 1] = '\0';
     wolinfo.cmd = ETHTOOL_GWOL;
     ifr.ifr_data = reinterpret_cast<char *>(&wolinfo);
     if (0 != ioctl(fd, SIOCETHTOOL, &ifr)) {
@@ -130,6 +158,11 @@ WakeupUtils::EthStatus WakeupUtils::wakeOnLanIsOpen(const QString &logicalName)
 
 bool WakeupUtils::setWakeOnLan(const QString &logicalName, bool open)
 {
+    if (!isValidInterfaceName(logicalName)) {
+        qWarning() << "Invalid interface name:" << logicalName;
+        return false;
+    }
+
     int fd = socket(AF_INET, SOCK_DGRAM, 0);
     if (fd < 0)
         return false;
@@ -137,7 +170,8 @@ bool WakeupUtils::setWakeOnLan(const QString &logicalName, bool open)
     struct ifreq ifr;
     struct ethtool_wolinfo wolinfo;
     memset(&ifr, 0, sizeof(ifr));
-    strcpy(ifr.ifr_name, logicalName.toStdString().c_str());
+    strncpy(ifr.ifr_name, logicalName.toStdString().c_str(), IFNAMSIZ - 1);
+    ifr.ifr_name[IFNAMSIZ - 1] = '\0';
     wolinfo.cmd = ETHTOOL_SWOL;
     if (open)
         wolinfo.wolopts = 0 | WAKE_MAGIC;

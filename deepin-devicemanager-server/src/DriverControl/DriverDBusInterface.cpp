@@ -1,4 +1,4 @@
-// SPDX-FileCopyrightText: 2022 UnionTech Software Technology Co., Ltd.
+// SPDX-FileCopyrightText: 2022-2026 UnionTech Software Technology Co., Ltd.
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 
@@ -11,65 +11,41 @@
 #include "DebInstaller.h"
 
 #include <QDebug>
+#include <QDBusConnection>
+#include <QDBusConnectionInterface>
+#include <QDBusMessage>
+#include <QDBusReply>
 #include <QProcess>
 #include <QDir>
 
 #include <polkit-qt5-1/PolkitQt1/Authority>
 
-#include <dirent.h>
-
 using namespace PolkitQt1;
-
-static int getPidByName(const QString &taskName)
-{
-    DIR *dir = opendir("/proc");
-    int pid = -1;
-    if (nullptr == dir)
-        return pid;
-
-    struct dirent *ptr = nullptr;
-    while ((ptr = readdir(dir)) != nullptr) {
-        if ((strcmp(ptr->d_name, ".") == 0) || (strcmp(ptr->d_name, "..") == 0) || DT_DIR != ptr->d_type)
-            continue;
-        char filepath[1024] = {0};
-        sprintf(filepath, "/proc/%s/cmdline", ptr->d_name);
-        FILE *fp = fopen(filepath, "r");
-        if (nullptr == fp)
-            continue;
-
-        char buf[1024] = {0};
-        if (fgets(buf, 1023, fp) == nullptr) {
-            fclose(fp);
-            continue;
-        }
-        char cur_task_name[1024] = {0};
-        sscanf(buf, "%s", cur_task_name);
-        fclose(fp);
-        if (!strcmp(taskName.toStdString().c_str(), cur_task_name)) {
-            bool ok = false;
-            int curPid = QString(ptr->d_name).toInt(&ok);
-            if (ok) {
-                pid = curPid;
-                break;
-            }
-        }
-    }
-    closedir(dir);
-
-    return pid;
-}
 
 bool DriverDBusInterface::getUserAuthorPasswd()
 {
-    int pid = getPidByName("deepin-devicemanager");
-    if (pid >= 0) {
-        Authority::Result result = Authority::instance()->checkAuthorizationSync("com.deepin.deepin-devicemanager.checkAuthentication",
-                                                                                 UnixProcessSubject(pid),
-                                                                                 Authority::AllowUserInteraction);
-        return result == Authority::Yes;
-    } else {
+    // polkit subject 必须是实际调用方，不能按进程名找 GUI PID
+    const QString sender = message().service();
+    if (sender.isEmpty()) {
+        qWarning() << "Empty D-Bus caller, rejecting";
         return false;
     }
+
+    auto uidReply = connection().interface()->serviceUid(sender);
+    if (!uidReply.isValid()) {
+        qWarning() << "D-Bus serviceUid query failed for" << sender
+                   << "error:" << uidReply.error().name() << ", rejecting";
+        return false;
+    }
+    if (uidReply.value() == 0) {
+        return true;
+    }
+
+    Authority::Result result = Authority::instance()->checkAuthorizationSync(
+        "com.deepin.deepin-devicemanager.checkAuthentication",
+        SystemBusNameSubject(sender),
+        Authority::AllowUserInteraction);
+    return result == Authority::Yes;
 }
 
 DriverDBusInterface::DriverDBusInterface(QObject *parent)
@@ -79,19 +55,6 @@ DriverDBusInterface::DriverDBusInterface(QObject *parent)
     , pcore(new ModCore(this))
 {
     initConnects();
-}
-
-bool DriverDBusInterface::authority()
-{
-    int pid = getPidByName("deepin-devicemanager");
-    if (pid >= 0) {
-        Authority::Result result = Authority::instance()->checkAuthorizationSync("com.deepin.deepin-devicemanager.checkAuthentication",
-                                                                                 UnixProcessSubject(pid),
-                                                                                 Authority::AllowUserInteraction);
-        return result == Authority::Yes;
-    } else {
-        return false;
-    }
 }
 
 void DriverDBusInterface::initConnects()
@@ -130,11 +93,15 @@ void DriverDBusInterface::installDriver(const QString &modulename, const QString
 
 void DriverDBusInterface::undoInstallDriver()
 {
+    if (!getUserAuthorPasswd())
+        return;
     return mp_drivermanager->undoInstallDriver();
 }
 
 QStringList DriverDBusInterface::checkModuleInUsed(const QString &modulename)
 {
+    if (!getUserAuthorPasswd())
+        return QStringList();
     return mp_drivermanager->checkModuleInUsed(modulename);
 }
 
@@ -148,16 +115,22 @@ bool DriverDBusInterface::isDriverPackage(const QString &filepath)
 
 bool DriverDBusInterface::isBlackListed(const QString &modName)
 {
+    if (!getUserAuthorPasswd())
+        return false;
     return mp_drivermanager->isBlackListed(modName);
 }
 
 bool DriverDBusInterface::isArchMatched(const QString &filePath)
 {
+    if (!getUserAuthorPasswd())
+        return false;
     return mp_drivermanager->isArchMatched(filePath);
 }
 
 bool DriverDBusInterface::isDebValid(const QString &filePath)
 {
+    if (!getUserAuthorPasswd())
+        return false;
     return mp_drivermanager->isDebValid(filePath);
 }
 

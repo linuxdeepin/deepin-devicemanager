@@ -7,6 +7,7 @@
 
 #include <QObject>
 #include <QDBusContext>
+#include <QDBusMessage>
 
 class DBusWakeupInterface : public QObject, protected QDBusContext
 {
@@ -41,6 +42,16 @@ public slots:
     Q_SCRIPTABLE int isNetworkWakeup(const QString& logicalName);
 
 private:
+
+    /**
+     * @brief checkAuthorization 校验调用方是否有权限执行唤醒相关操作
+     *
+     * 调用方 UID 查询失败时必须拒绝（fail-closed），避免默认值 0 被当作 root。
+     * 非 root 调用方需要通过与其它设备管理接口一致的 polkit 认证。
+     *
+     * @return true:允许 false:拒绝
+     */
+    bool checkAuthorization();
 
     /**
      * @brief saveWakeupInfo 保存数据到数据库

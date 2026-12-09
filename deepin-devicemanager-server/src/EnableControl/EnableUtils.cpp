@@ -1,13 +1,15 @@
-// SPDX-FileCopyrightText: 2022 UnionTech Software Technology Co., Ltd.
+// SPDX-FileCopyrightText: 2022-2026 UnionTech Software Technology Co., Ltd.
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 #include "EnableUtils.h"
 #include "EnableSqlManager.h"
+#include "SecurityUtils.h"
 
 #include <QStringList>
 #include <QMap>
 #include <QFile>
+#include <QDebug>
 #include <QProcess>
 #include <QCryptographicHash>
 
@@ -93,9 +95,19 @@ void EnableUtils::disableOutDevice(const QString &info)
 
         // 先判断设备是否被记录在数据库，如果在则禁用
         if (EnableSqlManager::getInstance()->uniqueIDExisted(uniqueID)) {
+            // 安全校验：防止 sysfs 路径穿越攻击
+            if (!isSafeSysfsPath(path)) {
+                qWarning() << "disableOutDevice: unsafe sysfs path rejected:" << path;
+                continue;
+            }
             QFile file("/sys" + path + QString("/authorized"));
             if (!file.open(QIODevice::ReadWrite)) {
                 return;
+            }
+            if (!isSafeOpenedFd(static_cast<int>(file.handle()))) {
+                qWarning() << "disableOutDevice: opened fd escapes /sys:" << path;
+                file.close();
+                continue;
             }
             file.write("0");
             file.close();
@@ -132,6 +144,11 @@ void EnableUtils::disableInDevice()
     QList<QPair<QString, QString> > lstRemovePair;
     EnableSqlManager::getInstance()->removePathUniqueIDList(lstRemovePair);
     for (QList<QPair<QString, QString>>::iterator it = lstRemovePair.begin() ; it != lstRemovePair.end(); ++it) {
+        // 安全校验：防止 sysfs 路径穿越攻击
+        if (!isSafeSysfsPath((*it).first)) {
+            qWarning() << "disableInDevice: unsafe sysfs path rejected:" << (*it).first;
+            continue;
+        }
         QString pathT = "/sys" + (*it).first + QString("/remove");
         if (!QFile::exists(pathT)) {
             pathT = "/sys" + (*it).first + QString("/reset");
@@ -139,6 +156,11 @@ void EnableUtils::disableInDevice()
 
         QFile file(pathT);
         if (file.open(QIODevice::WriteOnly)) {
+            if (!isSafeOpenedFd(static_cast<int>(file.handle()))) {
+                qWarning() << "disableInDevice: opened fd escapes /sys:" << (*it).first;
+                file.close();
+                continue;
+            }
             file.write("1");
             file.close();
         }
