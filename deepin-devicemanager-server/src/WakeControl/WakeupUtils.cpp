@@ -1,4 +1,4 @@
-// SPDX-FileCopyrightText: 2022 UnionTech Software Technology Co., Ltd.
+// SPDX-FileCopyrightText: 2022-2026 UnionTech Software Technology Co., Ltd.
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 
@@ -8,8 +8,14 @@
 #include <QStringList>
 #include <QMap>
 #include <QFile>
+#include <QFileInfo>
 #include <QDebug>
 #include <QCryptographicHash>
+
+#include <cerrno>
+#include <fcntl.h>
+#include <sys/stat.h>
+#include <unistd.h>
 
 #define LEAST_NUM 10
 
@@ -66,35 +72,72 @@ void WakeupUtils::updateWakeupDeviceInfo(const QString &info)
     }
 }
 
+bool WakeupUtils::isSafeWakeupPath(const QString &path)
+{
+    if (path.isEmpty() || path.contains("..")
+            || !path.endsWith(QStringLiteral("/power/wakeup"))) {
+        return false;
+    }
+
+    return path.startsWith(QStringLiteral("/sys/devices/"))
+            || path.startsWith(QStringLiteral("/sys/class/"))
+            || path.startsWith(QStringLiteral("/sys/bus/"));
+}
+
 bool WakeupUtils::wakeupPath(const QString &syspath, QString &wakeuppath)
 {
+    if (syspath.isEmpty() || syspath.size() > 4096 || syspath.contains(".."))
+        return false;
+
+    for (const QChar &ch : syspath) {
+        if (ch.unicode() < 0x20 || ch.unicode() == 0x7f)
+            return false;
+    }
+
     int index = syspath.lastIndexOf('/');
     if (index < 1) {
         return false;
     }
 
-    wakeuppath = QString("/sys") + syspath.left(index) + QString("/power/wakeup");
-    if (!QFile::exists(wakeuppath))
+    const QString candidate = QString("/sys") + syspath.left(index) + QString("/power/wakeup");
+    const QString canonical = QFileInfo(candidate).canonicalFilePath();
+    if (!isSafeWakeupPath(canonical))
         return false;
+
+    wakeuppath = canonical;
     return true;
 }
 
 bool WakeupUtils::writeWakeupFile(const QString &path, bool wakeup)
 {
-    QFile file(path);
-    if (!file.open(QIODevice::ReadWrite)) {
+    const int fd = ::open(path.toLocal8Bit().constData(), O_RDWR | O_NOFOLLOW | O_CLOEXEC);
+    if (fd < 0)
+        return false;
+
+    struct stat fileStat;
+    if (::fstat(fd, &fileStat) != 0 || !S_ISREG(fileStat.st_mode)) {
+        ::close(fd);
         return false;
     }
 
-    qint64 size = -1;
-    if (wakeup)
-        size = file.write("enabled");
-    else
-        size = file.write("disabled");
-    file.close();
+    const QByteArray value(wakeup ? "enabled" : "disabled");
+    size_t written = 0;
+    while (written < static_cast<size_t>(value.size())) {
+        const ssize_t size = ::write(fd, value.constData() + written, value.size() - written);
+        if (size < 0) {
+            if (errno == EINTR)
+                continue;
+            ::close(fd);
+            return false;
+        }
+        if (size == 0) {
+            ::close(fd);
+            return false;
+        }
+        written += static_cast<size_t>(size);
+    }
 
-    if (size < 1)
-        return false;
+    ::close(fd);
     return true;
 }
 
