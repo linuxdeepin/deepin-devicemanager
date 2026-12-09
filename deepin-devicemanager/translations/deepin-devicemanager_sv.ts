@@ -194,7 +194,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1202"/>
         <source>Broadcast</source>
-        <translation>Broadcast</translation>
+        <translation>Utsändning</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1203"/>
@@ -379,7 +379,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1239"/>
         <source>Design Voltage</source>
-        <translation>Konstruktionsspänning</translation>
+        <translation>Nominell spänning</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1240"/>
@@ -559,7 +559,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1275"/>
         <source>Firmware</source>
-        <translation>Firmware</translation>
+        <translation>Fast programvara</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1276"/>
@@ -569,7 +569,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1277"/>
         <source>Firmware Version</source>
-        <translation>Firmware-version</translation>
+        <translation>Version av fast programvara</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1278"/>
@@ -2359,52 +2359,52 @@
     <message>
         <location filename="../src/GenerateDevice/GetInfoPool.cpp" line="88"/>
         <source>Loading Audio Device Info...</source>
-        <translation>Läser in information om ljudenhet …</translation>
+        <translation>Läser in information om ljudenheter…</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/GetInfoPool.cpp" line="91"/>
         <source>Loading BIOS Info...</source>
-        <translation>Läser in BIOS-information …</translation>
+        <translation>Läser in BIOS-information…</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/GetInfoPool.cpp" line="101"/>
         <source>Loading CD-ROM Info...</source>
-        <translation>Läser in CD-ROM-information …</translation>
+        <translation>Läser in CD-ROM-information…</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/GetInfoPool.cpp" line="106"/>
         <source>Loading Operating System Info...</source>
-        <translation>Läser in information om operativsystemet …</translation>
+        <translation>Läser in information om operativsystemet…</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/GetInfoPool.cpp" line="109"/>
         <source>Loading CPU Info...</source>
-        <translation>Läser in CPU-information...</translation>
+        <translation>Läser in information om processorn…</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/GetInfoPool.cpp" line="110"/>
         <source>Loading Other Devices Info...</source>
-        <translation>Läser in information om andra enheter...</translation>
+        <translation>Läser in information om andra enheter…</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/GetInfoPool.cpp" line="111"/>
         <source>Loading Power Info...</source>
-        <translation>Läser in ströminformation...</translation>
+        <translation>Läser in information om strömförsörjningen…</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/GetInfoPool.cpp" line="112"/>
         <source>Loading Printer Info...</source>
-        <translation>Läser in skrivarinformation...</translation>
+        <translation>Läser in skrivarinformation…</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/GetInfoPool.cpp" line="115"/>
         <source>Loading Mouse Info...</source>
-        <translation>Läser in musinformation...</translation>
+        <translation>Läser in information om musen…</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/GetInfoPool.cpp" line="116"/>
         <source>Loading Network Adapter Info...</source>
-        <translation>Läser in information om nätverksadaptern...</translation>
+        <translation>Läser in information om nätverksadaptern…</translation>
     </message>
 </context>
 <context>
