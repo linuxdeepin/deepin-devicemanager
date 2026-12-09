@@ -13,63 +13,30 @@
 #include <QDebug>
 #include <QProcess>
 #include <QDir>
+#include <QDBusConnection>
+#include <QDBusConnectionInterface>
 
 #include <polkit-qt5-1/PolkitQt1/Authority>
 
-#include <dirent.h>
-
-using namespace PolkitQt1;
-
-static int getPidByName(const QString &taskName)
-{
-    DIR *dir = opendir("/proc");
-    int pid = -1;
-    if (nullptr == dir)
-        return pid;
-
-    struct dirent *ptr = nullptr;
-    while ((ptr = readdir(dir)) != nullptr) {
-        if ((strcmp(ptr->d_name, ".") == 0) || (strcmp(ptr->d_name, "..") == 0) || DT_DIR != ptr->d_type)
-            continue;
-        char filepath[1024] = {0};
-        sprintf(filepath, "/proc/%s/cmdline", ptr->d_name);
-        FILE *fp = fopen(filepath, "r");
-        if (nullptr == fp)
-            continue;
-
-        char buf[1024] = {0};
-        if (fgets(buf, 1023, fp) == nullptr) {
-            fclose(fp);
-            continue;
-        }
-        char cur_task_name[1024] = {0};
-        sscanf(buf, "%s", cur_task_name);
-        fclose(fp);
-        if (!strcmp(taskName.toStdString().c_str(), cur_task_name)) {
-            bool ok = false;
-            int curPid = QString(ptr->d_name).toInt(&ok);
-            if (ok) {
-                pid = curPid;
-                break;
-            }
-        }
-    }
-    closedir(dir);
-
-    return pid;
-}
-
 bool DriverDBusInterface::getUserAuthorPasswd()
 {
-    int pid = getPidByName("deepin-devicemanager");
-    if (pid >= 0) {
-        Authority::Result result = Authority::instance()->checkAuthorizationSync("com.deepin.deepin-devicemanager.checkAuthentication",
-                                                                                 UnixProcessSubject(pid),
-                                                                                 Authority::AllowUserInteraction);
-        return result == Authority::Yes;
-    } else {
+    // 以实际 D-Bus 调用者为鉴权主体；serviceUid 查询失败即拒绝，
+    // 避免 QDBusReply 默认值 0 被当作 root 跳过 polkit
+    auto uidReply = connection().interface()->serviceUid(message().service());
+    if (!uidReply.isValid()) {
+        qWarning() << "D-Bus serviceUid query failed for" << message().service()
+                   << "error:" << uidReply.error().name() << ", rejecting";
         return false;
     }
+    if (uidReply.value() == 0) {
+        return true;
+    }
+
+    PolkitQt1::Authority::Result result = PolkitQt1::Authority::instance()->checkAuthorizationSync(
+        "com.deepin.deepin-devicemanager.checkAuthentication",
+        PolkitQt1::SystemBusNameSubject(message().service()),
+        PolkitQt1::Authority::AllowUserInteraction);
+    return result == PolkitQt1::Authority::Yes;
 }
 
 DriverDBusInterface::DriverDBusInterface(QObject *parent)
@@ -79,19 +46,6 @@ DriverDBusInterface::DriverDBusInterface(QObject *parent)
     , pcore(new ModCore(this))
 {
     initConnects();
-}
-
-bool DriverDBusInterface::authority()
-{
-    int pid = getPidByName("deepin-devicemanager");
-    if (pid >= 0) {
-        Authority::Result result = Authority::instance()->checkAuthorizationSync("com.deepin.deepin-devicemanager.checkAuthentication",
-                                                                                 UnixProcessSubject(pid),
-                                                                                 Authority::AllowUserInteraction);
-        return result == Authority::Yes;
-    } else {
-        return false;
-    }
 }
 
 void DriverDBusInterface::initConnects()

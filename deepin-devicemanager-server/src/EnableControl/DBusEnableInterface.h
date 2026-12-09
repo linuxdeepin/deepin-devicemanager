@@ -116,7 +116,15 @@ private:
      */
     void modifyPath(QString& path);
 
-    bool isRootCaller();
+    /**
+     * @brief checkAuthorization 校验 D-Bus 调用者是否有权限执行特权操作
+     *
+     * 以调用者总线唯一名为鉴权主体：serviceUid 查询失败即拒绝，
+     * UID 0 直接放行，其余调用者走 polkit。
+     *
+     * @return true:允许 false:拒绝
+     */
+    bool checkAuthorization();
 };
 
 #endif // DBUSENABLEINTERFACE_H

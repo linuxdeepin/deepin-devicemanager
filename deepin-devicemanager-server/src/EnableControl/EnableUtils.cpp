@@ -15,6 +15,8 @@
 #include <sys/ioctl.h>
 #include <unistd.h>
 
+#include <cstring>
+
 #define LEAST_NUM 10
 #define REG_ADDRESS "^[0-9a-z]{2}:[0-9a-z]{2}:[0-9a-z]{2}:[0-9a-z]{2}:[0-9a-z]{2}:[0-9a-z]{2}$"
 
@@ -147,12 +149,24 @@ void EnableUtils::disableInDevice()
 
 bool EnableUtils::ioctlOperateNetworkLogicalName(const QString &logicalName, bool enable)
 {
+    // 网卡名来自 D-Bus，必须限长并限定字符集，避免写越界 ifr_name
+    if (logicalName.isEmpty() || logicalName.size() >= IFNAMSIZ)
+        return false;
+    for (const QChar ch : logicalName) {
+        if (!ch.isLetterOrNumber() && ch != QLatin1Char('_') && ch != QLatin1Char('.')
+                && ch != QLatin1Char(':') && ch != QLatin1Char('-')) {
+            return false;
+        }
+    }
+
     // 1. 通过ioctl禁用
     int fd = socket(AF_INET, SOCK_STREAM, 0);
     if (fd < 0)
         return false;
     struct ifreq ifr;
-    strcpy(ifr.ifr_name, logicalName.toStdString().c_str());
+    memset(&ifr, 0, sizeof(ifr));
+    strncpy(ifr.ifr_name, logicalName.toLatin1().constData(), IFNAMSIZ - 1);
+    ifr.ifr_name[IFNAMSIZ - 1] = '\0';
 
     short flag;
     if (enable) {

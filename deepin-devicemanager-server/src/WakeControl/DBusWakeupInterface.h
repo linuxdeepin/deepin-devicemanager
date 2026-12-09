@@ -43,6 +43,16 @@ public slots:
 private:
 
     /**
+     * @brief checkAuthorization 校验 D-Bus 调用者是否有权限修改唤醒状态
+     *
+     * 以调用者总线唯一名为鉴权主体：serviceUid 查询失败即拒绝，
+     * UID 0 直接放行，其余调用者走 polkit。
+     *
+     * @return true:允许 false:拒绝
+     */
+    bool checkAuthorization();
+
+    /**
      * @brief saveWakeupInfo 保存数据到数据库
      * @param unique_id 唯一标识
      * @param path 节点路径
