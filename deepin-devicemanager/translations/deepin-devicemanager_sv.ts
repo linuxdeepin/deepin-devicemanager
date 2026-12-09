@@ -3361,7 +3361,7 @@
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="123"/>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="410"/>
         <source>Time checked: %1</source>
-        <translation>Kontrollerad: %1</translation>
+        <translation>Kontrollerad tid: %1</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="176"/>
@@ -3381,7 +3381,7 @@
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="274"/>
         <source>%1 drivers installed, %2 drivers failed</source>
-        <translation>%1 drivrutiner installerade, %2 drivrutiner misslyckades</translation>
+        <translation>%1 drivrutiner installerades, %2 drivrutiner kunde inte installeras</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="277"/>
@@ -3417,12 +3417,12 @@
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="516"/>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="561"/>
         <source>A total of %1 drivers, of which %2 have been backed up</source>
-        <translation>Totalt %1 drivrutiner, varav %2 har säkerhetskopierats</translation>
+        <translation>Totalt antal drivrutiner: %1, varav %2 har säkerhetskopierats</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="556"/>
         <source>You have %1 drivers that can be backed up, it is recommended to do so immediately</source>
-        <translation>Du har %1 drivrutiner som kan säkerhetskopieras. Vi rekommenderar att du gör det omgående.</translation>
+        <translation>Du har %1 drivrutiner som kan säkerhetskopieras, och vi rekommenderar att du gör det omgående</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="560"/>
@@ -3442,7 +3442,7 @@
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="648"/>
         <source>%1 drivers backed up, %2 drivers failed</source>
-        <translation>%1 drivrutiner säkerhetskopierade, %2 drivrutiner misslyckades</translation>
+        <translation>%1 drivrutiner säkerhetskopierades, %2 drivrutiner kunde inte säkerhetskopieras</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="651"/>
