@@ -23,17 +23,25 @@ std::mutex EnableSqlManager::m_mutex;
 
 void EnableSqlManager::insertDataToRemoveTable(const QString &hclass, const QString &name, const QString &path, const QString &unique_id, const QString strDriver)
 {
-    QString sql = QString("INSERT INTO %1 (class, name, path, unique_id, driver) VALUES ('%2', '%3', '%4', '%5', '%6');")
-                  .arg(DB_TABLE_REMOVE).arg(hclass).arg(name).arg(path).arg(unique_id).arg(strDriver);
-    if (!m_sqlQuery.exec(sql)) {
+    QString sql = QString("INSERT INTO %1 (class, name, path, unique_id, driver) VALUES (:class, :name, :path, :unique_id, :driver);")
+                  .arg(DB_TABLE_REMOVE);
+    m_sqlQuery.prepare(sql);
+    m_sqlQuery.bindValue(":class", hclass);
+    m_sqlQuery.bindValue(":name", name);
+    m_sqlQuery.bindValue(":path", path);
+    m_sqlQuery.bindValue(":unique_id", unique_id);
+    m_sqlQuery.bindValue(":driver", strDriver);
+    if (!m_sqlQuery.exec()) {
         qInfo() << Q_FUNC_INFO << m_sqlQuery.lastError();
     }
 }
 
 void EnableSqlManager::removeDateFromRemoveTable(const QString &path)
 {
-    QString sql = QString("DELETE FROM %1 WHERE path='%2';").arg(DB_TABLE_REMOVE).arg(path);
-    if (!m_sqlQuery.exec(sql)) {
+    QString sql = QString("DELETE FROM %1 WHERE path=:path;").arg(DB_TABLE_REMOVE);
+    m_sqlQuery.prepare(sql);
+    m_sqlQuery.bindValue(":path", path);
+    if (!m_sqlQuery.exec()) {
         qInfo() << m_sqlQuery.lastError();
     }
 }
@@ -46,65 +54,90 @@ void EnableSqlManager::insertDataToAuthorizedTable(const QString &hclass, const 
     }
 
     // 数据库没有该设备记录，则直接插入
-    QString sql = QString("INSERT INTO %1 (class, name, path, unique_id, exist, driver) VALUES ('%2', '%3', '%4', '%5', '%6', '%7');")
-                  .arg(DB_TABLE_AUTHORIZED).arg(hclass).arg(name).arg(path).arg(unique_id).arg(exist).arg(strDriver);
-    if (!m_sqlQuery.exec(sql)) {
+    QString sql = QString("INSERT INTO %1 (class, name, path, unique_id, exist, driver) VALUES (:class, :name, :path, :unique_id, :exist, :driver);")
+                  .arg(DB_TABLE_AUTHORIZED);
+    m_sqlQuery.prepare(sql);
+    m_sqlQuery.bindValue(":class", hclass);
+    m_sqlQuery.bindValue(":name", name);
+    m_sqlQuery.bindValue(":path", path);
+    m_sqlQuery.bindValue(":unique_id", unique_id);
+    m_sqlQuery.bindValue(":exist", exist);
+    m_sqlQuery.bindValue(":driver", strDriver);
+    if (!m_sqlQuery.exec()) {
         qInfo() << Q_FUNC_INFO << m_sqlQuery.lastError();
     }
 }
 
 void EnableSqlManager::removeDataFromAuthorizedTable(const QString &key)
 {
-    QString sql = QString("DELETE FROM %1 WHERE unique_id='%2';").arg(DB_TABLE_AUTHORIZED).arg(key);
-    if (!m_sqlQuery.exec(sql)) {
+    QString sql = QString("DELETE FROM %1 WHERE unique_id=:unique_id;").arg(DB_TABLE_AUTHORIZED);
+    m_sqlQuery.prepare(sql);
+    m_sqlQuery.bindValue(":unique_id", key);
+    if (!m_sqlQuery.exec()) {
         qInfo() << m_sqlQuery.lastError();
     }
 }
 
 void EnableSqlManager::updateDataToAuthorizedTable(const QString &unique_id, const QString &path)
 {
-    QString sql = QString("UPDATE %1 SET path='%2' WHERE unique_id='%3';").arg(DB_TABLE_AUTHORIZED).arg(path).arg(unique_id);
-    if (!m_sqlQuery.exec(sql)) {
+    QString sql = QString("UPDATE %1 SET path=:path WHERE unique_id=:unique_id;").arg(DB_TABLE_AUTHORIZED);
+    m_sqlQuery.prepare(sql);
+    m_sqlQuery.bindValue(":path", path);
+    m_sqlQuery.bindValue(":unique_id", unique_id);
+    if (!m_sqlQuery.exec()) {
         qInfo() << m_sqlQuery.lastError();
     }
 }
 
 void EnableSqlManager::updateDataToAuthorizedTable(const QString &unique_id, bool enable_device)
 {
-    QString sql = QString("UPDATE %1 SET enable='%2' WHERE unique_id='%3';").arg(DB_TABLE_AUTHORIZED).arg(enable_device).arg(unique_id);
-    if (!m_sqlQuery.exec(sql)) {
+    QString sql = QString("UPDATE %1 SET enable=:enable WHERE unique_id=:unique_id;").arg(DB_TABLE_AUTHORIZED);
+    m_sqlQuery.prepare(sql);
+    m_sqlQuery.bindValue(":enable", enable_device);
+    m_sqlQuery.bindValue(":unique_id", unique_id);
+    if (!m_sqlQuery.exec()) {
         qInfo() << m_sqlQuery.lastError();
     }
 }
 
 void EnableSqlManager::clearEnableFromAuthorizedTable()
 {
-    QString sql = QString("DELETE FROM %1 WHERE enable='%2';").arg(DB_TABLE_AUTHORIZED).arg(true);
-    if (!m_sqlQuery.exec(sql)) {
+    QString sql = QString("DELETE FROM %1 WHERE enable=:enable;").arg(DB_TABLE_AUTHORIZED);
+    m_sqlQuery.prepare(sql);
+    m_sqlQuery.bindValue(":enable", true);
+    if (!m_sqlQuery.exec()) {
         qInfo() << m_sqlQuery.lastError();
     }
 }
 
 void EnableSqlManager::insertDataToPrinterTable(const QString &hclass, const QString &name, const QString &path)
 {
-    QString sql = QString("INSERT INTO %1 (class, name, path) VALUES ('%2', '%3', '%4');").arg(DB_TABLE_PRINTER).arg(hclass).arg(name).arg(path);
-    if (!m_sqlQuery.exec(sql)) {
+    QString sql = QString("INSERT INTO %1 (class, name, path) VALUES (:class, :name, :path);").arg(DB_TABLE_PRINTER);
+    m_sqlQuery.prepare(sql);
+    m_sqlQuery.bindValue(":class", hclass);
+    m_sqlQuery.bindValue(":name", name);
+    m_sqlQuery.bindValue(":path", path);
+    if (!m_sqlQuery.exec()) {
         qInfo() << Q_FUNC_INFO << m_sqlQuery.lastError();
     }
 }
 
 void EnableSqlManager::removeDataFromPrinterTable(const QString &name)
 {
-    QString sql = QString("DELETE FROM %1 WHERE name='%2';").arg(DB_TABLE_PRINTER).arg(name);
-    if (!m_sqlQuery.exec(sql)) {
+    QString sql = QString("DELETE FROM %1 WHERE name=:name;").arg(DB_TABLE_PRINTER);
+    m_sqlQuery.prepare(sql);
+    m_sqlQuery.bindValue(":name", name);
+    if (!m_sqlQuery.exec()) {
         qInfo() << m_sqlQuery.lastError();
     }
 }
 
 bool EnableSqlManager::uniqueIDExisted(const QString &key)
 {
-    QString sql = QString("SELECT COUNT(*) FROM %1 WHERE unique_id='%2';").arg(DB_TABLE_AUTHORIZED).arg(key);
-    if (m_sqlQuery.exec(sql) && m_sqlQuery.next()) {
+    QString sql = QString("SELECT COUNT(*) FROM %1 WHERE unique_id=:unique_id;").arg(DB_TABLE_AUTHORIZED);
+    m_sqlQuery.prepare(sql);
+    m_sqlQuery.bindValue(":unique_id", key);
+    if (m_sqlQuery.exec() && m_sqlQuery.next()) {
         return m_sqlQuery.value(0).toInt() > 0;
     }
     return false;
@@ -112,8 +145,10 @@ bool EnableSqlManager::uniqueIDExisted(const QString &key)
 
 bool EnableSqlManager::uniqueIDExistedEX(const QString &key)
 {
-    QString sql = QString("SELECT COUNT(*) FROM %1 WHERE unique_id='%2';").arg(DB_TABLE_AUTHORIZED).arg(key);
-    if (m_sqlQuery.exec(sql) && m_sqlQuery.next()) {
+    QString sql = QString("SELECT COUNT(*) FROM %1 WHERE unique_id=:unique_id;").arg(DB_TABLE_AUTHORIZED);
+    m_sqlQuery.prepare(sql);
+    m_sqlQuery.bindValue(":unique_id", key);
+    if (m_sqlQuery.exec() && m_sqlQuery.next()) {
         return m_sqlQuery.value(0).toInt() > 0;
     }
     return false;
@@ -121,8 +156,10 @@ bool EnableSqlManager::uniqueIDExistedEX(const QString &key)
 
 bool EnableSqlManager::isUniqueIdEnabled(const QString &key)
 {
-    QString sql = QString("SELECT enable FROM %1 WHERE unique_id='%2';").arg(DB_TABLE_AUTHORIZED).arg(key);
-    if (m_sqlQuery.exec(sql) && m_sqlQuery.next()) {
+    QString sql = QString("SELECT enable FROM %1 WHERE unique_id=:unique_id;").arg(DB_TABLE_AUTHORIZED);
+    m_sqlQuery.prepare(sql);
+    m_sqlQuery.bindValue(":unique_id", key);
+    if (m_sqlQuery.exec() && m_sqlQuery.next()) {
         return m_sqlQuery.value(0).toBool();
     }
     return false;
@@ -168,8 +205,10 @@ QString EnableSqlManager::authorizedInfo()
 
 QString EnableSqlManager::authorizedPath(const QString &unique_id)
 {
-    QString sql = QString("SELECT path FROM %1 WHERE unique_id='%2';").arg(DB_TABLE_AUTHORIZED).arg(unique_id);
-    if (m_sqlQuery.exec(sql) && m_sqlQuery.next()) {
+    QString sql = QString("SELECT path FROM %1 WHERE unique_id=:unique_id;").arg(DB_TABLE_AUTHORIZED);
+    m_sqlQuery.prepare(sql);
+    m_sqlQuery.bindValue(":unique_id", unique_id);
+    if (m_sqlQuery.exec() && m_sqlQuery.next()) {
         return m_sqlQuery.value(0).toString();
     }
     return "";
@@ -220,16 +259,22 @@ void EnableSqlManager::removePathUniqueIDList(QList<QPair<QString, QString> > &l
 
 void EnableSqlManager::insertWakeupData(const QString &unique_id, const QString &path, bool wakeup)
 {
-    QString sql = QString("INSERT INTO %1 (unique_id, path, wakeup) VALUES ('%2', '%3', '%4');").arg(DB_TABLE_WAKEUP).arg(unique_id).arg(path).arg(wakeup);
-    if (!m_sqlQuery.exec(sql)) {
+    QString sql = QString("INSERT INTO %1 (unique_id, path, wakeup) VALUES (:unique_id, :path, :wakeup);").arg(DB_TABLE_WAKEUP);
+    m_sqlQuery.prepare(sql);
+    m_sqlQuery.bindValue(":unique_id", unique_id);
+    m_sqlQuery.bindValue(":path", path);
+    m_sqlQuery.bindValue(":wakeup", wakeup);
+    if (!m_sqlQuery.exec()) {
         qInfo() << Q_FUNC_INFO << m_sqlQuery.lastError();
     }
 }
 
 bool EnableSqlManager::isWakeupUniqueIdExisted(const QString &unique_id)
 {
-    QString sql = QString("SELECT COUNT(*) FROM %1 WHERE unique_id='%2';").arg(DB_TABLE_WAKEUP).arg(unique_id);
-    if (m_sqlQuery.exec(sql) && m_sqlQuery.next()) {
+    QString sql = QString("SELECT COUNT(*) FROM %1 WHERE unique_id=:unique_id;").arg(DB_TABLE_WAKEUP);
+    m_sqlQuery.prepare(sql);
+    m_sqlQuery.bindValue(":unique_id", unique_id);
+    if (m_sqlQuery.exec() && m_sqlQuery.next()) {
         return m_sqlQuery.value(0).toInt() > 0;
     }
     return false;
@@ -237,16 +282,22 @@ bool EnableSqlManager::isWakeupUniqueIdExisted(const QString &unique_id)
 
 void EnableSqlManager::updateWakeData(const QString &unique_id, const QString &path, bool wakeup)
 {
-    QString sql = QString("UPDATE %1 SET path='%2', wakeup='%3' WHERE unique_id='%4';").arg(DB_TABLE_WAKEUP).arg(path).arg(wakeup).arg(unique_id);
-    if (!m_sqlQuery.exec(sql)) {
+    QString sql = QString("UPDATE %1 SET path=:path, wakeup=:wakeup WHERE unique_id=:unique_id;").arg(DB_TABLE_WAKEUP);
+    m_sqlQuery.prepare(sql);
+    m_sqlQuery.bindValue(":path", path);
+    m_sqlQuery.bindValue(":wakeup", wakeup);
+    m_sqlQuery.bindValue(":unique_id", unique_id);
+    if (!m_sqlQuery.exec()) {
         qInfo() << m_sqlQuery.lastError();
     }
 }
 
 QString EnableSqlManager::wakeupPath(const QString &unique_id)
 {
-    QString sql = QString("SELECT path FROM %1 WHERE unique_id='%2';").arg(DB_TABLE_WAKEUP).arg(unique_id);
-    if (m_sqlQuery.exec(sql) && m_sqlQuery.next()) {
+    QString sql = QString("SELECT path FROM %1 WHERE unique_id=:unique_id;").arg(DB_TABLE_WAKEUP);
+    m_sqlQuery.prepare(sql);
+    m_sqlQuery.bindValue(":unique_id", unique_id);
+    if (m_sqlQuery.exec() && m_sqlQuery.next()) {
         return m_sqlQuery.value(0).toString();
     }
     return "";
@@ -254,8 +305,10 @@ QString EnableSqlManager::wakeupPath(const QString &unique_id)
 
 bool EnableSqlManager::isWakeup(const QString &unique_id)
 {
-    QString sql = QString("SELECT wakeup FROM %1 WHERE unique_id='%2';").arg(DB_TABLE_WAKEUP).arg(unique_id);
-    if (m_sqlQuery.exec(sql) && m_sqlQuery.next())
+    QString sql = QString("SELECT wakeup FROM %1 WHERE unique_id=:unique_id;").arg(DB_TABLE_WAKEUP);
+    m_sqlQuery.prepare(sql);
+    m_sqlQuery.bindValue(":unique_id", unique_id);
+    if (m_sqlQuery.exec() && m_sqlQuery.next())
         return m_sqlQuery.value(0).toBool();
     return false;
 }
@@ -263,24 +316,34 @@ bool EnableSqlManager::isWakeup(const QString &unique_id)
 void EnableSqlManager::insertNetworkWakeup(const QString &logical_name, bool wake)
 {
     // 先判断是否已经存在
-    QString sqlAdd;
-    QString sqlExist = QString("SELECT wakeup FROM %1 WHERE logical_name='%2';").arg(DB_TABLE_NETWORK_WAKEUP).arg(logical_name);
-    if (m_sqlQuery.exec(sqlExist) && m_sqlQuery.next()) {
-        sqlAdd = QString("UPDATE %1 SET wakeup='%2' WHERE logical_name='%3';").arg(DB_TABLE_NETWORK_WAKEUP).arg(wake).arg(logical_name);
+    QString sqlExist = QString("SELECT wakeup FROM %1 WHERE logical_name=:logical_name;").arg(DB_TABLE_NETWORK_WAKEUP);
+    m_sqlQuery.prepare(sqlExist);
+    m_sqlQuery.bindValue(":logical_name", logical_name);
+    bool existed = m_sqlQuery.exec() && m_sqlQuery.next();
+
+    if (existed) {
+        QString sqlAdd = QString("UPDATE %1 SET wakeup=:wakeup WHERE logical_name=:logical_name;").arg(DB_TABLE_NETWORK_WAKEUP);
+        m_sqlQuery.prepare(sqlAdd);
+        m_sqlQuery.bindValue(":wakeup", wake);
+        m_sqlQuery.bindValue(":logical_name", logical_name);
     } else {
-        sqlAdd = QString("INSERT INTO %1 (logical_name, wakeup) VALUES ('%2', '%3');").arg(DB_TABLE_NETWORK_WAKEUP).arg(logical_name).arg(wake);
+        QString sqlAdd = QString("INSERT INTO %1 (logical_name, wakeup) VALUES (:logical_name, :wakeup);").arg(DB_TABLE_NETWORK_WAKEUP);
+        m_sqlQuery.prepare(sqlAdd);
+        m_sqlQuery.bindValue(":logical_name", logical_name);
+        m_sqlQuery.bindValue(":wakeup", wake);
     }
 
-
-    if (!m_sqlQuery.exec(sqlAdd)) {
+    if (!m_sqlQuery.exec()) {
         qInfo() << Q_FUNC_INFO << m_sqlQuery.lastError();
     }
 }
 
 bool EnableSqlManager::isNetworkWakeup(const QString &logical_name)
 {
-    QString sql = QString("SELECT wakeup FROM %1 WHERE logical_name='%2';").arg(DB_TABLE_NETWORK_WAKEUP).arg(logical_name);
-    if (m_sqlQuery.exec(sql) && m_sqlQuery.next())
+    QString sql = QString("SELECT wakeup FROM %1 WHERE logical_name=:logical_name;").arg(DB_TABLE_NETWORK_WAKEUP);
+    m_sqlQuery.prepare(sql);
+    m_sqlQuery.bindValue(":logical_name", logical_name);
+    if (m_sqlQuery.exec() && m_sqlQuery.next())
         return m_sqlQuery.value(0).toBool();
     return false;
 }
@@ -296,16 +359,20 @@ bool EnableSqlManager::monitorWorkingFlag()
 void EnableSqlManager::setMonitorWorkingFlag(const bool &flag)
 {
     // 先判断是否已经存在
-    QString sqlAdd;
     QString sqlExist = QString("SELECT working_flag FROM %1 WHERE monitor_name='usb';").arg(DB_TABLE_MONITOR_DEV);
-    if (m_sqlQuery.exec(sqlExist) && m_sqlQuery.next()) {
-        sqlAdd = QString("UPDATE %1 SET working_flag='%2' WHERE monitor_name='usb';").arg(DB_TABLE_MONITOR_DEV).arg(flag);
+    bool existed = m_sqlQuery.exec(sqlExist) && m_sqlQuery.next();
+
+    if (existed) {
+        QString sqlAdd = QString("UPDATE %1 SET working_flag=:working_flag WHERE monitor_name='usb';").arg(DB_TABLE_MONITOR_DEV);
+        m_sqlQuery.prepare(sqlAdd);
+        m_sqlQuery.bindValue(":working_flag", flag);
     } else {
-        sqlAdd = QString("INSERT INTO %1 (monitor_name, working_flag) VALUES ('usb', '%2');").arg(DB_TABLE_MONITOR_DEV).arg(flag);
+        QString sqlAdd = QString("INSERT INTO %1 (monitor_name, working_flag) VALUES ('usb', :working_flag);").arg(DB_TABLE_MONITOR_DEV);
+        m_sqlQuery.prepare(sqlAdd);
+        m_sqlQuery.bindValue(":working_flag", flag);
     }
 
-
-    if (!m_sqlQuery.exec(sqlAdd)) {
+    if (!m_sqlQuery.exec()) {
         qInfo() << Q_FUNC_INFO << m_sqlQuery.lastError();
     }
 }

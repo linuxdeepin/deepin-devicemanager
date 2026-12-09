@@ -8,10 +8,42 @@
 #include <QStringList>
 #include <QMap>
 #include <QFile>
+#include <QFileInfo>
 #include <QDebug>
 #include <QCryptographicHash>
 
+#include <fcntl.h>
+#include <sys/stat.h>
+#include <unistd.h>
+
+#include <cstring>
+
 #define LEAST_NUM 10
+
+namespace {
+
+// 网卡逻辑名必须小于 IFNAMSIZ，且只允许字母、数字和 _ . : -
+bool isValidInterfaceName(const QString &name)
+{
+    if (name.isEmpty() || name.size() >= IFNAMSIZ)
+        return false;
+    for (const QChar ch : name) {
+        if (!ch.isLetterOrNumber() && ch != QLatin1Char('_') && ch != QLatin1Char('.')
+                && ch != QLatin1Char(':') && ch != QLatin1Char('-')) {
+            return false;
+        }
+    }
+    return true;
+}
+
+void setInterfaceName(struct ifreq &ifr, const QString &name)
+{
+    memset(&ifr, 0, sizeof(ifr));
+    strncpy(ifr.ifr_name, name.toLatin1().constData(), IFNAMSIZ - 1);
+    ifr.ifr_name[IFNAMSIZ - 1] = '\0';
+}
+
+} // namespace
 
 WakeupUtils::WakeupUtils()
 {
@@ -68,30 +100,48 @@ void WakeupUtils::updateWakeupDeviceInfo(const QString &info)
 
 bool WakeupUtils::wakeupPath(const QString &syspath, QString &wakeuppath)
 {
+    // syspath 来自 D-Bus，拒绝 .. 穿越
+    if (syspath.contains(QLatin1String(".."))) {
+        qWarning() << "Invalid syspath contains '..':" << syspath;
+        return false;
+    }
+
     int index = syspath.lastIndexOf('/');
     if (index < 1) {
         return false;
     }
 
-    wakeuppath = QString("/sys") + syspath.left(index) + QString("/power/wakeup");
-    if (!QFile::exists(wakeuppath))
+    const QString candidate = QString("/sys") + syspath.left(index) + QString("/power/wakeup");
+    const QString canonical = QFileInfo(candidate).canonicalFilePath();
+    // 符号链接解析后必须仍位于 /sys 且节点存在
+    if (canonical.isEmpty() || !canonical.startsWith(QStringLiteral("/sys/"))) {
+        qWarning() << "Wakeup path escapes /sys:" << candidate;
         return false;
+    }
+
+    wakeuppath = canonical;
     return true;
 }
 
 bool WakeupUtils::writeWakeupFile(const QString &path, bool wakeup)
 {
-    QFile file(path);
-    if (!file.open(QIODevice::ReadWrite)) {
+    // O_NOFOLLOW + fstat：只允许打开 /sys 下的普通文件，防止符号链接逃逸
+    int fd = ::open(path.toUtf8().constData(), O_WRONLY | O_NOFOLLOW | O_CLOEXEC);
+    if (fd < 0) {
+        qWarning() << "open wakeup file failed:" << path;
         return false;
     }
 
-    qint64 size = -1;
-    if (wakeup)
-        size = file.write("enabled");
-    else
-        size = file.write("disabled");
-    file.close();
+    struct stat st;
+    if (::fstat(fd, &st) != 0 || !S_ISREG(st.st_mode)) {
+        qWarning() << "wakeup file is not a regular file:" << path;
+        ::close(fd);
+        return false;
+    }
+
+    const char *value = wakeup ? "enabled" : "disabled";
+    const ssize_t size = ::write(fd, value, strlen(value));
+    ::close(fd);
 
     if (size < 1)
         return false;
@@ -107,8 +157,9 @@ WakeupUtils::EthStatus WakeupUtils::wakeOnLanIsOpen(const QString &logicalName)
 
     struct ifreq ifr;
     struct ethtool_wolinfo wolinfo;
-    memset(&ifr, 0, sizeof(ifr));
-    strcpy(ifr.ifr_name, logicalName.toStdString().c_str());
+    if (!isValidInterfaceName(logicalName))
+        return ES_IOCTL_ERROR;
+    setInterfaceName(ifr, logicalName);
     wolinfo.cmd = ETHTOOL_GWOL;
     ifr.ifr_data = reinterpret_cast<char *>(&wolinfo);
     if (0 != ioctl(fd, SIOCETHTOOL, &ifr)) {
@@ -136,8 +187,9 @@ bool WakeupUtils::setWakeOnLan(const QString &logicalName, bool open)
 
     struct ifreq ifr;
     struct ethtool_wolinfo wolinfo;
-    memset(&ifr, 0, sizeof(ifr));
-    strcpy(ifr.ifr_name, logicalName.toStdString().c_str());
+    if (!isValidInterfaceName(logicalName))
+        return false;
+    setInterfaceName(ifr, logicalName);
     wolinfo.cmd = ETHTOOL_SWOL;
     if (open)
         wolinfo.wolopts = 0 | WAKE_MAGIC;
