@@ -2277,7 +2277,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="246"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="305"/>
         <source>Mouse</source>
-        <translation>Mus- och pekarenheter</translation>
+        <translation>Mus</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="252"/>
@@ -2723,7 +2723,7 @@
     <message>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="120"/>
         <source>Version Available</source>
-        <translation>Version tillgänglig</translation>
+        <translation>Tillgänglig version</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="121"/>
@@ -2813,7 +2813,7 @@
     <message>
         <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="101"/>
         <source>Go to Backup Driver</source>
-        <translation>Gå till Säkerhetskopiera drivrutin</translation>
+        <translation>Gå till säkerhetskopiering av drivrutiner</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="131"/>
@@ -3503,7 +3503,7 @@
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="887"/>
         <source>Please try again or %1 to us</source>
-        <translation>Försök igen eller %1 till oss.</translation>
+        <translation>Försök igen eller skicka återkoppling till oss</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="894"/>
