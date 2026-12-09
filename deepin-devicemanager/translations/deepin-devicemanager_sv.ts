@@ -1884,7 +1884,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="92"/>
         <source>Eighty-one</source>
-        <translation>åttioett</translation>
+        <translation>Åttioett</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="93"/>
@@ -1894,7 +1894,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="94"/>
         <source>Eighty-three</source>
-        <translation>åttiotre</translation>
+        <translation>Åttiotre</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="95"/>
@@ -1904,7 +1904,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="96"/>
         <source>Eighty-five</source>
-        <translation>åttiofem</translation>
+        <translation>Åttiofem</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="97"/>
@@ -1914,7 +1914,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="98"/>
         <source>Eighty-seven</source>
-        <translation>åttiosju</translation>
+        <translation>Åttiosju</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="99"/>
@@ -1924,7 +1924,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="100"/>
         <source>Eighty-nine</source>
-        <translation>åttionio</translation>
+        <translation>Åttionio</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="101"/>
@@ -1979,7 +1979,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="111"/>
         <source>One hundred</source>
-        <translation>Ett hundra</translation>
+        <translation>Etthundra</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="112"/>
@@ -1989,7 +1989,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="113"/>
         <source>One hundred and Two</source>
-        <translation>Ett hundra två</translation>
+        <translation>Etthundratvå</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="114"/>
@@ -1999,7 +1999,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="115"/>
         <source>One hundred and four</source>
-        <translation>Ett hundra fyra</translation>
+        <translation>Etthundrafyra</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="116"/>
@@ -2009,7 +2009,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="117"/>
         <source>One hundred and Six</source>
-        <translation>Ett hundra sex</translation>
+        <translation>Etthundrasex</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="118"/>
@@ -2019,7 +2019,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="119"/>
         <source>One hundred and Eight</source>
-        <translation>Ett hundra åtta</translation>
+        <translation>Etthundraåtta</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="120"/>
@@ -2029,7 +2029,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="121"/>
         <source>One hundred and Ten</source>
-        <translation>Ett hundra tio</translation>
+        <translation>Etthundratio</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="122"/>
@@ -2039,7 +2039,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="123"/>
         <source>One hundred and Twelve</source>
-        <translation>Ett hundra tolv</translation>
+        <translation>Etthundratolv</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="124"/>
@@ -2049,7 +2049,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="125"/>
         <source>One hundred and Fourteen</source>
-        <translation>Ett hundra fjorton</translation>
+        <translation>Etthundrafjorton</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="126"/>
@@ -2059,7 +2059,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="127"/>
         <source>One hundred and Sixteen</source>
-        <translation>Ett hundra sexton</translation>
+        <translation>Etthundrasexton</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="128"/>
@@ -2069,7 +2069,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="129"/>
         <source>One hundred and Eighteen</source>
-        <translation>Ett hundra arton</translation>
+        <translation>Etthundraarton</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="130"/>
@@ -2079,7 +2079,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="131"/>
         <source>One hundred and Twenty</source>
-        <translation>Ett hundra tjugo</translation>
+        <translation>Etthundratjugo</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="132"/>
@@ -2089,7 +2089,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="133"/>
         <source>One hundred and Twenty-two</source>
-        <translation>Ett hundra tjugotvå</translation>
+        <translation>Etthundratjugotvå</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="134"/>
@@ -2099,7 +2099,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="135"/>
         <source>One hundred and Twenty-four</source>
-        <translation>Ett hundra tjugofyra</translation>
+        <translation>Etthundratjugofyra</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="136"/>
@@ -2109,7 +2109,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="137"/>
         <source>One hundred and Twenty-six</source>
-        <translation>Ett hundra tjugosex</translation>
+        <translation>Etthundratjugosex</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="138"/>
@@ -2119,17 +2119,17 @@
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="139"/>
         <source>One hundred and Twenty-eight</source>
-        <translation>Ett hundra tjugoåtta</translation>
+        <translation>Etthundratjugoåtta</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="140"/>
         <source>One hundred and Ninety-two</source>
-        <translation>Ett hundra nittiotvå</translation>
+        <translation>Etthundranittiotvå</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="141"/>
         <source>Two hundred and fifty-six</source>
-        <translation>Två hundra femtiosex</translation>
+        <translation>Tvåhundrafemtiosex</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="486"/>
@@ -2167,7 +2167,7 @@
     <message>
         <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1552"/>
         <source>Thread(s)</source>
-        <translation>Tråd(ar)</translation>
+        <translation>Trådar</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1561"/>
@@ -2337,7 +2337,7 @@
         <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="663"/>
         <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="666"/>
         <source>%1@%2Hz</source>
-        <translation>%1@%2Hz</translation>
+        <translation>%1 vid %2 Hz</translation>
     </message>
 </context>
 <context>
