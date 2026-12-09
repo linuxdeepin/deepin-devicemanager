@@ -3,7 +3,7 @@
     <name>policy</name>
     <message>
         <source>Authentication is required to read hardware information</source>
-        <translation>Autentisering krävs för att läsa maskinvaruinformation.</translation>
+        <translation>Autentisering krävs för att läsa maskinvaruinformation</translation>
     </message>
     <message>
         <source>Cancel</source>
