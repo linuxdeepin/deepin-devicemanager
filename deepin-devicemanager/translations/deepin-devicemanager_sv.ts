@@ -92,7 +92,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1182"/>
         <source>Core(s)</source>
-        <translation>Kärna/kärnor</translation>
+        <translation>Processorkärnor</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1183"/>
@@ -139,7 +139,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1191"/>
         <source>Asset Tag</source>
-        <translation>Inventarietagg</translation>
+        <translation>Inventariebeteckning</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1192"/>
@@ -149,7 +149,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1193"/>
         <source>Bank Locator</source>
-        <translation>Bankposition</translation>
+        <translation>Minnesbanksplats</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1194"/>
@@ -159,7 +159,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1195"/>
         <source>BD Address</source>
-        <translation>BD-adress</translation>
+        <translation>Bluetooth-adress</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1196"/>
@@ -234,7 +234,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1210"/>
         <source>Chassis Handle</source>
-        <translation>Chassihandtag</translation>
+        <translation>Chassiidentifierare</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1211"/>
@@ -284,7 +284,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1220"/>
         <source>Contained Object Handles</source>
-        <translation>Handtag för ingående objekt</translation>
+        <translation>Identifierare för ingående objekt</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1221"/>
@@ -314,17 +314,17 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1226"/>
         <source>CPU implementer</source>
-        <translation>CPU-implementerare</translation>
+        <translation>CPU-tillverkare</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1227"/>
         <source>CPU part</source>
-        <translation>CPU-del</translation>
+        <translation>CPU-delnummer</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1228"/>
         <source>CPU revision</source>
-        <translation>CPU-version</translation>
+        <translation>CPU-revision</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1229"/>
@@ -424,7 +424,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1248"/>
         <source>Discoverable</source>
-        <translation>Upptäckbar</translation>
+        <translation>Synlig</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1249"/>
@@ -534,7 +534,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1270"/>
         <source>Error Information Handle</source>
-        <translation>Handtag för felinformation</translation>
+        <translation>Identifierare för felinformation</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1271"/>
@@ -564,7 +564,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1276"/>
         <source>Firmware Revision</source>
-        <translation>Firmware-version</translation>
+        <translation>Revision av fast programvara</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1277"/>
