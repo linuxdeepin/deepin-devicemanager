@@ -1,11 +1,12 @@
 // Copyright (C) 2019-2026 UnionTech Software Technology Co.,Ltd
-// SPDX-FileCopyrightText: 2022 UnionTech Software Technology Co., Ltd.
+// SPDX-FileCopyrightText: 2022-2026 UnionTech Software Technology Co., Ltd.
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 #include "DeviceImage.h"
 #include "DBusEnableInterface.h"
 #include "DeviceInfo.h"
+#include "commonfunction.h"
 
 #include "stub.h"
 #include "ut_Head.h"
@@ -191,6 +192,32 @@ TEST_F(UT_DeviceImage, UT_DeviceImage_loadBaseDeviceInfo)
 {
     m_deviceImage->loadBaseDeviceInfo();
     EXPECT_EQ(0, m_deviceImage->m_LstBaseInfo.size());
+}
+
+TEST_F(UT_DeviceImage, UT_DeviceImage_loadBaseDeviceInfo_fhdCamera)
+{
+    const int savedSpecialComType = Common::specialComType;
+    m_deviceImage->m_Name = "Integrated Camera";
+
+    // 特殊机型(FLMZ/FLMZS)：详情名称字段显示为 FHD Camera
+    for (int type : {Common::kSpecialType9, Common::kSpecialType10}) {
+        Common::specialComType = type;
+        m_deviceImage->m_LstBaseInfo.clear();
+        m_deviceImage->loadBaseDeviceInfo();
+        ASSERT_GE(m_deviceImage->m_LstBaseInfo.size(), 1);
+        EXPECT_EQ("Name", m_deviceImage->m_LstBaseInfo.first().first);
+        EXPECT_EQ("FHD Camera", m_deviceImage->m_LstBaseInfo.first().second);
+    }
+
+    // 非特殊机型：详情名称字段保持原始名称
+    Common::specialComType = Common::NormalCom;
+    m_deviceImage->m_LstBaseInfo.clear();
+    m_deviceImage->loadBaseDeviceInfo();
+    ASSERT_GE(m_deviceImage->m_LstBaseInfo.size(), 1);
+    EXPECT_EQ("Name", m_deviceImage->m_LstBaseInfo.first().first);
+    EXPECT_EQ("Integrated Camera", m_deviceImage->m_LstBaseInfo.first().second);
+
+    Common::specialComType = savedSpecialComType;
 }
 
 TEST_F(UT_DeviceImage, UT_DeviceImage_loadOtherDeviceInfo)
