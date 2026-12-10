@@ -1,4 +1,4 @@
-// SPDX-FileCopyrightText: 2019 ~ 2023 UnionTech Software Technology Co., Ltd.
+// SPDX-FileCopyrightText: 2019-2026 UnionTech Software Technology Co., Ltd.
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 
@@ -6,6 +6,7 @@
 
 #include "debinstaller.h"
 #include "utils.h"
+#include "securityutils.h"
 #include "DDLog.h"
 
 #include <QLoggingCategory>
@@ -36,6 +37,9 @@ bool DebInstaller::isArchMatched(const QString &path)
 {
     qCDebug(appLog) << "Checking architecture match for:" << path;
 
+    // 只解析普通文件，避免目录/FIFO/设备节点阻塞 root 进程
+    if (!isRegularFile(path))
+        return false;
     QApt::DebFile deb(path);
     if (!deb.isValid()) {
         return false;
@@ -55,6 +59,9 @@ bool DebInstaller::isDebValid(const QString &path)
 {
     qCDebug(appLog) << "Validating deb package:" << path;
 
+    // 只解析普通文件，避免目录/FIFO/设备节点阻塞 root 进程
+    if (!isRegularFile(path))
+        return false;
     QApt::DebFile deb(path);
     return deb.isValid();
 }

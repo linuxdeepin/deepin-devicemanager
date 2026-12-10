@@ -16,10 +16,11 @@
 
 bool isValidModName(const QString &modName)
 {
-    if (modName.isEmpty())
+    if (modName.isEmpty() || modName == QLatin1String(".") || modName == QLatin1String(".."))
         return false;
-    // 仅允许字母、数字、下划线和连字符，禁止路径穿越字符和空白符
-    static const QRegularExpression kValidModName(QLatin1String("^[a-zA-Z0-9_-]+$"));
+    // 仅允许字母、数字、下划线和连字符，禁止路径穿越字符和空白符。
+    // 使用 \A...\z 绝对锚点，避免 $ 匹配结尾换行导致 "foo\n" 通过校验。
+    static const QRegularExpression kValidModName(QLatin1String("\\A[a-zA-Z0-9_-]+\\z"));
     return kValidModName.match(modName).hasMatch();
 }
 
@@ -47,7 +48,7 @@ bool isPathWithinDirectory(const QString &filePath, const QString &baseDir)
 
 bool isSafeSysfsPath(const QString &relativePath)
 {
-    if (relativePath.isEmpty())
+    if (relativePath.isEmpty() || relativePath.size() > 4096)
         return false;
 
     // 必须是以 / 开头的绝对路径（相对 /sys），防止拼出 /sysdevices 之类的路径
@@ -58,9 +59,36 @@ bool isSafeSysfsPath(const QString &relativePath)
     if (relativePath.contains(QLatin1String("..")))
         return false;
 
+    // 拒绝控制字符，避免写入日志和拼接到 sysfs 属性文件时出现异常
+    for (const QChar ch : relativePath) {
+        if (ch.unicode() < 0x20 || ch.unicode() == 0x7f)
+            return false;
+    }
+
     /*
-     * 第二层：对路径中「已存在的最深祖先目录」做 canonical path 校验，
-     * 确保真实解析位置在 /sys 之下，防止符号链接穿越到 /sys 外部。
+     * 第二层：词法规范化后必须落在设备子树内。
+     * 设备管理器只会操作 /sys/devices、/sys/class、/sys/bus 下的设备节点，
+     * /sys/kernel、/sys/fs、/sys/firmware 等非设备子树一律拒绝。
+     */
+    const QString cleanedPath = QDir::cleanPath(QStringLiteral("/sys") + relativePath);
+    static const QStringList kAllowedRoots = {
+        QStringLiteral("/sys/devices/"),
+        QStringLiteral("/sys/class/"),
+        QStringLiteral("/sys/bus/")
+    };
+    bool underAllowedRoot = false;
+    for (const QString &root : kAllowedRoots) {
+        if (cleanedPath.startsWith(root)) {
+            underAllowedRoot = true;
+            break;
+        }
+    }
+    if (!underAllowedRoot)
+        return false;
+
+    /*
+     * 第三层：对路径中「已存在的最深祖先目录」做 canonical path 校验，
+     * 确保真实解析位置仍在 /sys 之下，防止符号链接穿越到 /sys 外部。
      *
      * 注意：不能要求完整路径本身存在——设备被禁用时会通过
      * /sys/.../remove 从内核移除，对应的 sysfs 目录随之消失，
@@ -108,4 +136,28 @@ bool validateModNameForInstall(const QString &modName, const QString &kernelRele
     }
 
     return true;
+}
+
+bool isValidPackageName(const QString &name)
+{
+    static const QRegularExpression kValidPackageName(QLatin1String("\\A[a-zA-Z0-9][a-zA-Z0-9+.:-]{0,127}\\z"));
+    return kValidPackageName.match(name).hasMatch();
+}
+
+bool isValidPackageVersion(const QString &version)
+{
+    if (version.isEmpty() || version.size() > 128)
+        return false;
+    // 首字符必须是字母或数字，从结构上排除以 '-' 开头的版本号，
+    // 避免将来若改为独立参数传递时被包管理器当作命令选项。
+    static const QRegularExpression kValidPackageVersion(QLatin1String("\\A[a-zA-Z0-9][a-zA-Z0-9.+~:_-]*\\z"));
+    return kValidPackageVersion.match(version).hasMatch();
+}
+
+bool isRegularFile(const QString &path)
+{
+    if (path.isEmpty())
+        return false;
+    const QFileInfo info(path);
+    return info.exists() && info.isFile();
 }

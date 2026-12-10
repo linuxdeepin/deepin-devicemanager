@@ -322,3 +322,119 @@ TEST_F(SecurityUtilsTest, validateModNameForInstall_emptyModName_returnsFalseWit
     EXPECT_EQ(errMsg.isEmpty(), false);
     EXPECT_EQ(modName.isEmpty(), true);
 }
+
+// isValidPackageName
+
+TEST_F(SecurityUtilsTest, isValidPackageName_validName_returnsTrue)
+{
+    EXPECT_TRUE(isValidPackageName("bash"));
+    EXPECT_TRUE(isValidPackageName("libc6"));
+    EXPECT_TRUE(isValidPackageName("pkg:amd64"));
+    EXPECT_TRUE(isValidPackageName("a+b.c-d"));
+}
+
+TEST_F(SecurityUtilsTest, isValidPackageName_leadingDash_returnsFalse)
+{
+    // 前导 '-' 会被 dpkg/apt 当作命令选项，必须拒绝
+    EXPECT_FALSE(isValidPackageName("-rf"));
+    EXPECT_FALSE(isValidPackageName("--help"));
+}
+
+TEST_F(SecurityUtilsTest, isValidPackageName_injectionChars_returnsFalse)
+{
+    EXPECT_FALSE(isValidPackageName("a;rm -rf /"));
+    EXPECT_FALSE(isValidPackageName("a|b"));
+    EXPECT_FALSE(isValidPackageName("a b"));
+}
+
+TEST_F(SecurityUtilsTest, isValidPackageName_trailingNewline_returnsFalse)
+{
+    // ^...$ 会放过结尾换行，\A...\z 必须拒绝
+    EXPECT_FALSE(isValidPackageName("bash\n"));
+}
+
+TEST_F(SecurityUtilsTest, isValidPackageName_emptyInput_returnsFalse)
+{
+    EXPECT_FALSE(isValidPackageName(""));
+}
+
+// isValidPackageVersion
+
+TEST_F(SecurityUtilsTest, isValidPackageVersion_validVersion_returnsTrue)
+{
+    EXPECT_TRUE(isValidPackageVersion("1.0.2"));
+    EXPECT_TRUE(isValidPackageVersion("1:2.0~rc1-1"));
+}
+
+TEST_F(SecurityUtilsTest, isValidPackageVersion_leadingDash_returnsFalse)
+{
+    // 版本号不允许以 '-' 开头，避免未来改为独立参数时被当作选项
+    EXPECT_FALSE(isValidPackageVersion("-1.0"));
+    EXPECT_FALSE(isValidPackageVersion("-rf"));
+}
+
+TEST_F(SecurityUtilsTest, isValidPackageVersion_invalidChars_returnsFalse)
+{
+    EXPECT_FALSE(isValidPackageVersion("1.0 beta"));
+    EXPECT_FALSE(isValidPackageVersion("1.0\n"));
+    EXPECT_FALSE(isValidPackageVersion(""));
+}
+
+TEST_F(SecurityUtilsTest, isValidPackageVersion_tooLong_returnsFalse)
+{
+    EXPECT_FALSE(isValidPackageVersion(QString(129, QLatin1Char('1'))));
+}
+
+// isRegularFile
+
+TEST_F(SecurityUtilsTest, isRegularFile_regularFile_returnsTrue)
+{
+    QTemporaryDir dir;
+    ASSERT_TRUE(dir.isValid());
+    const QString path = dir.filePath("test.deb");
+    QFile f(path);
+    ASSERT_TRUE(f.open(QIODevice::WriteOnly));
+    f.write("x");
+    f.close();
+
+    EXPECT_TRUE(isRegularFile(path));
+}
+
+TEST_F(SecurityUtilsTest, isRegularFile_directory_returnsFalse)
+{
+    QTemporaryDir dir;
+    ASSERT_TRUE(dir.isValid());
+
+    EXPECT_FALSE(isRegularFile(dir.path()));
+}
+
+TEST_F(SecurityUtilsTest, isRegularFile_nonexistent_returnsFalse)
+{
+    EXPECT_FALSE(isRegularFile("/tmp/definitely-not-exists-9f3a2b"));
+}
+
+TEST_F(SecurityUtilsTest, isRegularFile_emptyInput_returnsFalse)
+{
+    EXPECT_FALSE(isRegularFile(""));
+}
+
+// isSafeSysfsPath — 设备子树白名单
+
+TEST_F(SecurityUtilsTest, isSafeSysfsPath_nonDeviceSubtree_returnsFalse)
+{
+    // /sys/kernel、/sys/fs 等非设备子树必须拒绝
+    EXPECT_FALSE(isSafeSysfsPath("/kernel/notes"));
+    EXPECT_FALSE(isSafeSysfsPath("/fs/cgroup"));
+    EXPECT_FALSE(isSafeSysfsPath("/firmware/dmi"));
+}
+
+TEST_F(SecurityUtilsTest, isSafeSysfsPath_controlChar_returnsFalse)
+{
+    EXPECT_FALSE(isSafeSysfsPath("/devices/a\nb"));
+    EXPECT_FALSE(isSafeSysfsPath("/devices/a\tb"));
+}
+
+TEST_F(SecurityUtilsTest, isSafeSysfsPath_tooLong_returnsFalse)
+{
+    EXPECT_FALSE(isSafeSysfsPath("/devices/" + QString(5000, QLatin1Char('a'))));
+}

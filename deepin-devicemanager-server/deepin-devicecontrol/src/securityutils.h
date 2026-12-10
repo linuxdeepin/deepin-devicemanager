@@ -20,6 +20,8 @@
  *
  * Linux 内核模块名本身只允许字母、数字、下划线和连字符。
  * 此函数用于防止通过构造恶意模块名进行路径穿越攻击。
+ * 名称不能是 "." 或 ".."，并使用 \A...\z 绝对锚点而非 ^...$，
+ * 避免结尾换行（如 "foo\n"）被 $ 宽松匹配而通过校验。
  *
  * @param modName 模块名称
  * @return true:合法 false:非法
@@ -61,5 +63,29 @@ bool isSafeSysfsPath(const QString &relativePath);
  * @return true:验证通过 false:验证失败（errMsg 包含原因）
  */
 bool validateModNameForInstall(const QString &modName, const QString &kernelRelease, QString &errMsg);
+
+/**
+ * @brief 校验 Debian 包名是否合法
+ *
+ * 首字符必须是字母或数字，其余只允许字母、数字以及 + . : -。
+ * 从结构上拒绝以 '-' 开头的名称，避免被 dpkg/apt 当作命令选项。
+ */
+bool isValidPackageName(const QString &name);
+
+/**
+ * @brief 校验 Debian 包版本号是否合法
+ *
+ * 首字符必须是字母或数字，其余允许字母、数字以及 . + ~ : _ -，长度受限。
+ * 从结构上拒绝以 '-' 开头的版本号，避免被包管理器当作命令选项。
+ */
+bool isValidPackageVersion(const QString &version);
+
+/**
+ * @brief 校验路径是否为普通文件
+ *
+ * 拒绝目录、FIFO、设备节点、套接字等，避免 root 进程被特殊文件阻塞。
+ * 符号链接按其指向的目标类型判断。
+ */
+bool isRegularFile(const QString &path);
 
 #endif // SECURITYUTILS_H
