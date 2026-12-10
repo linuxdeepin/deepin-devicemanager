@@ -164,6 +164,12 @@ bool ControlInterface::enable(const QString &hclass, const QString &name, const 
         return ioctlEnableNetwork(hclass, name, path, value, enable_device, strDriver);
     }
 
+    // 安全校验：path 来自 D-Bus 调用方，必须限定在 sysfs 设备子树内，禁止路径穿越
+    if (!isSafeSysfsPath(path)) {
+        qCWarning(appLog) << "enable rejected unsafe sysfs path:" << path;
+        return false;
+    }
+
     // 先从数据库中查找路径，防止设备更换usb接口
     QString sPath = EnableSqlManager::getInstance()->authorizedPath(value);
     sPath = path;
@@ -598,8 +604,13 @@ bool ControlInterface::removeEnable(const QString &hclass, const QString &name, 
         // 由于rescan会将所有的remove数据都回复，因此需要重新禁用其它设备
         QStringList rpList;
         EnableSqlManager::getInstance()->removePathList(rpList);
-        foreach (const QString &path, rpList) {
-            QFile filerp("/sys" + path + QString("/remove"));
+        foreach (const QString &storedPath, rpList) {
+            // 数据库中的历史路径同样不可信，避免旧记录绕过入口校验
+            if (!isSafeSysfsPath(storedPath)) {
+                qCWarning(appLog) << "removeEnable skipped unsafe stored sysfs path:" << storedPath;
+                continue;
+            }
+            QFile filerp("/sys" + storedPath + QString("/remove"));
             if (filerp.open(QIODevice::WriteOnly)) {
                 filerp.write("1");
                 filerp.close();
