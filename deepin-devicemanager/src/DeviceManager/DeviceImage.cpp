@@ -1,4 +1,4 @@
-// SPDX-FileCopyrightText: 2022 UnionTech Software Technology Co., Ltd.
+// SPDX-FileCopyrightText: 2022-2026 UnionTech Software Technology Co., Ltd.
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 
@@ -8,6 +8,7 @@
 #include "DBusEnableInterface.h"
 #include "DBusInterface.h"
 #include "DDLog.h"
+#include "commonfunction.h"
 
 using namespace DDLog;
 
@@ -201,7 +202,10 @@ void DeviceImage::loadBaseDeviceInfo()
 {
     qCDebug(appLog) << "DeviceImage::loadBaseDeviceInfo called.";
     // 添加基本信息
-    addBaseDeviceInfo("Name", m_Name);
+    // 特殊机型(FLMZ/FLMZS)的图像设备详情名称字段显示为FHD Camera
+    const bool isFhdCamera = Common::specialComType == Common::kSpecialType9
+        || Common::specialComType == Common::kSpecialType10;
+    addBaseDeviceInfo("Name", isFhdCamera ? "FHD Camera" : m_Name);
     addBaseDeviceInfo("Vendor", m_Vendor);
     addBaseDeviceInfo("Version", m_Version);
     addBaseDeviceInfo("Model", m_Model);
