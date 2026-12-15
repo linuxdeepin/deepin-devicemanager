@@ -149,7 +149,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1193"/>
         <source>Bank Locator</source>
-        <translation>Minnesbanksplats</translation>
+        <translation>Minnesbankens placering</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1194"/>
@@ -314,7 +314,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1226"/>
         <source>CPU implementer</source>
-        <translation>CPU-tillverkare</translation>
+        <translation>CPU-implementerare</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1227"/>
@@ -3503,7 +3503,7 @@
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="887"/>
         <source>Please try again or %1 to us</source>
-        <translation>Försök igen eller skicka återkoppling till oss</translation>
+        <translation>Försök igen eller %1 till oss</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="894"/>
