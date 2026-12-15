@@ -4,17 +4,17 @@
 <context>
     <name>BtnLabel</name>
     <message>
-        <location filename="../src/Widget/BtnLabel.cpp" line="41"/>
+        <location filename="../src/Widget/BtnLabel.cpp" line="43"/>
         <source>OK</source>
         <translation type="unfinished">OK</translation>
     </message>
     <message>
-        <location filename="../src/Widget/BtnLabel.cpp" line="42"/>
+        <location filename="../src/Widget/BtnLabel.cpp" line="44"/>
         <source>Feedback</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Widget/BtnLabel.cpp" line="54"/>
+        <location filename="../src/Widget/BtnLabel.cpp" line="56"/>
         <source>OK</source>
         <comment>button</comment>
         <translation>OK</translation>
@@ -31,17 +31,17 @@
 <context>
     <name>CommonTools</name>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="82"/>
+        <location filename="../src/Tool/commontools.cpp" line="107"/>
         <source>EC_NOTIFY_NETWORK</source>
         <translation>EC_NOTIFY_NETWORK</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="83"/>
+        <location filename="../src/Tool/commontools.cpp" line="108"/>
         <source>EC_REINSTALL</source>
         <translation>EC_REINSTALL</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="84"/>
+        <location filename="../src/Tool/commontools.cpp" line="109"/>
         <source>EC_6</source>
         <translation>EC_6</translation>
     </message>
@@ -49,13 +49,13 @@
 <context>
     <name>DetailButton</name>
     <message>
-        <location filename="../src/Page/PageDetail.cpp" line="44"/>
-        <location filename="../src/Page/PageDetail.cpp" line="47"/>
+        <location filename="../src/Page/PageDetail.cpp" line="46"/>
+        <location filename="../src/Page/PageDetail.cpp" line="49"/>
         <source>More</source>
         <translation>Több</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDetail.cpp" line="45"/>
+        <location filename="../src/Page/PageDetail.cpp" line="47"/>
         <source>Collapse</source>
         <translation>Összeomlás</translation>
     </message>
@@ -90,1418 +90,2277 @@
     </message>
 </context>
 <context>
-    <name>DeviceAudio</name>
+    <name>DeviceBaseInfo</name>
     <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="308"/>
-        <source>Device Name</source>
-        <translation>Eszköz neve</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="967"/>
+        <source>Core(s)</source>
+        <translation type="unfinished">Mag(ok)</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="329"/>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="355"/>
-        <source>Name</source>
-        <translation>Név</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="968"/>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1251"/>
+        <source>Processor</source>
+        <translation type="unfinished">Processzor</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="330"/>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="356"/>
-        <source>Vendor</source>
-        <translation>Gyártó</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="969"/>
+        <source>ACL MTU</source>
+        <translation type="unfinished">ACL MTU</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="344"/>
-        <source>Chip</source>
-        <translation>Lapka</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="970"/>
+        <source>Address</source>
+        <translation type="unfinished">Cím</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="345"/>
-        <source>Capabilities</source>
-        <translation>Képességek</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="331"/>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="342"/>
-        <source>Module Alias</source>
-        <translation type="unfinished">Becenév modul</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="332"/>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="343"/>
-        <source>Physical ID</source>
-        <translation type="unfinished">Fizikai azonosító</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="333"/>
-        <source>SysFS_Path</source>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="971"/>
+        <source>Alias</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="334"/>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="972"/>
+        <source>ansiversion</source>
+        <translation type="unfinished">ansi verzió</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="973"/>
+        <source>Application</source>
+        <translation type="unfinished">Alkalmazás</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="974"/>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1242"/>
+        <source>Architecture</source>
+        <translation type="unfinished">Architektúra</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="975"/>
+        <source>Array Handle</source>
+        <translation type="unfinished">Tömb kezelő</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="976"/>
+        <source>Asset Tag</source>
+        <translation type="unfinished">Eszközcímke</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="977"/>
+        <source>Auto Negotiation</source>
+        <translation type="unfinished">Automatikus forgalmazás</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="978"/>
+        <source>Bank Locator</source>
+        <translation type="unfinished">Töltés kereső</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="979"/>
+        <source>Base Board Information</source>
+        <translation type="unfinished">Alaplapi információk</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="980"/>
+        <source>BD Address</source>
+        <translation type="unfinished">BD címek</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="981"/>
+        <source>BIOS Information</source>
+        <translation type="unfinished">BIOS információ</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="982"/>
+        <source>BIOS Revision</source>
+        <translation type="unfinished">BIOS felülvizsgálat</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="983"/>
+        <source>BIOS ROMSIZE</source>
+        <translation type="unfinished">BIOS ROM-mérete</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="984"/>
+        <source>Board name</source>
+        <translation type="unfinished">Tábla neve</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="985"/>
+        <source>BogoMIPS</source>
+        <translation type="unfinished">BogoMIPS</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="986"/>
+        <source>Boot-up State</source>
+        <translation type="unfinished">Bootolási állapot</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="987"/>
+        <source>Broadcast</source>
+        <translation type="unfinished">Adás</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="988"/>
+        <source>Bus</source>
+        <translation type="unfinished">Busz</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="989"/>
+        <source>bus info</source>
+        <translation type="unfinished">busz adatok</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="990"/>
+        <source>Bus Info</source>
+        <translation type="unfinished">Busz adatok</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="991"/>
+        <source>Cache Size</source>
+        <translation type="unfinished">Gyorsítótár méret</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="992"/>
+        <source>Capabilities</source>
+        <translation type="unfinished">Képességek</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="993"/>
+        <source>Capacity</source>
+        <translation type="unfinished">Kapacitás</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="994"/>
+        <source>Characteristics</source>
+        <translation type="unfinished">Karakterisztika</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="995"/>
+        <source>Chassis Handle</source>
+        <translation type="unfinished">Alváz kezelő</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="996"/>
+        <source>Chassis Information</source>
+        <translation type="unfinished">Alváz információ</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="997"/>
+        <source>Chip</source>
+        <translation type="unfinished">Lapka</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="998"/>
+        <source>Chipset</source>
+        <translation type="unfinished">Lapkakészlet</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="999"/>
+        <source>Class</source>
+        <translation type="unfinished">Osztály</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1000"/>
+        <source>Clock</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1001"/>
+        <source>Config Status</source>
+        <translation type="unfinished">Konfigurációs állapot</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1002"/>
+        <source>Configured Speed</source>
+        <translation type="unfinished">Beállított sebesség</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1003"/>
+        <source>Configured Voltage</source>
+        <translation type="unfinished">Beállított feszültség</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1004"/>
+        <source>Contained Elements</source>
+        <translation type="unfinished">Tartalmazott elemek</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1005"/>
+        <source>Contained Object Handles</source>
+        <translation type="unfinished">Tartalmazott objektum kezelők</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1006"/>
+        <source>copies</source>
+        <translation type="unfinished">másolatok</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1007"/>
+        <source>Core ID</source>
+        <translation type="unfinished">Mag azonosító</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1008"/>
+        <source>CPU architecture</source>
+        <translation type="unfinished">Processzor acrhitektúra</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1009"/>
+        <source>CPU Family</source>
+        <translation type="unfinished">Processzorcsalád</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1010"/>
+        <source>CPU ID</source>
+        <translation type="unfinished">Processzor azonosító</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1011"/>
+        <source>CPU implementer</source>
+        <translation type="unfinished">Processzor megvalósító</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1012"/>
+        <source>CPU part</source>
+        <translation type="unfinished">Processzor rész</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1013"/>
+        <source>CPU revision</source>
+        <translation type="unfinished">Processzor felülvizsgálat</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1014"/>
+        <source>CPU variant</source>
+        <translation type="unfinished">Processzor variáció</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1015"/>
+        <source>critical-action</source>
+        <translation type="unfinished">kritikus művelet</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1016"/>
+        <source>Currently Installed Language</source>
+        <translation type="unfinished">A jelenleg telepített nyelvek</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1017"/>
+        <source>Current Resolution</source>
+        <translation type="unfinished">Aktuális felbontás</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1018"/>
+        <source>daemon-version</source>
+        <translation type="unfinished">démon-verzió</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1019"/>
+        <source>Data Width</source>
+        <translation type="unfinished">Adat szélesség</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1020"/>
+        <source>Date</source>
+        <translation type="unfinished">Dátum</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1021"/>
+        <source>description</source>
+        <translation type="unfinished">leírás</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1022"/>
         <source>Description</source>
         <translation type="unfinished">Leírás</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="335"/>
-        <source>Revision</source>
-        <translation type="unfinished"></translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1023"/>
+        <source>Design Capacity</source>
+        <translation type="unfinished">Tervezési kapacitás</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="336"/>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1024"/>
+        <source>Design Voltage</source>
+        <translation type="unfinished">Tervezési feszültség</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1025"/>
+        <source>Device</source>
+        <translation type="unfinished">Eszköz</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1026"/>
+        <source>Device Class</source>
+        <translation type="unfinished">Eszköz osztályok</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1027"/>
+        <source>Device File</source>
+        <translation type="unfinished">Eszköz fájl</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1028"/>
+        <source>Device Files</source>
+        <translation type="unfinished">Eszköz fájlok</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1029"/>
+        <source>Device Name</source>
+        <translation type="unfinished">Eszköz neve</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1030"/>
+        <source>Device Number</source>
+        <translation type="unfinished">Eszköz szám</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1031"/>
+        <source>DigitalOutput</source>
+        <translation type="unfinished">Digitális Kimenet</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1032"/>
+        <source>Disable</source>
+        <translation type="unfinished">Letiltás</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1033"/>
+        <source>Discoverable</source>
+        <translation type="unfinished">Felfedezhető</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1034"/>
+        <source>Discovering</source>
+        <translation type="unfinished">Felfedezés</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1035"/>
+        <source>Display Input</source>
+        <translation type="unfinished">Kijelző bemenete</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1036"/>
+        <source>Display Output</source>
+        <translation type="unfinished">Kijelző kimenete</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1037"/>
+        <source>Display Ratio</source>
+        <translation type="unfinished">Kijelző képarány</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1038"/>
+        <source>DP</source>
+        <translation type="unfinished">DP</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1039"/>
+        <source>Driver</source>
+        <translation type="unfinished">Illesztőprogram</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1040"/>
+        <source>Driver Activation Cmd</source>
+        <translation type="unfinished">Illesztőprogram aktiválási parancs</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1041"/>
+        <source>Driver Modules</source>
+        <translation type="unfinished">Illesztőprogram modulok</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1042"/>
+        <source>Driver Status</source>
+        <translation type="unfinished">Illesztőprogram állapot</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1043"/>
+        <source>Driver Version</source>
+        <translation type="unfinished">Illesztőprogram verziója</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1044"/>
+        <source>Duplex</source>
+        <translation type="unfinished">Duplex</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1045"/>
+        <source>DVI</source>
+        <translation type="unfinished">DVI</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1046"/>
+        <source>eDP</source>
+        <translation type="unfinished">eDP</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1047"/>
+        <source>EGL client APIs</source>
+        <translation type="unfinished">EGL kliens API-k</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1048"/>
+        <source>EGL version</source>
+        <translation type="unfinished">EGL verzió</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1049"/>
+        <source>energy</source>
+        <translation type="unfinished">energia</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1050"/>
+        <source>energy-empty</source>
+        <translation type="unfinished">energia-üres</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1051"/>
+        <source>energy-full</source>
+        <translation type="unfinished">energia-teli</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1052"/>
+        <source>energy-full-design</source>
+        <translation type="unfinished">energia-teljes tervezése</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1053"/>
+        <source>energy-rate</source>
+        <translation type="unfinished">energia-arány</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1054"/>
+        <source>Error Correction Type</source>
+        <translation type="unfinished">Hibajavítás típusa</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1055"/>
+        <source>Error Information Handle</source>
+        <translation type="unfinished">Hibainformáció kezelő</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1056"/>
+        <source>EV</source>
+        <translation type="unfinished">EV</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1057"/>
+        <source>Extensions</source>
+        <translation type="unfinished">Kiterjesztések</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1058"/>
+        <source>Family</source>
+        <translation type="unfinished">Család</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1059"/>
+        <source>Features</source>
+        <translation type="unfinished">Jellemzők</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1060"/>
+        <source>Firmware</source>
+        <translation type="unfinished">Firmware</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1061"/>
+        <source>Firmware Revision</source>
+        <translation type="unfinished">Firmware felülvizsgálat</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1062"/>
+        <source>Firmware Version</source>
+        <translation type="unfinished">Firmware verzió</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1063"/>
+        <source>Flags</source>
+        <translation type="unfinished">Zászlók</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1064"/>
+        <source>Form Factor</source>
+        <translation type="unfinished">Űrlap tényező</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1065"/>
+        <source>GDDR capacity</source>
+        <translation type="unfinished">GDDR kapacitás</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1066"/>
+        <source>Geometry (Logical)</source>
+        <translation type="unfinished">Geometria (Logikai)</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1067"/>
+        <source>GLSL version</source>
+        <translation type="unfinished">GLSL verzió</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1068"/>
+        <source>GL version</source>
+        <translation type="unfinished">GL verzió</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1069"/>
+        <source>GPU type</source>
+        <translation type="unfinished">GPU típus</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1070"/>
+        <source>GPU vendor</source>
+        <translation type="unfinished">GPU szállító</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1071"/>
+        <source>Graphics Memory</source>
+        <translation type="unfinished">Grafikus memória</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1072"/>
+        <source>guid</source>
+        <translation type="unfinished">guid</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1073"/>
+        <source>Handlers</source>
+        <translation type="unfinished">Kezelők</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1074"/>
+        <source>Hardware Class</source>
+        <translation type="unfinished">Hardver osztályok</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1075"/>
+        <source>has history</source>
+        <translation type="unfinished">történet</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1076"/>
+        <source>has statistics</source>
+        <translation type="unfinished">statisztika</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1077"/>
+        <source>HCI Version</source>
+        <translation type="unfinished">HCI Verzió</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1078"/>
+        <source>HDMI</source>
+        <translation type="unfinished">HDMI</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1079"/>
+        <source>Height</source>
+        <translation type="unfinished">Magasság</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1080"/>
+        <source>icon-name</source>
+        <translation type="unfinished">Ikon név</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1081"/>
+        <source>Input/Output</source>
+        <translation type="unfinished">Bemenet/Kimenet</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1082"/>
+        <source>Installable Languages</source>
+        <translation type="unfinished">Telepíthető nyelvek</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1083"/>
+        <source>Interface</source>
+        <translation type="unfinished">Interfész</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1084"/>
+        <source>Interface Type</source>
+        <translation type="unfinished">Interfész típusa</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1085"/>
+        <source>ioport</source>
+        <translation type="unfinished">IO port</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1086"/>
+        <source>IO Port</source>
+        <translation type="unfinished">IO Port</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1087"/>
+        <source>IP</source>
+        <translation type="unfinished">IP</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1088"/>
+        <source>IRQ</source>
+        <translation type="unfinished">IRQ</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1089"/>
+        <source>job-cancel-after</source>
+        <translation type="unfinished">munka törlése utána</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1090"/>
+        <source>job-hold-until</source>
+        <translation type="unfinished">munka tartása amíg</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1091"/>
+        <source>job-priority</source>
+        <translation type="unfinished">munka fontossága</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1092"/>
         <source>KernelModeDriver</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="346"/>
-        <source>Memory Address</source>
-        <translation>Memóriacím</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1093"/>
+        <source>KEY</source>
+        <translation type="unfinished">Kulcs</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="347"/>
-        <source>IRQ</source>
-        <translation>IRQ</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1094"/>
+        <source>L1d Cache</source>
+        <translation type="unfinished">L1d gyorsítótár</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="365"/>
-        <source>Unavailable</source>
-        <translation>Nem elérhető</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1095"/>
+        <source>L1i Cache</source>
+        <translation type="unfinished">L1i gyorsítótár</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="369"/>
-        <source>Disable</source>
-        <translation>Letiltás</translation>
-    </message>
-</context>
-<context>
-    <name>DeviceBaseInfo</name>
-    <message>
-        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="624"/>
-        <source>Name</source>
-        <translation>Név</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1096"/>
+        <source>L2 Cache</source>
+        <translation type="unfinished">L2 gyorsítótár</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="625"/>
-        <source>Vendor</source>
-        <translation>Gyártó</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1097"/>
+        <source>L3 Cache</source>
+        <translation type="unfinished">L3 gyorsítótár</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="626"/>
-        <source>Model</source>
-        <translation>Modell</translation>
-    </message>
-</context>
-<context>
-    <name>DeviceBios</name>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="243"/>
-        <source>Vendor</source>
-        <translation>Gyártó</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1098"/>
+        <source>L4 Cache</source>
+        <translation type="unfinished">L2 gyorsítótár {4 ?}</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="244"/>
-        <source>Version</source>
-        <translation>Verzió</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1099"/>
+        <source>Language Description Format</source>
+        <translation type="unfinished">Nyelvi leírás formátuma</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="245"/>
-        <source>Chipset</source>
-        <translation>Lapkakészlet</translation>
-    </message>
-</context>
-<context>
-    <name>DeviceBluetooth</name>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="234"/>
-        <source>Name</source>
-        <translation>Név</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1100"/>
+        <source>latency</source>
+        <translation type="unfinished">késleltetés</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="235"/>
-        <source>Vendor</source>
-        <translation>Gyártó</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1101"/>
+        <source>Latency</source>
+        <translation type="unfinished">Késleltetés</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="236"/>
-        <source>Version</source>
-        <translation>Verzió</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1102"/>
+        <source>lid-is-closed</source>
+        <translation type="unfinished">lezárt fedélnél</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="237"/>
-        <source>Model</source>
-        <translation>Modell</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1103"/>
+        <source>lid-is-present</source>
+        <translation type="unfinished">nyitott fedélnél</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="243"/>
-        <source>Module Alias</source>
-        <translation type="unfinished">Becenév modul</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1104"/>
+        <source>Link</source>
+        <translation type="unfinished">Hivatkozás</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="244"/>
-        <source>Physical ID</source>
-        <translation type="unfinished">Fizikai azonosító</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1105"/>
+        <source>Link mode</source>
+        <translation type="unfinished">Hivatkozási mód</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="245"/>
-        <source>Speed</source>
-        <translation>Sebesség</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1106"/>
+        <source>Link policy</source>
+        <translation type="unfinished">Hivatkozási szabályok</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="246"/>
-        <source>Maximum Power</source>
-        <translation>Legnagyobb teljesítmény</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1107"/>
+        <source>LMP Version</source>
+        <translation type="unfinished">LMP Verzió</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="247"/>
-        <source>Driver Version</source>
-        <translation>Illesztőprogram verziója</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1108"/>
+        <source>Location</source>
+        <translation type="unfinished">Hely</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="248"/>
-        <source>Driver</source>
-        <translation>Illesztőprogram</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1109"/>
+        <source>Location In Chassis</source>
+        <translation type="unfinished">Elhelyezkedés az alvázon</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="249"/>
-        <source>Capabilities</source>
-        <translation>Képességek</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1110"/>
+        <source>Locator</source>
+        <translation type="unfinished">Helykereső</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="250"/>
-        <source>Bus Info</source>
-        <translation>Busz adatok</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1111"/>
+        <source>Lock</source>
+        <translation type="unfinished">Zárolás</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="251"/>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1112"/>
+        <source>logical name</source>
+        <translation type="unfinished">logikai név</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1113"/>
         <source>Logical Name</source>
-        <translation>Logikai név</translation>
+        <translation type="unfinished">Logikai név</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="252"/>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1114"/>
+        <source>logicalsectorsize</source>
+        <translation type="unfinished">logikai szektorméret</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1115"/>
+        <source>Logical Size</source>
+        <translation type="unfinished">Logikai méret</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1116"/>
         <source>MAC Address</source>
-        <translation>MAC cím</translation>
+        <translation type="unfinished">MAC cím</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="264"/>
-        <source>Unavailable</source>
-        <translation>Nem elérhető</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1117"/>
+        <source>marker-change-time</source>
+        <translation type="unfinished">jelölő váltás ideje</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="268"/>
-        <source>Disable</source>
-        <translation>Letiltás</translation>
-    </message>
-</context>
-<context>
-    <name>DeviceCdrom</name>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="128"/>
-        <source>Name</source>
-        <translation>Név</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1118"/>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1244"/>
+        <source>Max Frequency</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="129"/>
-        <source>Vendor</source>
-        <translation>Gyártó</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1119"/>
+        <source>Maximum Capacity</source>
+        <translation type="unfinished">Legnagyobb kapacitás</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="130"/>
-        <source>Model</source>
-        <translation>Modell</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1120"/>
+        <source>Maximum Current</source>
+        <translation type="unfinished">Legnagyobb áram</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="131"/>
-        <source>Version</source>
-        <translation>Verzió</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="132"/>
-        <source>Bus Info</source>
-        <translation>Busz adatok</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="133"/>
-        <source>Capabilities</source>
-        <translation>Képességek</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="134"/>
-        <source>Driver</source>
-        <translation>Illesztőprogram</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="135"/>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1121"/>
         <source>Maximum Power</source>
-        <translation>Legnagyobb teljesítmény</translation>
+        <translation type="unfinished">Legnagyobb teljesítmény</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="136"/>
-        <source>Speed</source>
-        <translation>Sebesség</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1122"/>
+        <source>Maximum Rate</source>
+        <translation type="unfinished">Legnagyobb arány</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="141"/>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1123"/>
+        <source>Maximum Resolution</source>
+        <translation type="unfinished">Legnagyobb felbontás</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1124"/>
+        <source>Maximum Voltage</source>
+        <translation type="unfinished">Legnagyobb feszültség</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1125"/>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1245"/>
+        <source>Media Type</source>
+        <translation type="unfinished">Adathordozó típusa</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1126"/>
+        <source>Memory</source>
+        <translation type="unfinished">Memória</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1127"/>
+        <source>Memory Address</source>
+        <translation type="unfinished">Memóriacím</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1128"/>
+        <source>Memory Operating Mode Capability</source>
+        <translation type="unfinished">Memória üzemmód képesség</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1129"/>
+        <source>Memory Subsystem Controller Manufacturer ID</source>
+        <translation type="unfinished">Memória alrendszer vezérlő gyártói azonosító</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1130"/>
+        <source>Memory Subsystem Controller Product ID</source>
+        <translation type="unfinished">Memória alrendszer vezérlő termék azonosító</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1131"/>
+        <source>Memory Technology</source>
+        <translation type="unfinished">Memória technológia</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1132"/>
+        <source>Minimum Resolution</source>
+        <translation type="unfinished">Legkisebb felbontás</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1133"/>
+        <source>Minimum Voltage</source>
+        <translation type="unfinished">Legkisebb feszültség</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1134"/>
+        <source>Modalias</source>
+        <translation type="unfinished">Becenév módosítása</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1136"/>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1137"/>
         <source>Module Alias</source>
         <translation type="unfinished">Becenév modul</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="142"/>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1138"/>
+        <source>Module Manufacturer ID</source>
+        <translation type="unfinished">Modul gyártói azonosító</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1139"/>
+        <source>Module Product ID</source>
+        <translation type="unfinished">Termék modul azonosító</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1140"/>
+        <source>MSC</source>
+        <translation type="unfinished">MSC</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1141"/>
+        <source>Multicast</source>
+        <translation type="unfinished">Többszereplős</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1142"/>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1246"/>
+        <source>Name</source>
+        <translation>Név</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1143"/>
+        <source>native-path</source>
+        <translation type="unfinished">natív útvonal</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1144"/>
+        <source>Negotiation Rate</source>
+        <translation type="unfinished">Forgalomba hozatali arány</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1145"/>
+        <source>network</source>
+        <translation type="unfinished">hálózat</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1146"/>
+        <source>Non-Volatile Size</source>
+        <translation type="unfinished">Nem illékony méret</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1147"/>
+        <source>Number Of Devices</source>
+        <translation type="unfinished">Eszközök száma</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1148"/>
+        <source>Number Of Power Cords</source>
+        <translation type="unfinished">Tápkábelek száma</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1149"/>
+        <source>number-up</source>
+        <translation type="unfinished">felszámítás</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1150"/>
+        <source>OEM Information</source>
+        <translation type="unfinished">OEM információ</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1151"/>
+        <source>on-battery</source>
+        <translation type="unfinished">Akkumulátoron</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1152"/>
+        <source>online</source>
+        <translation type="unfinished">online</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1153"/>
+        <source>orientation-requested</source>
+        <translation type="unfinished">tájolást kíván</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1154"/>
+        <source>Packet type</source>
+        <translation type="unfinished">Csomagtípus</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1155"/>
+        <source>Pairable</source>
+        <translation type="unfinished">Párosítható</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1156"/>
+        <source>Part Number</source>
+        <translation type="unfinished">Rész szám</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1157"/>
+        <source>percentage</source>
+        <translation type="unfinished">százalék</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1158"/>
+        <source>Phys</source>
+        <translation type="unfinished">Fizikai</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1159"/>
+        <source>physical id</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1160"/>
         <source>Physical ID</source>
         <translation type="unfinished">Fizikai azonosító</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="153"/>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1161"/>
+        <source>Physical Memory Array</source>
+        <translation type="unfinished">Fizikai memória tömb</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1162"/>
+        <source>Port</source>
+        <translation type="unfinished">Port</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1163"/>
+        <source>Powered</source>
+        <translation type="unfinished">Gyártó</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1164"/>
+        <source>power supply</source>
+        <translation type="unfinished">tápellátás</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1165"/>
+        <source>Power Supply State</source>
+        <translation type="unfinished">Tápellátási állapot</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1166"/>
+        <source>Primary Monitor</source>
+        <translation type="unfinished">Elsődleges megjelenítő</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1167"/>
+        <source>print-color-mode</source>
+        <translation type="unfinished">színes nyomtatási mód</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1168"/>
+        <source>printer-is-accepting-jobs</source>
+        <translation type="unfinished">nyomtató fogadta a feladatokat</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1169"/>
+        <source>printer-is-shared</source>
+        <translation type="unfinished">a nyomtató megosztva</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1170"/>
+        <source>printer-is-temporary</source>
+        <translation type="unfinished">a nyomtató elfoglalt</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1171"/>
+        <source>printer-make-and-model</source>
+        <translation type="unfinished">nyomtató-gyártmány és modell</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1172"/>
+        <source>printer-state-change-time</source>
+        <translation type="unfinished">nyomtató-állapot-váltás ideje</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1173"/>
+        <source>printer-state-reasons</source>
+        <translation type="unfinished">nyomtató-állapot-váltás oka</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1174"/>
+        <source>printer-type</source>
+        <translation type="unfinished">nyomtató típusa</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1175"/>
+        <source>printer-uri-supported</source>
+        <translation type="unfinished">nyomtató uri-támogatott</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1176"/>
+        <source>product</source>
+        <translation type="unfinished">termék</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1177"/>
+        <source>Product Date</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1178"/>
+        <source>Product Name</source>
+        <translation type="unfinished">Terméknév</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1179"/>
+        <source>PROP</source>
+        <translation type="unfinished">PROP</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1180"/>
+        <source>Rank</source>
+        <translation type="unfinished">Besorolás</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1181"/>
+        <source>rechargeable</source>
+        <translation type="unfinished">újratölthető</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1182"/>
+        <source>Refresh Rate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1183"/>
+        <source>Release date</source>
+        <translation type="unfinished">Kiadás dátuma</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1184"/>
+        <source>Release Date</source>
+        <translation type="unfinished">Megjelenési dátum</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1185"/>
+        <source>Revision</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1186"/>
+        <source>ROM Size</source>
+        <translation type="unfinished">ROM mérete</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1187"/>
+        <source>Rotation Rate</source>
+        <translation type="unfinished">Forgási sebesség</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1188"/>
+        <source>Runtime Size</source>
+        <translation type="unfinished">Futásidő méret</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1189"/>
+        <source>SBDS Chemistry</source>
+        <translation type="unfinished">SBDS Kémia</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1190"/>
+        <source>SBDS Manufacture Date</source>
+        <translation type="unfinished">SBDS Gyártási dátum</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1191"/>
+        <source>SBDS Serial Number</source>
+        <translation type="unfinished">SBDS Sorozatszám</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1192"/>
+        <source>SBDS Version</source>
+        <translation type="unfinished">SBDS Verzió</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1193"/>
+        <source>SCO MTU</source>
+        <translation type="unfinished">SCO MTU</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1194"/>
+        <source>sectorsize</source>
+        <translation type="unfinished">szektorméret</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1195"/>
+        <source>Security Status</source>
+        <translation type="unfinished">Biztonsági állapot</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1196"/>
+        <source>Serial ID</source>
+        <translation type="unfinished">Sorozat azonosító</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1197"/>
+        <source>Serial Number</source>
+        <translation type="unfinished">Sorozatszám</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1198"/>
+        <source>Service Classes</source>
+        <translation type="unfinished">Szolgáltatási osztályok</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1199"/>
+        <source>Set</source>
+        <translation type="unfinished">Beállít</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1200"/>
+        <source>Shared</source>
+        <translation type="unfinished">Megosztott</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1201"/>
+        <source>sides</source>
+        <translation type="unfinished">oldalak</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1202"/>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1247"/>
+        <source>Size</source>
+        <translation type="unfinished">Méret</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1203"/>
+        <source>SKU Number</source>
+        <translation type="unfinished">SKU szám</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1204"/>
+        <source>Slot</source>
+        <translation type="unfinished">Foglalat</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1205"/>
+        <source>SMBIOS Version</source>
+        <translation type="unfinished">SMBIOS Verzió</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1206"/>
+        <source>state</source>
+        <translation type="unfinished">állapot</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1207"/>
+        <source>status</source>
+        <translation type="unfinished">állapot</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1208"/>
+        <source>Status</source>
+        <translation type="unfinished">Állapot</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1209"/>
+        <source>Stepping</source>
+        <translation type="unfinished">Lépés</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1210"/>
+        <source>SubDevice</source>
+        <translation type="unfinished">Aleszköz</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1211"/>
+        <source>SubVendor</source>
+        <translation type="unfinished">Alszállító</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1212"/>
+        <source>Subversion</source>
+        <translation type="unfinished">Alverzió</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1213"/>
+        <source>Support Resolution</source>
+        <translation type="unfinished">Támogatott felbontás</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1214"/>
+        <source>Sysfs</source>
+        <translation type="unfinished">Sysfs</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1215"/>
+        <source>SysFS_Path</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1216"/>
+        <source>System Information</source>
+        <translation type="unfinished">Rendszerinformációk</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1217"/>
+        <source>technology</source>
+        <translation type="unfinished">technológia</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1218"/>
+        <source>temperature</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1219"/>
+        <source>Temperature</source>
+        <translation type="unfinished">Hőmérséklet</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1220"/>
+        <source>Thermal State</source>
+        <translation type="unfinished">Hőmérséklet állapot</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1221"/>
+        <source>Threads</source>
+        <translation type="unfinished">Szálak</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1222"/>
+        <source>Total Width</source>
+        <translation type="unfinished">Teljes szélesség</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1223"/>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1249"/>
+        <source>Type</source>
+        <translation type="unfinished">Típus</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1224"/>
+        <source>Type Detail</source>
+        <translation type="unfinished">Típus részletek</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1225"/>
         <source>Unavailable</source>
-        <translation>Nem elérhető</translation>
+        <translation type="unfinished">Nem elérhető</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="157"/>
-        <source>Disable</source>
-        <translation>Letiltás</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1226"/>
+        <source>Uniq</source>
+        <translation type="unfinished">Egyedi</translation>
     </message>
-</context>
-<context>
-    <name>DeviceComputer</name>
     <message>
-        <location filename="../src/DeviceManager/DeviceComputer.cpp" line="163"/>
-        <source>Name</source>
-        <translation>Név</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1227"/>
+        <source>updated</source>
+        <translation type="unfinished">frissítve</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1228"/>
+        <source>URI</source>
+        <translation type="unfinished">URI</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1229"/>
+        <source>UUID</source>
+        <translation type="unfinished">UUID</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1230"/>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1250"/>
+        <source>Vendor</source>
+        <translation>Gyártó</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1231"/>
+        <source>Version</source>
+        <translation type="unfinished">Verzió</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1232"/>
+        <source>VGA</source>
+        <translation type="unfinished">VGA</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1233"/>
+        <source>Virtualization</source>
+        <translation type="unfinished">Virtualizáció</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1234"/>
+        <source>Volatile Size</source>
+        <translation type="unfinished">Illékony méret</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1235"/>
+        <source>voltage</source>
+        <translation type="unfinished">feszültség</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1236"/>
+        <source>Voltage</source>
+        <translation type="unfinished">Feszültség</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1237"/>
+        <source>Wake-up Type</source>
+        <translation type="unfinished">Felébresztés típusa</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1238"/>
+        <source>warning-level</source>
+        <translation type="unfinished">figyelmeztetési szint</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1239"/>
+        <source>Width</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1240"/>
+        <source>battery</source>
+        <translation type="unfinished">akkumulátor</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1241"/>
+        <source>inch</source>
+        <translation type="unfinished">incs</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1243"/>
+        <source>Frequency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1248"/>
+        <source>Speed</source>
+        <translation type="unfinished">Sebesség</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1252"/>
+        <source>Max Boost Clock</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1253"/>
+        <source>Unknown</source>
+        <translation type="unfinished">Ismeretlen</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1254"/>
+        <source>SSD</source>
+        <translation type="unfinished">SSD</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1255"/>
+        <source>HDD</source>
+        <translation type="unfinished">HDD</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1135"/>
+        <source>Model</source>
+        <translation>Modell</translation>
     </message>
 </context>
 <context>
     <name>DeviceCpu</name>
     <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="11"/>
+        <source>One</source>
+        <translation type="unfinished">Egy</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="12"/>
+        <source>Two</source>
+        <translation type="unfinished">Kettő</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="13"/>
+        <source>Three</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="14"/>
+        <source>Four</source>
+        <translation type="unfinished">Négy</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="15"/>
+        <source>Five</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="16"/>
+        <source>Six</source>
+        <translation type="unfinished">Hat</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="17"/>
+        <source>Seven</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="18"/>
+        <source>Eight</source>
+        <translation type="unfinished">Nyolc</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="19"/>
+        <source>Nine</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="20"/>
+        <source>Ten</source>
+        <translation type="unfinished">Tíz</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="21"/>
+        <source>Eleven</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="22"/>
+        <source>Twelve</source>
+        <translation type="unfinished">Tizenkettő</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="23"/>
+        <source>Thirteen</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="24"/>
+        <source>Fourteen</source>
+        <translation type="unfinished">Tizennégy</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="25"/>
+        <source>Fifteen</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="26"/>
+        <source>Sixteen</source>
+        <translation type="unfinished">Tizenhat</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="27"/>
+        <source>Seventeen</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="28"/>
+        <source>Eighteen</source>
+        <translation type="unfinished">Tizennyolc</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="29"/>
+        <source>Nineteen</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="30"/>
+        <source>Twenty</source>
+        <translation type="unfinished">Húsz</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="31"/>
+        <source>Twenty-one</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="32"/>
+        <source>Twenty-two</source>
+        <translation type="unfinished">Huszonkettő</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="33"/>
+        <source>Twenty-three</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="34"/>
+        <source>Twenty-four</source>
+        <translation type="unfinished">Huszonnégy</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="35"/>
+        <source>Twenty-five</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="36"/>
+        <source>Twenty-six</source>
+        <translation type="unfinished">Huszonhat</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="37"/>
+        <source>Twenty-seven</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="38"/>
+        <source>Twenty-eight</source>
+        <translation type="unfinished">Huszonnyolc</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="39"/>
+        <source>Twenty-nine</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="40"/>
+        <source>Thirty</source>
+        <translation type="unfinished">Harminc</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="41"/>
+        <source>Thirty-one</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="42"/>
+        <source>Thirty-two</source>
+        <translation type="unfinished">Harminckettő</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="43"/>
+        <source>Thirty-three</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="44"/>
+        <source>Thirty-four</source>
+        <translation type="unfinished">Harmincnégy</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="45"/>
+        <source>Thirty-five</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="46"/>
+        <source>Thirty-six</source>
+        <translation type="unfinished">Harminchat</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="47"/>
+        <source>Thirty-seven</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="48"/>
+        <source>Thirty-eight</source>
+        <translation type="unfinished">Harmincnyolc</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="49"/>
+        <source>Thirty-nine</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="50"/>
+        <source>Forty</source>
+        <translation type="unfinished">Negyven</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="51"/>
+        <source>Forty-one</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="52"/>
+        <source>Forty-two</source>
+        <translation type="unfinished">Negyvenkettő</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="53"/>
+        <source>Forty-three</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="54"/>
+        <source>Forty-four</source>
+        <translation type="unfinished">Negyvennégy</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="55"/>
+        <source>Forty-five</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="56"/>
+        <source>Forty-six</source>
+        <translation type="unfinished">Negyvenhat</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="57"/>
+        <source>Forty-seven</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="58"/>
+        <source>Forty-eight</source>
+        <translation type="unfinished">Negyvennyolc</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="59"/>
+        <source>Forty-nine</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="60"/>
+        <source>Fifty</source>
+        <translation type="unfinished">Ötven</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="61"/>
+        <source>Fifty-one</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="62"/>
+        <source>Fifty-two</source>
+        <translation type="unfinished">Ötvenkettő</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="63"/>
+        <source>Fifty-three</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="64"/>
+        <source>Fifty-four</source>
+        <translation type="unfinished">Ötvennégy</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="65"/>
+        <source>Fifty-five</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="66"/>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="283"/>
-        <source>Name</source>
-        <translation>Név</translation>
+        <source>Fifty-six</source>
+        <translation type="unfinished">Ötvenhat</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="67"/>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="284"/>
-        <source>Vendor</source>
-        <translation>Gyártó</translation>
+        <source>Fifty-seven</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="68"/>
-        <source>CPU ID</source>
-        <translation>Processzor azonosító</translation>
+        <source>Fifty-eight</source>
+        <translation type="unfinished">Ötvennyolc</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="69"/>
-        <source>Core ID</source>
-        <translation>Mag azonosító</translation>
+        <source>Fifty-nine</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="70"/>
-        <source>Threads</source>
-        <translation>Szálak</translation>
+        <source>Sixty</source>
+        <translation type="unfinished">Hatvan</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="71"/>
+        <source>Sixty-one</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="72"/>
+        <source>Sixty-two</source>
+        <translation type="unfinished">Hatvankettő</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="73"/>
-        <source>BogoMIPS</source>
-        <translation>BogoMIPS</translation>
+        <source>Sixty-three</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="74"/>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="286"/>
-        <source>Architecture</source>
-        <translation>Architektúra</translation>
+        <source>Sixty-four</source>
+        <translation type="unfinished">Hatvannégy</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="75"/>
-        <source>CPU Family</source>
-        <translation>Processzorcsalád</translation>
+        <source>Sixty-five</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="76"/>
-        <source>Model</source>
-        <translation>Modell</translation>
+        <source>Sixty-six</source>
+        <translation type="unfinished">Hatvanhat</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="77"/>
+        <source>Sixty-seven</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="78"/>
+        <source>Sixty-eight</source>
+        <translation type="unfinished">Hatvannyolc</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="79"/>
+        <source>Sixty-nine</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="80"/>
+        <source>Seventy</source>
+        <translation type="unfinished">Hetven</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="81"/>
+        <source>Seventy-one</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="82"/>
+        <source>Seventy-two</source>
+        <translation type="unfinished">Hetvenkettő</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="83"/>
+        <source>Seventy-three</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="84"/>
+        <source>Seventy-four</source>
+        <translation type="unfinished">Hetvennégy</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="85"/>
+        <source>Seventy-five</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="86"/>
+        <source>Seventy-six</source>
+        <translation type="unfinished">Hetvenhat</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="87"/>
+        <source>Seventy-seven</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="88"/>
+        <source>Seventy-eight</source>
+        <translation type="unfinished">Hetvennyolc</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="89"/>
+        <source>Seventy-nine</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="90"/>
+        <source>Eighty</source>
+        <translation type="unfinished">Nyolcvan</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="91"/>
+        <source>Eighty-one</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="92"/>
+        <source>Eighty-two</source>
+        <translation type="unfinished">Nyolcvankettő</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="93"/>
+        <source>Eighty-three</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="94"/>
+        <source>Eighty-four</source>
+        <translation type="unfinished">Nyolcvannégy</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="95"/>
+        <source>Eighty-five</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="96"/>
+        <source>Eighty-six</source>
+        <translation type="unfinished">Nyolcvanhat</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="97"/>
+        <source>Eighty-seven</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="98"/>
+        <source>Eighty-eight</source>
+        <translation type="unfinished">Nyolcvannyolc</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="99"/>
+        <source>Eighty-nine</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="100"/>
+        <source>Ninety</source>
+        <translation type="unfinished">Kilencven</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="101"/>
+        <source>Ninety-one</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="102"/>
+        <source>Ninety-two</source>
+        <translation type="unfinished">Kilencvenkettő</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="103"/>
+        <source>Ninety-three</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="104"/>
+        <source>Ninety-four</source>
+        <translation type="unfinished">Kilencvennégy</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="105"/>
+        <source>Ninety-five</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="106"/>
+        <source>Ninety-six</source>
+        <translation type="unfinished">Kilencvenhat</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="107"/>
+        <source>Ninety-seven</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="108"/>
+        <source>Ninety-eight</source>
+        <translation type="unfinished">Kilencvennyolc</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="109"/>
+        <source>Ninety-nine</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="110"/>
+        <source>One hundred</source>
+        <translation type="unfinished">Száz</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="111"/>
+        <source>One hundred and one</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="112"/>
+        <source>One hundred and Two</source>
+        <translation type="unfinished">Százkettő</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="113"/>
+        <source>One hundred and three</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="114"/>
+        <source>One hundred and four</source>
+        <translation type="unfinished">Száznégy</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="115"/>
+        <source>One hundred and five</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="116"/>
+        <source>One hundred and Six</source>
+        <translation type="unfinished">Százhat</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="117"/>
+        <source>One hundred and seven</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="118"/>
+        <source>One hundred and Eight</source>
+        <translation type="unfinished">Száznyolc</translation>
+    </message>
+    <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="119"/>
+        <source>One hundred and nine</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="120"/>
+        <source>One hundred and Ten</source>
+        <translation type="unfinished">Száztíz</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="121"/>
+        <source>One hundred and eleven</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="122"/>
+        <source>One hundred and Twelve</source>
+        <translation type="unfinished">Száztizenkettő</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="123"/>
+        <source>One hundred and thirteen</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="124"/>
+        <source>One hundred and Fourteen</source>
+        <translation type="unfinished">Száztizennégy</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="125"/>
+        <source>One hundred and fifteen</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="126"/>
+        <source>One hundred and Sixteen</source>
+        <translation type="unfinished">Száztizenhat</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="127"/>
+        <source>One hundred and seventeen</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="128"/>
+        <source>One hundred and Eighteen</source>
+        <translation type="unfinished">Száztizennyolc</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="129"/>
+        <source>One hundred and nineteen</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="130"/>
+        <source>One hundred and Twenty</source>
+        <translation type="unfinished">Százhúsz</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="131"/>
+        <source>One hundred and twenty-one</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="132"/>
+        <source>One hundred and Twenty-two</source>
+        <translation type="unfinished">Százhuszonkettő</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="133"/>
+        <source>One hundred and twenty-three</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="134"/>
+        <source>One hundred and Twenty-four</source>
+        <translation type="unfinished">Százhuszonnégy</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="135"/>
+        <source>One hundred and twenty-five</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="136"/>
+        <source>One hundred and Twenty-six</source>
+        <translation type="unfinished">Százhuszonhat</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="137"/>
+        <source>One hundred and twenty-seven</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="138"/>
+        <source>One hundred and Twenty-eight</source>
+        <translation type="unfinished">Százhuszonnyolc</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="139"/>
+        <source>One hundred and Ninety-two</source>
+        <translation type="unfinished">Százkilencvenkettő</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="140"/>
+        <source>Two hundred and fifty-six</source>
+        <translation type="unfinished">Kétszázötvenhat</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="296"/>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="307"/>
         <source>Processor</source>
         <translation>Processzor</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="117"/>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="305"/>
         <source>Core(s)</source>
         <translation>Mag(ok)</translation>
     </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="267"/>
-        <source>Virtualization</source>
-        <translation>Virtualizáció</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="268"/>
-        <source>Flags</source>
-        <translation>Zászlók</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="269"/>
-        <source>Extensions</source>
-        <translation>Kiterjesztések</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="270"/>
-        <source>L3 Cache</source>
-        <translation>L3 gyorsítótár</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="271"/>
-        <source>L2 Cache</source>
-        <translation>L2 gyorsítótár</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="272"/>
-        <source>L1i Cache</source>
-        <translation>L1i gyorsítótár</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="273"/>
-        <source>L1d Cache</source>
-        <translation>L1d gyorsítótár</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="274"/>
-        <source>Stepping</source>
-        <translation>Lépés</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="285"/>
-        <source>Speed</source>
-        <translation>Sebesség</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="154"/>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="72"/>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="285"/>
-        <source>Max Speed</source>
-        <translation>Maximális sebesség</translation>
-    </message>
 </context>
 <context>
-    <name>DeviceGpu</name>
+    <name>DeviceGenerator</name>
     <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="61"/>
-        <source>Name</source>
-        <translation>Név</translation>
+        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1492"/>
+        <source>Model Name</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="62"/>
-        <source>Vendor</source>
-        <translation>Gyártó</translation>
+        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1496"/>
+        <source>Vendor ID</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="63"/>
-        <source>Model</source>
-        <translation>Modell</translation>
+        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1500"/>
+        <source>Architecture</source>
+        <translation type="unfinished">Architektúra</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="64"/>
-        <source>Version</source>
-        <translation>Verzió</translation>
+        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1504"/>
+        <source>CPU(s)</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="65"/>
-        <source>Graphics Memory</source>
-        <translation>Grafikus memória</translation>
+        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1506"/>
+        <source>Thread(s)</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="296"/>
-        <source>Module Alias</source>
-        <translation type="unfinished">Becenév modul</translation>
+        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1515"/>
+        <source>L1d cache</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="297"/>
-        <source>Physical ID</source>
-        <translation>Fizikai azonosító</translation>
+        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1525"/>
+        <source>L1i cache</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="298"/>
-        <source>Memory Address</source>
-        <translation>Memóriacím</translation>
+        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1535"/>
+        <source>L2 cache</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="299"/>
-        <source>IO Port</source>
-        <translation>IO Port</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="300"/>
-        <source>Bus Info</source>
-        <translation>Busz adatok</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="302"/>
-        <source>Maximum Resolution</source>
-        <translation>Legnagyobb felbontás</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="303"/>
-        <source>Minimum Resolution</source>
-        <translation>Legkisebb felbontás</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="305"/>
-        <source>Current Resolution</source>
-        <translation>Aktuális felbontás</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="306"/>
-        <source>Driver</source>
-        <translation>Illesztőprogram</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="307"/>
-        <source>Description</source>
-        <translation>Leírás</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="309"/>
-        <source>DP</source>
-        <translation>DP</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="310"/>
-        <source>eDP</source>
-        <translation>eDP</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="311"/>
-        <source>HDMI</source>
-        <translation>HDMI</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="312"/>
-        <source>VGA</source>
-        <translation>VGA</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="313"/>
-        <source>DVI</source>
-        <translation>DVI</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="314"/>
-        <source>DigitalOutput</source>
-        <translation>Digitális Kimenet</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="315"/>
-        <source>Display Output</source>
-        <translation>Kijelző kimenete</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="316"/>
-        <source>Capabilities</source>
-        <translation>Képességek</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="317"/>
-        <source>IRQ</source>
-        <translation>IRQ</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="329"/>
-        <source>Unavailable</source>
-        <translation>Nem elérhető</translation>
-    </message>
-</context>
-<context>
-    <name>DeviceImage</name>
-    <message>
-        <location filename="../src/DeviceManager/DeviceImage.cpp" line="159"/>
-        <source>Name</source>
-        <translation>Név</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceImage.cpp" line="160"/>
-        <source>Vendor</source>
-        <translation>Gyártó</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceImage.cpp" line="161"/>
-        <source>Version</source>
-        <translation>Verzió</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceImage.cpp" line="162"/>
-        <source>Model</source>
-        <translation>Modell</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceImage.cpp" line="163"/>
-        <source>Bus Info</source>
-        <translation>Busz adatok</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceImage.cpp" line="169"/>
-        <source>Module Alias</source>
-        <translation type="unfinished">Becenév modul</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceImage.cpp" line="170"/>
-        <source>Physical ID</source>
-        <translation type="unfinished">Fizikai azonosító</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceImage.cpp" line="171"/>
-        <source>Speed</source>
-        <translation>Sebesség</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceImage.cpp" line="172"/>
-        <source>Maximum Power</source>
-        <translation>Legnagyobb teljesítmény</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceImage.cpp" line="173"/>
-        <source>Driver</source>
-        <translation>Illesztőprogram</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceImage.cpp" line="174"/>
-        <source>Capabilities</source>
-        <translation>Képességek</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceImage.cpp" line="176"/>
-        <source>Serial Number</source>
-        <translation>Sorozatszám</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceImage.cpp" line="188"/>
-        <source>Unavailable</source>
-        <translation>Nem elérhető</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceImage.cpp" line="192"/>
-        <source>Disable</source>
-        <translation>Letiltás</translation>
-    </message>
-</context>
-<context>
-    <name>DeviceInput</name>
-    <message>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="444"/>
-        <source>Name</source>
-        <translation>Név</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="445"/>
-        <source>Vendor</source>
-        <translation>Gyártó</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="446"/>
-        <source>Model</source>
-        <translation>Modell</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="447"/>
-        <source>Interface</source>
-        <translation>Interfész</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="448"/>
-        <source>Bus Info</source>
-        <translation>Busz adatok</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="454"/>
-        <source>Module Alias</source>
-        <translation type="unfinished">Becenév modul</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="455"/>
-        <source>Physical ID</source>
-        <translation type="unfinished">Fizikai azonosító</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="456"/>
-        <source>Speed</source>
-        <translation>Sebesség</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="457"/>
-        <source>Maximum Current</source>
-        <translation>Legnagyobb áram</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="458"/>
-        <source>Driver</source>
-        <translation>Illesztőprogram</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="459"/>
-        <source>Capabilities</source>
-        <translation>Képességek</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="460"/>
-        <source>Version</source>
-        <translation>Verzió</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="472"/>
-        <source>Unavailable</source>
-        <translation>Nem elérhető</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="476"/>
-        <source>Disable</source>
-        <translation>Letiltás</translation>
+        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1545"/>
+        <source>L3 cache</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
     <name>DeviceManager</name>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="138"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="279"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1464"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1484"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1505"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1516"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1530"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1543"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1558"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1574"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="142"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="283"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1685"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1705"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1726"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1737"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1751"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1764"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1779"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1795"/>
         <source>Overview</source>
         <translation>Áttekintés</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="144"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="257"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1660"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="148"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="261"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1881"/>
         <source>CPU</source>
         <translation>Processzor</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="149"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1663"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="153"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1884"/>
         <source>CPU quantity</source>
         <translation>Processzorok száma</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="160"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="258"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="164"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="262"/>
         <source>Motherboard</source>
         <translation>Alaplap</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="165"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="259"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="169"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="263"/>
         <source>Memory</source>
         <translation>Memória</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="170"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="260"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="174"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="264"/>
         <source>Display Adapter</source>
         <translation>Kijelző feldolgozó</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="175"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="261"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="179"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="265"/>
         <source>Sound Adapter</source>
         <translation>Hang feldolgozó</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="180"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="262"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="184"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="266"/>
         <source>Storage</source>
         <translation>Tárhely</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="185"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="263"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="189"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="267"/>
         <source>Other PCI Devices</source>
         <translation>Egyéb PCI-eszközök</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="190"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="264"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="194"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="268"/>
         <source>Battery</source>
         <translation>Akkumulátor</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="201"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="265"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="205"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="269"/>
         <source>Bluetooth</source>
         <translation>Bluetooth</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="206"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="266"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="210"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="270"/>
         <source>Network Adapter</source>
         <translation>Hálózati feldolgozó</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="217"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="267"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="221"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="271"/>
         <source>Mouse</source>
         <translation>Egér</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="222"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="268"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="226"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="272"/>
         <source>Keyboard</source>
         <translation>Billentyűzet</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="232"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="269"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="236"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="273"/>
         <source>Monitor</source>
         <translation>Monitor</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="236"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="270"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="240"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="274"/>
         <source>CD-ROM</source>
         <translation>CD-ROM</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="240"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="271"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="244"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="275"/>
         <source>Printer</source>
         <translation>Nyomtató</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="244"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="272"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="248"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="276"/>
         <source>Camera</source>
         <translation>Kamera</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="248"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="273"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="252"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="277"/>
         <source>Other Devices</source>
         <comment>Other Input Devices</comment>
         <translation>Egyéb eszközök</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1470"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1534"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1565"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1691"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1755"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1786"/>
         <source>Device</source>
         <translation>Eszköz</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1478"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1538"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1569"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1699"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1759"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1790"/>
         <source>OS</source>
         <translation>Operációs rendszer</translation>
     </message>
 </context>
 <context>
-    <name>DeviceMemory</name>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="134"/>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="165"/>
-        <source>Name</source>
-        <translation>Név</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="135"/>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="166"/>
-        <source>Vendor</source>
-        <translation>Gyártó</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="136"/>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="169"/>
-        <source>Size</source>
-        <translation>Méret</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="137"/>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="167"/>
-        <source>Type</source>
-        <translation>Típus</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="138"/>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="168"/>
-        <source>Speed</source>
-        <translation>Sebesség</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="139"/>
-        <source>Total Width</source>
-        <translation>Teljes szélesség</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="140"/>
-        <source>Locator</source>
-        <translation>Helykereső</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="141"/>
-        <source>Serial Number</source>
-        <translation>Sorozatszám</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="149"/>
-        <source>Configured Voltage</source>
-        <translation>Beállított feszültség</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="150"/>
-        <source>Maximum Voltage</source>
-        <translation>Legnagyobb feszültség</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="151"/>
-        <source>Minimum Voltage</source>
-        <translation>Legkisebb feszültség</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="152"/>
-        <source>Configured Speed</source>
-        <translation>Beállított sebesség</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="156"/>
-        <source>Data Width</source>
-        <translation>Adat szélesség</translation>
-    </message>
-</context>
-<context>
     <name>DeviceMonitor</name>
     <message>
-        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="268"/>
-        <source>Name</source>
-        <translation>Név</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="269"/>
-        <source>Vendor</source>
-        <translation>Gyártó</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="270"/>
-        <source>Type</source>
-        <translation>Típus</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="271"/>
-        <source>Display Input</source>
-        <translation>Kijelző bemenete</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="272"/>
-        <source>Interface Type</source>
-        <translation>Interfész típusa</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="278"/>
-        <source>Support Resolution</source>
-        <translation>Támogatott felbontás</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="280"/>
-        <source>Current Resolution</source>
-        <translation>Aktuális felbontás</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="281"/>
-        <source>Display Ratio</source>
-        <translation>Kijelző képarány</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="283"/>
-        <source>Primary Monitor</source>
-        <translation>Elsődleges megjelenítő</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="284"/>
-        <source>Size</source>
-        <translation>Méret</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="285"/>
-        <source>Serial Number</source>
-        <translation>Sorozatszám</translation>
-    </message>
-</context>
-<context>
-    <name>DeviceNetwork</name>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="287"/>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="326"/>
-        <source>Name</source>
-        <translation>Név</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="288"/>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="327"/>
-        <source>Vendor</source>
-        <translation>Gyártó</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="289"/>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="328"/>
-        <source>Type</source>
-        <translation>Típus</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="290"/>
-        <source>Version</source>
-        <translation>Verzió</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="291"/>
-        <source>Bus Info</source>
-        <translation>Busz adatok</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="292"/>
-        <source>Capabilities</source>
-        <translation>Képességek</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="293"/>
-        <source>Driver</source>
-        <translation>Illesztőprogram</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="294"/>
-        <source>Driver Version</source>
-        <translation>Illesztőprogram verziója</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="300"/>
-        <source>Module Alias</source>
-        <translation type="unfinished">Becenév modul</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="301"/>
-        <source>Physical ID</source>
-        <translation type="unfinished">Fizikai azonosító</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="302"/>
-        <source>Maximum Rate</source>
-        <translation>Legnagyobb arány</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="303"/>
-        <source>Negotiation Rate</source>
-        <translation>Forgalomba hozatali arány</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="304"/>
-        <source>Port</source>
-        <translation>Port</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="305"/>
-        <source>Multicast</source>
-        <translation>Többszereplős</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="306"/>
-        <source>Link</source>
-        <translation>Hivatkozás</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="307"/>
-        <source>Latency</source>
-        <translation>Késleltetés</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="308"/>
-        <source>IP</source>
-        <translation>IP</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="309"/>
-        <source>Firmware</source>
-        <translation>Firmware</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="310"/>
-        <source>Duplex</source>
-        <translation>Duplex</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="311"/>
-        <source>Broadcast</source>
-        <translation>Adás</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="312"/>
-        <source>Auto Negotiation</source>
-        <translation>Automatikus forgalmazás</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="315"/>
-        <source>Memory Address</source>
-        <translation>Memóriacím</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="316"/>
-        <source>IRQ</source>
-        <translation>IRQ</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="317"/>
-        <source>MAC Address</source>
-        <translation>MAC cím</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="318"/>
-        <source>Logical Name</source>
-        <translation>Logikai név</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="337"/>
-        <source>Unavailable</source>
-        <translation>Nem elérhető</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="341"/>
-        <source>Disable</source>
-        <translation>Letiltás</translation>
-    </message>
-</context>
-<context>
-    <name>DeviceOtherPCI</name>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOtherPCI.cpp" line="74"/>
-        <source>Name</source>
-        <translation>Név</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOtherPCI.cpp" line="75"/>
-        <source>Vendor</source>
-        <translation>Gyártó</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOtherPCI.cpp" line="76"/>
-        <source>Model</source>
-        <translation>Modell</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOtherPCI.cpp" line="77"/>
-        <source>Bus Info</source>
-        <translation>Busz adatok</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOtherPCI.cpp" line="78"/>
-        <source>Version</source>
-        <translation>Verzió</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOtherPCI.cpp" line="84"/>
-        <source>Input/Output</source>
-        <translation>Bemenet/Kimenet</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOtherPCI.cpp" line="85"/>
-        <source>Memory</source>
-        <translation>Memória</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOtherPCI.cpp" line="86"/>
-        <source>IRQ</source>
-        <translation>IRQ</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOtherPCI.cpp" line="87"/>
-        <source>Latency</source>
-        <translation>Késleltetés</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOtherPCI.cpp" line="90"/>
-        <source>Driver</source>
-        <translation>Illesztőprogram</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOtherPCI.cpp" line="91"/>
-        <source>Capabilities</source>
-        <translation>Képességek</translation>
-    </message>
-</context>
-<context>
-    <name>DeviceOthers</name>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOthers.cpp" line="182"/>
-        <source>Name</source>
-        <translation>Név</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOthers.cpp" line="183"/>
-        <source>Vendor</source>
-        <translation>Gyártó</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOthers.cpp" line="184"/>
-        <source>Model</source>
-        <translation>Modell</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOthers.cpp" line="185"/>
-        <source>Version</source>
-        <translation>Verzió</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOthers.cpp" line="186"/>
-        <source>Bus Info</source>
-        <translation>Busz adatok</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOthers.cpp" line="187"/>
-        <source>Capabilities</source>
-        <translation>Képességek</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOthers.cpp" line="188"/>
-        <source>Driver</source>
-        <translation>Illesztőprogram</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOthers.cpp" line="189"/>
-        <source>Maximum Power</source>
-        <translation>Legnagyobb teljesítmény</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOthers.cpp" line="190"/>
-        <source>Speed</source>
-        <translation>Sebesség</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOthers.cpp" line="196"/>
-        <source>Serial Number</source>
-        <translation>Sorozatszám</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOthers.cpp" line="205"/>
-        <source>Unavailable</source>
-        <translation>Nem elérhető</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOthers.cpp" line="208"/>
-        <source>Disable</source>
-        <translation>Letiltás</translation>
-    </message>
-</context>
-<context>
-    <name>DevicePower</name>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="178"/>
-        <source>Name</source>
-        <translation>Név</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="179"/>
-        <source>Model</source>
-        <translation>Modell</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="180"/>
-        <source>Vendor</source>
-        <translation>Gyártó</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="181"/>
-        <source>Serial Number</source>
-        <translation>Sorozatszám</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="182"/>
-        <source>Type</source>
-        <translation>Típus</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="183"/>
-        <source>Status</source>
-        <translation>Állapot</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="184"/>
-        <source>Capacity</source>
-        <translation>Kapacitás</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="185"/>
-        <source>Voltage</source>
-        <translation>Feszültség</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="186"/>
-        <source>Slot</source>
-        <translation>Foglalat</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="187"/>
-        <source>Design Capacity</source>
-        <translation>Tervezési kapacitás</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="188"/>
-        <source>Design Voltage</source>
-        <translation>Tervezési feszültség</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="189"/>
-        <source>SBDS Version</source>
-        <translation>SBDS Verzió</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="190"/>
-        <source>SBDS Serial Number</source>
-        <translation>SBDS Sorozatszám</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="191"/>
-        <source>SBDS Manufacture Date</source>
-        <translation>SBDS Gyártási dátum</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="192"/>
-        <source>SBDS Chemistry</source>
-        <translation>SBDS Kémia</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="193"/>
-        <source>Temperature</source>
-        <translation>Hőmérséklet</translation>
-    </message>
-</context>
-<context>
-    <name>DevicePrint</name>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="150"/>
-        <source>Name</source>
-        <translation>Név</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="151"/>
-        <source>Model</source>
-        <translation>Modell</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="152"/>
-        <source>Vendor</source>
-        <translation>Gyártó</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="153"/>
-        <source>Serial Number</source>
-        <translation>Sorozatszám</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="159"/>
-        <source>Shared</source>
-        <translation>Megosztott</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="160"/>
-        <source>URI</source>
-        <translation>URI</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="161"/>
-        <source>Status</source>
-        <translation>Állapot</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="162"/>
-        <source>Interface Type</source>
-        <translation>Interfész típusa</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="173"/>
-        <source>Disable</source>
-        <translation>Letiltás</translation>
-    </message>
-</context>
-<context>
-    <name>DeviceStorage</name>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="504"/>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="537"/>
-        <source>Vendor</source>
-        <translation>Gyártó</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="505"/>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="538"/>
-        <source>Media Type</source>
-        <translation>Adathordozó típusa</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="338"/>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="506"/>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="539"/>
-        <source>Size</source>
-        <translation>Méret</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="503"/>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="536"/>
-        <source>Name</source>
-        <translation type="unfinished">Név</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="507"/>
-        <source>Version</source>
-        <translation>Verzió</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="508"/>
-        <source>Capabilities</source>
-        <translation>Képességek</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="514"/>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="522"/>
-        <source>Module Alias</source>
-        <translation type="unfinished">Becenév modul</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="515"/>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="523"/>
-        <source>Physical ID</source>
-        <translation type="unfinished">Fizikai azonosító</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="516"/>
-        <source>Firmware Version</source>
-        <translation>Firmware verzió</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="517"/>
-        <source>Speed</source>
-        <translation>Sebesség</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="518"/>
-        <source>Description</source>
-        <translation>Leírás</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="519"/>
-        <source>Serial Number</source>
-        <translation>Sorozatszám</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="520"/>
-        <source>Interface</source>
-        <translation>Interfész</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="521"/>
-        <source>Rotation Rate</source>
-        <translation>Forgási sebesség</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="547"/>
-        <source>Unavailable</source>
-        <translation>Nem elérhető</translation>
+        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="644"/>
+        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="647"/>
+        <source>%1@%2Hz</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -1602,88 +2461,88 @@
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="186"/>
+        <location filename="../src/Page/MainWindow.cpp" line="256"/>
         <source>Device Info</source>
         <comment>export file&apos;s name</comment>
         <translation>Eszköz információ</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="257"/>
+        <location filename="../src/Page/MainWindow.cpp" line="327"/>
         <source>Display shortcuts</source>
         <translation>Parancsikonok megjelenítése</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="258"/>
+        <location filename="../src/Page/MainWindow.cpp" line="328"/>
         <source>Close</source>
         <translation>Bezárás</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="259"/>
+        <location filename="../src/Page/MainWindow.cpp" line="329"/>
         <source>Help</source>
         <translation>Segítség</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="260"/>
+        <location filename="../src/Page/MainWindow.cpp" line="330"/>
         <source>Copy</source>
         <translation>Másolás</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="264"/>
+        <location filename="../src/Page/MainWindow.cpp" line="334"/>
         <source>System</source>
         <translation>Rendszer</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="271"/>
+        <location filename="../src/Page/MainWindow.cpp" line="341"/>
         <source>Export</source>
         <translation>Exportálás</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="272"/>
+        <location filename="../src/Page/MainWindow.cpp" line="342"/>
         <source>Refresh</source>
         <translation>Frissítés</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="276"/>
+        <location filename="../src/Page/MainWindow.cpp" line="346"/>
         <source>Device Manager</source>
         <translation>Eszközkezelő</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="345"/>
+        <location filename="../src/Page/MainWindow.cpp" line="415"/>
         <source>Hardware</source>
         <translation>Hardver</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="345"/>
+        <location filename="../src/Page/MainWindow.cpp" line="415"/>
         <source>Drivers</source>
         <translation>Illesztőprogramok</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="489"/>
+        <location filename="../src/Page/MainWindow.cpp" line="574"/>
         <source>Monitor</source>
         <translation>Kijelző</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="489"/>
+        <location filename="../src/Page/MainWindow.cpp" line="574"/>
         <source>Overview</source>
         <translation>Áttekintés</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="493"/>
+        <location filename="../src/Page/MainWindow.cpp" line="578"/>
         <source>Display Adapter</source>
         <translation>Kijelző feldolgozó</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="497"/>
+        <location filename="../src/Page/MainWindow.cpp" line="582"/>
         <source>CPU</source>
         <translation>Processzor</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="501"/>
+        <location filename="../src/Page/MainWindow.cpp" line="586"/>
         <source>Network Adapter</source>
         <translation>Hálózati feldolgozó</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="507"/>
+        <location filename="../src/Page/MainWindow.cpp" line="592"/>
         <source>Battery</source>
         <translation>Akkumulátor</translation>
     </message>
@@ -1691,7 +2550,7 @@
 <context>
     <name>PageDetail</name>
     <message>
-        <location filename="../src/Page/PageDetail.cpp" line="308"/>
+        <location filename="../src/Page/PageDetail.cpp" line="321"/>
         <source>More</source>
         <translation>Több</translation>
     </message>
@@ -1699,40 +2558,40 @@
 <context>
     <name>PageDriverBackupInfo</name>
     <message>
-        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="89"/>
-        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="101"/>
+        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="92"/>
+        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="104"/>
         <source>Name</source>
         <translation type="unfinished">Név</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="90"/>
-        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="101"/>
+        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="93"/>
+        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="104"/>
         <source>Current Version</source>
         <translation type="unfinished">Jelenlegi verzió</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="90"/>
-        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="101"/>
+        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="93"/>
+        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="104"/>
         <source>Driver Platform Version</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="91"/>
+        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="94"/>
         <source>Status</source>
         <translation type="unfinished">Állapot</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="91"/>
+        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="94"/>
         <source>Action</source>
         <translation type="unfinished">Művelet</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="176"/>
+        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="179"/>
         <source>Backupable Drivers</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="177"/>
+        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="180"/>
         <source>Backed up Drivers</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1740,137 +2599,137 @@
 <context>
     <name>PageDriverControl</name>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="95"/>
-        <location filename="../src/Page/PageDriverControl.cpp" line="228"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="98"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="232"/>
         <source>Updating</source>
         <translation>Frissítés...</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="100"/>
-        <location filename="../src/Page/PageDriverControl.cpp" line="122"/>
-        <location filename="../src/Page/PageDriverControl.cpp" line="181"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="103"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="125"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="184"/>
         <source>Cancel</source>
         <comment>button</comment>
         <translation>Mégsem</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="101"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="104"/>
         <source>Next</source>
         <translation>Következő</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="119"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="122"/>
         <source>Warning</source>
         <translation>Figyelmeztetés</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="119"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="122"/>
         <source>The device will be unavailable after the driver uninstallation</source>
         <translation>Az eszköz nem lesz elérhető az illesztőprogram eltávolítása után</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="123"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="126"/>
         <source>Uninstall</source>
         <comment>button</comment>
         <translation>Eltávolítás</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="127"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="130"/>
         <source>Uninstalling</source>
         <translation>Eltávolítás....</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="153"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="156"/>
         <source>Update successful</source>
         <translation>A frissítés sikeres</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="153"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="156"/>
         <source>Uninstallation successful</source>
         <translation>Az eltávolítás sikeres</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="154"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="157"/>
         <source>Update failed</source>
         <translation>A frissítés sikertelen</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="154"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="157"/>
         <source>Uninstallation failed</source>
         <translation>Az eltávolítás sikertelen</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="161"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="164"/>
         <source>OK</source>
         <comment>button</comment>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="180"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="183"/>
         <source>Next</source>
         <comment>button</comment>
         <translation>Következő</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="201"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="204"/>
         <source>The selected folder does not exist, please select again</source>
         <translation>A kiválasztott mappa nem létezik, kérjük válasszon ki egy másikat</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="206"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="209"/>
         <source>Update</source>
         <comment>button</comment>
         <translation>Frissítés</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="207"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="210"/>
         <source>Previous</source>
         <comment>button</comment>
         <translation>Előző</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="240"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="244"/>
         <source>Broken package</source>
         <translation>Törött csomag</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="244"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="248"/>
         <source>Unmatched package architecture</source>
         <translation>Páratlan csomagarchitektúra </translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="249"/>
-        <location filename="../src/Page/PageDriverControl.cpp" line="332"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="253"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="336"/>
         <source>The selected file does not exist, please select again</source>
         <translation>A kiválasztott fájl nem létezik, kérjük válasszon ki egy másikat</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="333"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="337"/>
         <source>It is not a driver</source>
         <translation>Ez nem egy illesztőprogram</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="334"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="338"/>
         <source>Unable to install - no digital signature</source>
         <translation>A telepítés nem lehetséges – nincs digitális aláírás</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="328"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="332"/>
         <source>Unknown error</source>
         <translation>Ismeretlen hiba</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="329"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="333"/>
         <source>The driver module was not found</source>
         <translation>Az illesztőprogram modul nem található</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="330"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="334"/>
         <source>Invalid module format</source>
         <translation>Érvénytelen modul formátum</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="331"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="335"/>
         <source>The driver module has dependencies</source>
         <translation>Az illesztőprogram modulnak függőségei vannak</translation>
     </message>
@@ -1878,57 +2737,57 @@
 <context>
     <name>PageDriverInstallInfo</name>
     <message>
-        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="102"/>
-        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="115"/>
-        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="128"/>
+        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="113"/>
+        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="126"/>
+        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="139"/>
         <source>Device Name</source>
         <translation type="unfinished">Eszköz neve</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="103"/>
+        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="114"/>
         <source>Version Available</source>
         <translation type="unfinished">Elérhető verzió</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="104"/>
-        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="117"/>
+        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="115"/>
+        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="128"/>
         <source>Size</source>
         <translation type="unfinished">Méret</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="105"/>
-        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="118"/>
+        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="116"/>
+        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="129"/>
         <source>Status</source>
         <translation type="unfinished">Állapot</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="106"/>
-        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="119"/>
+        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="117"/>
+        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="130"/>
         <source>Action</source>
         <translation type="unfinished">Művelet</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="116"/>
+        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="127"/>
         <source>New Version</source>
         <translation type="unfinished">Új verzió</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="128"/>
+        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="139"/>
         <source>Current Version</source>
         <translation type="unfinished">Jelenlegi verzió</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="212"/>
+        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="223"/>
         <source>Missing drivers (%1)</source>
         <translation type="unfinished">Hiányzó illesztőprogramok (%1)</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="213"/>
+        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="224"/>
         <source>Outdated drivers (%1)</source>
         <translation type="unfinished">Elavult illesztőprogramok (%1)</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="214"/>
+        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="225"/>
         <source>Up-to-date drivers (%1)</source>
         <translation type="unfinished">Naprakész illesztőprogramok (%1)</translation>
     </message>
@@ -1936,33 +2795,33 @@
 <context>
     <name>PageDriverManager</name>
     <message>
-        <location filename="../src/Page/PageDriverManager.cpp" line="55"/>
-        <location filename="../src/Page/PageDriverManager.cpp" line="101"/>
-        <location filename="../src/Page/PageDriverManager.cpp" line="454"/>
+        <location filename="../src/Page/PageDriverManager.cpp" line="57"/>
+        <location filename="../src/Page/PageDriverManager.cpp" line="111"/>
+        <location filename="../src/Page/PageDriverManager.cpp" line="483"/>
         <source>Driver Install</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverManager.cpp" line="86"/>
-        <location filename="../src/Page/PageDriverManager.cpp" line="87"/>
-        <location filename="../src/Page/PageDriverManager.cpp" line="102"/>
-        <location filename="../src/Page/PageDriverManager.cpp" line="456"/>
+        <location filename="../src/Page/PageDriverManager.cpp" line="95"/>
+        <location filename="../src/Page/PageDriverManager.cpp" line="96"/>
+        <location filename="../src/Page/PageDriverManager.cpp" line="112"/>
+        <location filename="../src/Page/PageDriverManager.cpp" line="485"/>
         <source>Driver Backup</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverManager.cpp" line="103"/>
-        <location filename="../src/Page/PageDriverManager.cpp" line="458"/>
+        <location filename="../src/Page/PageDriverManager.cpp" line="113"/>
+        <location filename="../src/Page/PageDriverManager.cpp" line="487"/>
         <source>Driver Restore</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverManager.cpp" line="581"/>
+        <location filename="../src/Page/PageDriverManager.cpp" line="629"/>
         <source>OK</source>
         <translation type="unfinished">OK</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverManager.cpp" line="582"/>
+        <location filename="../src/Page/PageDriverManager.cpp" line="630"/>
         <source>Feedback</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1970,37 +2829,37 @@
 <context>
     <name>PageDriverRestoreInfo</name>
     <message>
-        <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="92"/>
+        <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="93"/>
         <source>You do not have any drivers to restore, please backup first</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="95"/>
+        <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="96"/>
         <source>Go to Backup Driver</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="120"/>
+        <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="122"/>
         <source>Name</source>
         <translation type="unfinished">Név</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="121"/>
+        <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="123"/>
         <source>Current Version</source>
         <translation type="unfinished">Jelenlegi verzió</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="122"/>
+        <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="124"/>
         <source>Backup Version</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="123"/>
+        <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="125"/>
         <source>Action</source>
         <translation type="unfinished">Művelet</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="165"/>
+        <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="167"/>
         <source>Restorable Drivers</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2041,27 +2900,48 @@
 <context>
     <name>PageMultiInfo</name>
     <message>
-        <location filename="../src/Page/PageMultiInfo.cpp" line="154"/>
+        <location filename="../src/Page/PageMultiInfo.cpp" line="130"/>
+        <location filename="../src/Page/PageMultiInfo.cpp" line="169"/>
+        <location filename="../src/Page/PageMultiInfo.cpp" line="177"/>
+        <source>Storage</source>
+        <translation type="unfinished">Tárhely</translation>
+    </message>
+    <message>
+        <location filename="../src/Page/PageMultiInfo.cpp" line="130"/>
+        <location filename="../src/Page/PageMultiInfo.cpp" line="169"/>
+        <location filename="../src/Page/PageMultiInfo.cpp" line="177"/>
+        <source>Memory</source>
+        <translation type="unfinished">Memória</translation>
+    </message>
+    <message>
+        <location filename="../src/Page/PageMultiInfo.cpp" line="130"/>
+        <location filename="../src/Page/PageMultiInfo.cpp" line="169"/>
+        <location filename="../src/Page/PageMultiInfo.cpp" line="177"/>
+        <source>Monitor</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/Page/PageMultiInfo.cpp" line="211"/>
         <source>Failed to enable the device</source>
         <translation>Nem sikerült engedélyezni az eszközt</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageMultiInfo.cpp" line="157"/>
+        <location filename="../src/Page/PageMultiInfo.cpp" line="214"/>
         <source>Failed to disable the device</source>
         <translation>Nem sikerült letiltani az eszközt</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageMultiInfo.cpp" line="162"/>
+        <location filename="../src/Page/PageMultiInfo.cpp" line="219"/>
         <source>Failed to disable it: unable to get the device SN</source>
         <translation>A letiltás sikertelen: nem sikerült lekérni az eszköz sorozatszámát</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageMultiInfo.cpp" line="184"/>
+        <location filename="../src/Page/PageMultiInfo.cpp" line="241"/>
         <source>Update Drivers</source>
         <translation>Illesztőprogramok frissítése</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageMultiInfo.cpp" line="202"/>
+        <location filename="../src/Page/PageMultiInfo.cpp" line="259"/>
         <source>Uninstall Drivers</source>
         <translation>Illesztőprogramok eltávolítása</translation>
     </message>
@@ -2092,69 +2972,69 @@
 <context>
     <name>PageSingleInfo</name>
     <message>
-        <location filename="../src/Page/PageSingleInfo.cpp" line="38"/>
+        <location filename="../src/Page/PageSingleInfo.cpp" line="42"/>
         <source>Refresh</source>
         <translation>Frissítés</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageSingleInfo.cpp" line="39"/>
+        <location filename="../src/Page/PageSingleInfo.cpp" line="43"/>
         <source>Export</source>
         <translation>Exportálás</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageSingleInfo.cpp" line="40"/>
+        <location filename="../src/Page/PageSingleInfo.cpp" line="44"/>
         <source>Copy</source>
         <translation>Másolás</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageSingleInfo.cpp" line="41"/>
-        <location filename="../src/Page/PageSingleInfo.cpp" line="200"/>
+        <location filename="../src/Page/PageSingleInfo.cpp" line="45"/>
+        <location filename="../src/Page/PageSingleInfo.cpp" line="204"/>
         <source>Enable</source>
         <translation>Engedélyezés</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageSingleInfo.cpp" line="42"/>
+        <location filename="../src/Page/PageSingleInfo.cpp" line="46"/>
         <source>Update drivers</source>
         <translation>Illesztőprogramok frissítése</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageSingleInfo.cpp" line="43"/>
+        <location filename="../src/Page/PageSingleInfo.cpp" line="47"/>
         <source>Uninstall drivers</source>
         <translation>Illesztőprogramok eltávolítása</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageSingleInfo.cpp" line="44"/>
+        <location filename="../src/Page/PageSingleInfo.cpp" line="48"/>
         <source>Allow it to wake the computer</source>
         <translation>Engedélyezze számára, hogy felébressze a számítógépet</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageSingleInfo.cpp" line="202"/>
+        <location filename="../src/Page/PageSingleInfo.cpp" line="206"/>
         <source>Disable</source>
         <translation>Letiltás</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageSingleInfo.cpp" line="284"/>
-        <location filename="../src/Page/PageSingleInfo.cpp" line="301"/>
+        <location filename="../src/Page/PageSingleInfo.cpp" line="292"/>
+        <location filename="../src/Page/PageSingleInfo.cpp" line="309"/>
         <source>Failed to disable it: unable to get the device SN</source>
         <translation>A letiltás sikertelen: nem sikerült lekérni az eszköz sorozatszámát</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageSingleInfo.cpp" line="288"/>
+        <location filename="../src/Page/PageSingleInfo.cpp" line="296"/>
         <source>Failed to disable the device</source>
         <translation>Nem sikerült letiltani az eszközt</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageSingleInfo.cpp" line="305"/>
+        <location filename="../src/Page/PageSingleInfo.cpp" line="313"/>
         <source>Failed to enable the device</source>
         <translation>Nem sikerült engedélyezni az eszközt</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageSingleInfo.cpp" line="320"/>
+        <location filename="../src/Page/PageSingleInfo.cpp" line="328"/>
         <source>Update Drivers</source>
         <translation>Illesztőprogramok frissítése</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageSingleInfo.cpp" line="337"/>
+        <location filename="../src/Page/PageSingleInfo.cpp" line="345"/>
         <source>Uninstall Drivers</source>
         <translation>Illesztőprogramok eltávolítása</translation>
     </message>
@@ -2162,1585 +3042,326 @@
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="40"/>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="309"/>
-        <source>SubVendor</source>
-        <translation>Alszállító</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="41"/>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="310"/>
-        <source>SubDevice</source>
-        <translation>Aleszköz</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="323"/>
-        <source>Driver</source>
-        <translation>Illesztőprogram</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="311"/>
-        <source>Driver Status</source>
-        <translation>Illesztőprogram állapot</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="312"/>
-        <source>Driver Activation Cmd</source>
-        <translation>Illesztőprogram aktiválási parancs</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="494"/>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="43"/>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="114"/>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="313"/>
-        <source>Config Status</source>
-        <translation>Konfigurációs állapot</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="44"/>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="314"/>
-        <source>latency</source>
-        <translation>késleltetés</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="315"/>
-        <source>Phys</source>
-        <translation>Fizikai</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="316"/>
-        <source>Sysfs</source>
-        <translation>Sysfs</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="317"/>
-        <source>Handlers</source>
-        <translation>Kezelők</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="430"/>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="318"/>
-        <source>PROP</source>
-        <translation>PROP</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="431"/>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="319"/>
-        <source>EV</source>
-        <translation>EV</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="432"/>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="320"/>
-        <source>KEY</source>
-        <translation>Kulcs</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="322"/>
-        <source>Version</source>
-        <translation>Verzió</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="140"/>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="201"/>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="321"/>
-        <source>Bus</source>
-        <translation>Busz</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="42"/>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="226"/>
-        <source>BIOS Information</source>
-        <translation>BIOS információ</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="64"/>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="227"/>
-        <source>Base Board Information</source>
-        <translation>Alaplapi információk</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="86"/>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="228"/>
-        <source>System Information</source>
-        <translation>Rendszerinformációk</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="102"/>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="229"/>
-        <source>Chassis Information</source>
-        <translation>Alváz információ</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="118"/>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="230"/>
-        <source>Physical Memory Array</source>
-        <translation>Fizikai memória tömb</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="176"/>
-        <source>Release Date</source>
-        <translation>Megjelenési dátum</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="177"/>
-        <source>Address</source>
-        <translation>Cím</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="178"/>
-        <source>Runtime Size</source>
-        <translation>Futásidő méret</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="179"/>
-        <source>ROM Size</source>
-        <translation>ROM mérete</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="180"/>
-        <source>Characteristics</source>
-        <translation>Karakterisztika</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="181"/>
-        <source>BIOS Revision</source>
-        <translation>BIOS felülvizsgálat</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="182"/>
-        <source>Firmware Revision</source>
-        <translation>Firmware felülvizsgálat</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="184"/>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="193"/>
-        <source>Product Name</source>
-        <translation>Terméknév</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="185"/>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="194"/>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="203"/>
-        <source>Serial Number</source>
-        <translation>Sorozatszám</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="115"/>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="186"/>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="204"/>
-        <source>Asset Tag</source>
-        <translation>Eszközcímke</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="205"/>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="187"/>
-        <source>Features</source>
-        <translation>Jellemzők</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="188"/>
-        <source>Location In Chassis</source>
-        <translation>Elhelyezkedés az alvázon</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="189"/>
-        <source>Chassis Handle</source>
-        <translation>Alváz kezelő</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="190"/>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="201"/>
-        <source>Type</source>
-        <translation>Típus</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="191"/>
-        <source>Contained Object Handles</source>
-        <translation>Tartalmazott objektum kezelők</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="226"/>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="195"/>
-        <source>UUID</source>
-        <translation>UUID</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="196"/>
-        <source>Wake-up Type</source>
-        <translation>Felébresztés típusa</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="197"/>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="213"/>
-        <source>SKU Number</source>
-        <translation>SKU szám</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="198"/>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="224"/>
-        <source>Family</source>
-        <translation>Család</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="202"/>
-        <source>Lock</source>
-        <translation>Zárolás</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="205"/>
-        <source>Boot-up State</source>
-        <translation>Bootolási állapot</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="206"/>
-        <source>Power Supply State</source>
-        <translation>Tápellátási állapot</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="207"/>
-        <source>Thermal State</source>
-        <translation>Hőmérséklet állapot</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="208"/>
-        <source>Security Status</source>
-        <translation>Biztonsági állapot</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="209"/>
-        <source>OEM Information</source>
-        <translation>OEM információ</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="210"/>
-        <source>Height</source>
-        <translation>Magasság</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="211"/>
-        <source>Number Of Power Cords</source>
-        <translation>Tápkábelek száma</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="212"/>
-        <source>Contained Elements</source>
-        <translation>Tartalmazott elemek</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="215"/>
-        <source>Location</source>
-        <translation>Hely</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="216"/>
-        <source>Error Correction Type</source>
-        <translation>Hibajavítás típusa</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="217"/>
-        <source>Maximum Capacity</source>
-        <translation>Legnagyobb kapacitás</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="110"/>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="218"/>
-        <source>Error Information Handle</source>
-        <translation>Hibainformáció kezelő</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="219"/>
-        <source>Number Of Devices</source>
-        <translation>Eszközök száma</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="221"/>
-        <source>BIOS ROMSIZE</source>
-        <translation>BIOS ROM-mérete</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="222"/>
-        <source>Release date</source>
-        <translation>Kiadás dátuma</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="223"/>
-        <source>Board name</source>
-        <translation>Tábla neve</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="232"/>
-        <source>SMBIOS Version</source>
-        <translation>SMBIOS Verzió</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="234"/>
-        <source>Language Description Format</source>
-        <translation>Nyelvi leírás formátuma</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="235"/>
-        <source>Installable Languages</source>
-        <translation>Telepíthető nyelvek</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="236"/>
-        <source>Currently Installed Language</source>
-        <translation>A jelenleg telepített nyelvek</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="202"/>
-        <source>BD Address</source>
-        <translation>BD címek</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="203"/>
-        <source>ACL MTU</source>
-        <translation>ACL MTU</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="204"/>
-        <source>SCO MTU</source>
-        <translation>SCO MTU</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="206"/>
-        <source>Packet type</source>
-        <translation>Csomagtípus</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="207"/>
-        <source>Link policy</source>
-        <translation>Hivatkozási szabályok</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="208"/>
-        <source>Link mode</source>
-        <translation>Hivatkozási mód</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="209"/>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="222"/>
-        <source>Class</source>
-        <translation>Osztály</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="210"/>
-        <source>Service Classes</source>
-        <translation>Szolgáltatási osztályok</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="211"/>
-        <source>Device Class</source>
-        <translation>Eszköz osztályok</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="212"/>
-        <source>HCI Version</source>
-        <translation>HCI Verzió</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="213"/>
-        <source>LMP Version</source>
-        <translation>LMP Verzió</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="214"/>
-        <source>Subversion</source>
-        <translation>Alverzió</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="39"/>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="216"/>
-        <source>Device</source>
-        <translation>Eszköz</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="108"/>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="217"/>
-        <source>Serial ID</source>
-        <translation>Sorozat azonosító</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="219"/>
-        <source>product</source>
-        <translation>termék</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="220"/>
-        <source>description</source>
-        <translation>leírás</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="223"/>
-        <source>Powered</source>
-        <translation>Gyártó</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="224"/>
-        <source>Discoverable</source>
-        <translation>Felfedezhető</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="225"/>
-        <source>Pairable</source>
-        <translation>Párosítható</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="227"/>
-        <source>Modalias</source>
-        <translation>Becenév módosítása</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="228"/>
-        <source>Discovering</source>
-        <translation>Felfedezés</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="42"/>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="109"/>
-        <source>Driver Modules</source>
-        <translation>Illesztőprogram modulok</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="397"/>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="486"/>
-        <location filename="../src/DeviceManager/DeviceOthers.cpp" line="175"/>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="434"/>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="110"/>
-        <source>Device File</source>
-        <translation>Eszköz fájl</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="111"/>
-        <source>Device Files</source>
-        <translation>Eszköz fájlok</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="399"/>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="495"/>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="112"/>
-        <source>Device Number</source>
-        <translation>Eszköz szám</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="115"/>
-        <source>Application</source>
-        <translation>Alkalmazás</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="118"/>
-        <source>status</source>
-        <translation>állapot</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="400"/>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="489"/>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="119"/>
-        <source>logical name</source>
-        <translation>logikai név</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="487"/>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="121"/>
-        <source>ansiversion</source>
-        <translation>ansi verzió</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="56"/>
-        <source>CPU implementer</source>
-        <translation>Processzor megvalósító</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="57"/>
-        <source>CPU architecture</source>
-        <translation>Processzor acrhitektúra</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="58"/>
-        <source>CPU variant</source>
-        <translation>Processzor variáció</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="59"/>
-        <source>CPU part</source>
-        <translation>Processzor rész</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="60"/>
-        <source>CPU revision</source>
-        <translation>Processzor felülvizsgálat</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="301"/>
-        <source>One</source>
-        <translation>Egy</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="302"/>
-        <source>Two</source>
-        <translation>Kettő</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="303"/>
-        <source>Four</source>
-        <translation>Négy</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="304"/>
-        <source>Six</source>
-        <translation>Hat</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="305"/>
-        <source>Eight</source>
-        <translation>Nyolc</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="307"/>
-        <source>Ten</source>
-        <translation>Tíz</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="308"/>
-        <source>Twelve</source>
-        <translation>Tizenkettő</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="309"/>
-        <source>Fourteen</source>
-        <translation>Tizennégy</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="310"/>
-        <source>Sixteen</source>
-        <translation>Tizenhat</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="311"/>
-        <source>Eighteen</source>
-        <translation>Tizennyolc</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="313"/>
-        <source>Twenty</source>
-        <translation>Húsz</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="314"/>
-        <source>Twenty-two</source>
-        <translation>Huszonkettő</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="315"/>
-        <source>Twenty-four</source>
-        <translation>Huszonnégy</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="316"/>
-        <source>Twenty-six</source>
-        <translation>Huszonhat</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="317"/>
-        <source>Twenty-eight</source>
-        <translation>Huszonnyolc</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="319"/>
-        <source>Thirty</source>
-        <translation>Harminc</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="320"/>
-        <source>Thirty-two</source>
-        <translation>Harminckettő</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="321"/>
-        <source>Thirty-four</source>
-        <translation>Harmincnégy</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="322"/>
-        <source>Thirty-six</source>
-        <translation>Harminchat</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="323"/>
-        <source>Thirty-eight</source>
-        <translation>Harmincnyolc</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="325"/>
-        <source>Forty</source>
-        <translation>Negyven</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="326"/>
-        <source>Forty-two</source>
-        <translation>Negyvenkettő</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="327"/>
-        <source>Forty-four</source>
-        <translation>Negyvennégy</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="328"/>
-        <source>Forty-six</source>
-        <translation>Negyvenhat</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="329"/>
-        <source>Forty-eight</source>
-        <translation>Negyvennyolc</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="331"/>
-        <source>Fifty</source>
-        <translation>Ötven</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="332"/>
-        <source>Fifty-two</source>
-        <translation>Ötvenkettő</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="333"/>
-        <source>Fifty-four</source>
-        <translation>Ötvennégy</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="334"/>
-        <source>Fifty-six</source>
-        <translation>Ötvenhat</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="335"/>
-        <source>Fifty-eight</source>
-        <translation>Ötvennyolc</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="337"/>
-        <source>Sixty</source>
-        <translation>Hatvan</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="338"/>
-        <source>Sixty-two</source>
-        <translation>Hatvankettő</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="339"/>
-        <source>Sixty-four</source>
-        <translation>Hatvannégy</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="340"/>
-        <source>Sixty-six</source>
-        <translation>Hatvanhat</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="341"/>
-        <source>Sixty-eight</source>
-        <translation>Hatvannyolc</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="343"/>
-        <source>Seventy</source>
-        <translation>Hetven</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="344"/>
-        <source>Seventy-two</source>
-        <translation>Hetvenkettő</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="345"/>
-        <source>Seventy-four</source>
-        <translation>Hetvennégy</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="346"/>
-        <source>Seventy-six</source>
-        <translation>Hetvenhat</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="347"/>
-        <source>Seventy-eight</source>
-        <translation>Hetvennyolc</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="349"/>
-        <source>Eighty</source>
-        <translation>Nyolcvan</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="350"/>
-        <source>Eighty-two</source>
-        <translation>Nyolcvankettő</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="351"/>
-        <source>Eighty-four</source>
-        <translation>Nyolcvannégy</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="352"/>
-        <source>Eighty-six</source>
-        <translation>Nyolcvanhat</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="353"/>
-        <source>Eighty-eight</source>
-        <translation>Nyolcvannyolc</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="355"/>
-        <source>Ninety</source>
-        <translation>Kilencven</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="356"/>
-        <source>Ninety-two</source>
-        <translation>Kilencvenkettő</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="357"/>
-        <source>Ninety-four</source>
-        <translation>Kilencvennégy</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="358"/>
-        <source>Ninety-six</source>
-        <translation>Kilencvenhat</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="359"/>
-        <source>Ninety-eight</source>
-        <translation>Kilencvennyolc</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="361"/>
-        <source>One hundred</source>
-        <translation>Száz</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="362"/>
-        <source>One hundred and Two</source>
-        <translation>Százkettő</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="363"/>
-        <source>One hundred and four</source>
-        <translation>Száznégy</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="364"/>
-        <source>One hundred and Six</source>
-        <translation>Százhat</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="365"/>
-        <source>One hundred and Eight</source>
-        <translation>Száznyolc</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="367"/>
-        <source>One hundred and Ten</source>
-        <translation>Száztíz</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="368"/>
-        <source>One hundred and Twelve</source>
-        <translation>Száztizenkettő</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="369"/>
-        <source>One hundred and Fourteen</source>
-        <translation>Száztizennégy</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="370"/>
-        <source>One hundred and Sixteen</source>
-        <translation>Száztizenhat</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="371"/>
-        <source>One hundred and Eighteen</source>
-        <translation>Száztizennyolc</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="373"/>
-        <source>One hundred and Twenty</source>
-        <translation>Százhúsz</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="374"/>
-        <source>One hundred and Twenty-two</source>
-        <translation>Százhuszonkettő</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="375"/>
-        <source>One hundred and Twenty-four</source>
-        <translation>Százhuszonnégy</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="376"/>
-        <source>One hundred and Twenty-six</source>
-        <translation>Százhuszonhat</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="377"/>
-        <source>One hundred and Twenty-eight</source>
-        <translation>Százhuszonnyolc</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="378"/>
-        <source>One hundred and Ninety-two</source>
-        <translation>Százkilencvenkettő</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="379"/>
-        <source>Two hundred and fifty-six</source>
-        <translation>Kétszázötvenhat</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="47"/>
-        <source>GDDR capacity</source>
-        <translation>GDDR kapacitás</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="48"/>
-        <source>GPU vendor</source>
-        <translation>GPU szállító</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="49"/>
-        <source>GPU type</source>
-        <translation>GPU típus</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="50"/>
-        <source>EGL version</source>
-        <translation>EGL verzió</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="51"/>
-        <source>EGL client APIs</source>
-        <translation>EGL kliens API-k</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="52"/>
-        <source>GL version</source>
-        <translation>GL verzió</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="53"/>
-        <source>GLSL version</source>
-        <translation>GLSL verzió</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="265"/>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="283"/>
-        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="90"/>
-        <source>Unknown</source>
-        <translation>Ismeretlen</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="429"/>
-        <source>Uniq</source>
-        <translation>Egyedi</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="433"/>
-        <source>MSC</source>
-        <translation>MSC</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="485"/>
-        <location filename="../src/DeviceManager/DeviceOthers.cpp" line="176"/>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="435"/>
-        <source>Hardware Class</source>
-        <translation>Hardver osztályok</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1338"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1366"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1394"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1430"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1559"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1587"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1615"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1651"/>
         <source>CPU</source>
         <translation>Processzor</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1338"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1366"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1394"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1430"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1559"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1587"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1615"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1651"/>
         <source>No CPU found</source>
         <translation>Processzor nem található</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1339"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1367"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1395"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1431"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1560"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1588"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1616"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1652"/>
         <source>Motherboard</source>
         <translation>Alaplap</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1339"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1367"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1395"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1431"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1560"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1588"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1616"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1652"/>
         <source>No motherboard found</source>
         <translation>Alaplap nem található</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1340"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1368"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1396"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1432"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1561"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1589"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1617"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1653"/>
         <source>Memory</source>
         <translation>Memória</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1340"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1368"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1396"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1432"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1561"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1589"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1617"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1653"/>
         <source>No memory found</source>
         <translation>Memória nem található</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1341"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1369"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1397"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1433"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1562"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1590"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1618"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1654"/>
         <source>Storage</source>
         <translation>Tárhely</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1341"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1369"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1397"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1433"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1562"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1590"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1618"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1654"/>
         <source>No disk found</source>
         <translation>Lemez nem található</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverManager.cpp" line="579"/>
+        <location filename="../src/Page/PageDriverManager.cpp" line="627"/>
         <source>Driver restore failed!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Widget/BtnLabel.cpp" line="33"/>
-        <location filename="../src/Page/PageDriverManager.cpp" line="575"/>
+        <location filename="../src/Page/PageDriverManager.cpp" line="623"/>
+        <location filename="../src/Widget/BtnLabel.cpp" line="35"/>
         <source>Please try again or give us feedback</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Widget/BtnLabel.cpp" line="39"/>
+        <location filename="../src/Widget/BtnLabel.cpp" line="41"/>
         <source>Driver backup failed!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverManager.cpp" line="625"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1342"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1370"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1398"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1434"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1563"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1591"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1619"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1655"/>
+        <location filename="../src/Page/PageDriverManager.cpp" line="674"/>
         <source>Display Adapter</source>
         <translation>Kijelző feldolgozó</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1342"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1370"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1398"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1434"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1563"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1591"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1619"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1655"/>
         <source>No GPU found</source>
         <translation>Grafikus processzor nem található</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1343"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1371"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1399"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1435"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1564"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1592"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1620"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1656"/>
+        <location filename="../src/Page/MainWindow.cpp" line="535"/>
         <source>Monitor</source>
         <translation>Monitor</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1343"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1371"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1399"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1435"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1564"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1592"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1620"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1656"/>
         <source>No monitor found</source>
         <translation>Monitor nem található</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverManager.cpp" line="634"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1344"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1372"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1400"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1436"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1565"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1593"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1621"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1657"/>
+        <location filename="../src/Page/PageDriverManager.cpp" line="683"/>
         <source>Network Adapter</source>
         <translation>Hálózati feldolgozó</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1344"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1372"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1400"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1436"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1565"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1593"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1621"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1657"/>
         <source>No network adapter found</source>
         <translation>Hálózati feldolgozó nem található</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverManager.cpp" line="628"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1345"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1373"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1401"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1437"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1566"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1594"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1622"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1658"/>
+        <location filename="../src/Page/PageDriverManager.cpp" line="677"/>
         <source>Sound Adapter</source>
         <translation>Hang feldolgozó</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1345"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1373"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1401"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1437"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1566"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1594"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1622"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1658"/>
         <source>No audio device found</source>
         <translation>Hang eszköz nem található</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverManager.cpp" line="631"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1346"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1374"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1402"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1438"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1567"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1595"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1623"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1659"/>
+        <location filename="../src/Page/PageDriverManager.cpp" line="680"/>
         <source>Bluetooth</source>
         <translation>Bluetooth</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1346"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1374"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1402"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1438"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1567"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1595"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1623"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1659"/>
         <source>No Bluetooth device found</source>
         <translation>Bluetooth eszköz nem található</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1347"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1375"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1403"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1439"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1568"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1596"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1624"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1660"/>
         <source>Other PCI Devices</source>
         <translation>Egyéb PCI-eszközök</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1347"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1375"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1403"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1439"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1568"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1596"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1624"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1660"/>
         <source>No other PCI devices found</source>
         <translation>Egyéb PCI-eszközök nem találhatóak</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1348"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1376"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1404"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1440"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1569"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1597"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1625"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1661"/>
         <source>Power</source>
         <translation>Energia</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1348"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1376"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1404"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1440"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1569"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1597"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1625"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1661"/>
         <source>No battery found</source>
         <translation>Akkumulátor nem található</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="37"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1349"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1377"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1405"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1441"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1570"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1598"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1626"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1662"/>
+        <location filename="../src/Tool/commontools.cpp" line="61"/>
         <source>Keyboard</source>
         <translation>Billentyűzet</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1349"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1377"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1405"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1441"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1570"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1598"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1626"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1662"/>
         <source>No keyboard found</source>
         <translation>Billentyűzet nem található</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="39"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1350"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1378"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1406"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1442"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1571"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1599"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1627"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1663"/>
+        <location filename="../src/Tool/commontools.cpp" line="63"/>
         <source>Mouse</source>
         <translation>Egér</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1350"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1378"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1406"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1442"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1571"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1599"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1627"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1663"/>
         <source>No mouse found</source>
         <translation>Egér nem található</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="41"/>
-        <location filename="../src/Page/PageDriverManager.cpp" line="640"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1351"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1379"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1407"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1443"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1572"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1600"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1628"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1664"/>
+        <location filename="../src/Tool/commontools.cpp" line="65"/>
         <source>Printer</source>
         <translation>Nyomtató</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1351"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1379"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1407"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1443"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1572"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1600"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1628"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1664"/>
         <source>No printer found</source>
         <translation>Nyomtató nem található</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1352"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1380"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1408"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1444"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1573"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1601"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1629"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1665"/>
         <source>Camera</source>
         <translation>Kamera</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1352"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1380"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1408"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1444"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1573"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1601"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1629"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1665"/>
         <source>No camera found</source>
         <translation>Kamera nem található</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1353"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1381"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1409"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1445"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1574"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1602"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1630"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1666"/>
         <source>CD-ROM</source>
         <translation>CD-ROM</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1353"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1381"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1409"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1445"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1574"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1602"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1630"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1666"/>
         <source>No CD-ROM found</source>
         <translation>CD-ROM nem található</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="43"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1354"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1382"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1410"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1446"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1575"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1603"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1631"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1667"/>
+        <location filename="../src/Tool/commontools.cpp" line="67"/>
+        <location filename="../src/Tool/commontools.cpp" line="69"/>
         <source>Other Devices</source>
         <translation>Egyéb eszközök</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1354"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1382"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1410"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1446"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1575"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1603"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1631"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1667"/>
         <source>No other devices found</source>
         <translation>Egyéb eszközök nem találhatóak</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="109"/>
-        <source>Array Handle</source>
-        <translation>Tömb kezelő</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="111"/>
-        <source>Form Factor</source>
-        <translation>Űrlap tényező</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="112"/>
-        <source>Set</source>
-        <translation>Beállít</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="113"/>
-        <source>Bank Locator</source>
-        <translation>Töltés kereső</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="114"/>
-        <source>Type Detail</source>
-        <translation>Típus részletek</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="116"/>
-        <source>Part Number</source>
-        <translation>Rész szám</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="117"/>
-        <source>Rank</source>
-        <translation>Besorolás</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="118"/>
-        <source>Memory Technology</source>
-        <translation>Memória technológia</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="119"/>
-        <source>Memory Operating Mode Capability</source>
-        <translation>Memória üzemmód képesség</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="120"/>
-        <source>Firmware Version</source>
-        <translation>Firmware verzió</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="121"/>
-        <source>Module Manufacturer ID</source>
-        <translation>Modul gyártói azonosító</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="122"/>
-        <source>Module Product ID</source>
-        <translation>Termék modul azonosító</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="123"/>
-        <source>Memory Subsystem Controller Manufacturer ID</source>
-        <translation>Memória alrendszer vezérlő gyártói azonosító</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="124"/>
-        <source>Memory Subsystem Controller Product ID</source>
-        <translation>Memória alrendszer vezérlő termék azonosító</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="125"/>
-        <source>Non-Volatile Size</source>
-        <translation>Nem illékony méret</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="126"/>
-        <source>Volatile Size</source>
-        <translation>Illékony méret</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="127"/>
-        <source>Cache Size</source>
-        <translation>Gyorsítótár méret</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="128"/>
-        <source>Logical Size</source>
-        <translation>Logikai méret</translation>
-    </message>
-    <message>
-        <location filename="../src/Tool/EDIDParser.cpp" line="179"/>
-        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="62"/>
-        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="79"/>
-        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="390"/>
-        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="420"/>
+        <location filename="../src/Tool/EDIDParser.cpp" line="218"/>
         <source>inch</source>
         <translation>incs</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="262"/>
-        <source>Date</source>
-        <translation>Dátum</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="280"/>
-        <source>ioport</source>
-        <translation>IO port</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="281"/>
-        <source>network</source>
-        <translation>hálózat</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="111"/>
-        <source>battery</source>
-        <translation>akkumulátor</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="149"/>
-        <source>native-path</source>
-        <translation>natív útvonal</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="150"/>
-        <source>power supply</source>
-        <translation>tápellátás</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="151"/>
-        <source>updated</source>
-        <translation>frissítve</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="152"/>
-        <source>has history</source>
-        <translation>történet</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="153"/>
-        <source>has statistics</source>
-        <translation>statisztika</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="154"/>
-        <source>rechargeable</source>
-        <translation>újratölthető</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="155"/>
-        <source>state</source>
-        <translation>állapot</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="156"/>
-        <source>warning-level</source>
-        <translation>figyelmeztetési szint</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="157"/>
-        <source>energy</source>
-        <translation>energia</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="158"/>
-        <source>energy-empty</source>
-        <translation>energia-üres</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="159"/>
-        <source>energy-full</source>
-        <translation>energia-teli</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="160"/>
-        <source>energy-full-design</source>
-        <translation>energia-teljes tervezése</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="161"/>
-        <source>energy-rate</source>
-        <translation>energia-arány</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="162"/>
-        <source>voltage</source>
-        <translation>feszültség</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="163"/>
-        <source>percentage</source>
-        <translation>százalék</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="165"/>
-        <source>technology</source>
-        <translation>technológia</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="166"/>
-        <source>icon-name</source>
-        <translation>Ikon név</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="167"/>
-        <source>online</source>
-        <translation>online</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="168"/>
-        <source>daemon-version</source>
-        <translation>démon-verzió</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="169"/>
-        <source>on-battery</source>
-        <translation>Akkumulátoron</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="170"/>
-        <source>lid-is-closed</source>
-        <translation>lezárt fedélnél</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="171"/>
-        <source>lid-is-present</source>
-        <translation>nyitott fedélnél</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="172"/>
-        <source>critical-action</source>
-        <translation>kritikus művelet</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="128"/>
-        <source>copies</source>
-        <translation>másolatok</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="129"/>
-        <source>job-cancel-after</source>
-        <translation>munka törlése utána</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="130"/>
-        <source>job-hold-until</source>
-        <translation>munka tartása amíg</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="131"/>
-        <source>job-priority</source>
-        <translation>munka fontossága</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="132"/>
-        <source>marker-change-time</source>
-        <translation>jelölő váltás ideje</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="133"/>
-        <source>number-up</source>
-        <translation>felszámítás</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="134"/>
-        <source>orientation-requested</source>
-        <translation>tájolást kíván</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="135"/>
-        <source>print-color-mode</source>
-        <translation>színes nyomtatási mód</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="136"/>
-        <source>printer-is-accepting-jobs</source>
-        <translation>nyomtató fogadta a feladatokat</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="137"/>
-        <source>printer-is-shared</source>
-        <translation>a nyomtató megosztva</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="138"/>
-        <source>printer-is-temporary</source>
-        <translation>a nyomtató elfoglalt</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="163"/>
-        <source>printer-make-and-model</source>
-        <translation>nyomtató-gyártmány és modell</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="140"/>
-        <source>printer-state-change-time</source>
-        <translation>nyomtató-állapot-váltás ideje</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="141"/>
-        <source>printer-state-reasons</source>
-        <translation>nyomtató-állapot-váltás oka</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="142"/>
-        <source>printer-type</source>
-        <translation>nyomtató típusa</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="143"/>
-        <source>printer-uri-supported</source>
-        <translation>nyomtató uri-támogatott</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="144"/>
-        <source>sides</source>
-        <translation>oldalak</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="261"/>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="279"/>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="526"/>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="577"/>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="593"/>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="597"/>
-        <source>SSD</source>
-        <translation>SSD</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="263"/>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="281"/>
-        <source>HDD</source>
-        <translation>HDD</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="396"/>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="488"/>
-        <source>bus info</source>
-        <translation>busz adatok</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="490"/>
-        <source>logicalsectorsize</source>
-        <translation>logikai szektorméret</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="492"/>
-        <source>sectorsize</source>
-        <translation>szektorméret</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="493"/>
-        <source>guid</source>
-        <translation>guid</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="496"/>
-        <source>Geometry (Logical)</source>
-        <translation>Geometria (Logikai)</translation>
-    </message>
-    <message>
-        <location filename="../src/main.cpp" line="63"/>
-        <location filename="../src/main.cpp" line="65"/>
+        <location filename="../src/main.cpp" line="85"/>
+        <location filename="../src/main.cpp" line="87"/>
         <source>Device Manager</source>
         <translation>Eszközkezelő</translation>
     </message>
     <message>
-        <location filename="../src/main.cpp" line="66"/>
+        <location filename="../src/main.cpp" line="88"/>
         <source>Device Manager is a handy tool for viewing hardware information and managing the devices.</source>
         <translation>Az Eszközkezelő egy praktikus eszköz a hardverinformációk megtekintéséhez és az eszközök kezeléséhez.</translation>
     </message>
     <message>
-        <location filename="../src/main.cpp" line="112"/>
+        <location filename="../src/main.cpp" line="177"/>
         <source>New drivers available! Install or update them now.</source>
         <translation>Új illesztőprogramok érhetőek el! Telepítse, vagy frissítse őket most.</translation>
     </message>
     <message>
-        <location filename="../src/main.cpp" line="113"/>
+        <location filename="../src/main.cpp" line="178"/>
         <source>View</source>
         <translation type="unfinished"></translation>
     </message>
@@ -3755,171 +3376,171 @@
         <translation>Keressen illesztőprogramokat ezen az útvonalon</translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="92"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="97"/>
         <source>%1 driver updates available</source>
         <translation>%1 illesztőprogram frissítése érhető el</translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="98"/>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="366"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="103"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="373"/>
         <source>Time checked: %1</source>
         <translation>Ellenőrzési idő: %1</translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="148"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="153"/>
         <source>Downloading drivers for %1...</source>
         <translation>A %1 illesztőprogramjának letöltése</translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="150"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="155"/>
         <source>Download speed: %1 Downloaded %2/%3</source>
         <translation>letöltési sebesség: %1 Letöltve %2 / %3</translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="196"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="201"/>
         <source>Installing drivers for %1...</source>
         <translation>A %1 illesztőprogramjának telepítése</translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="238"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="243"/>
         <source>%1 drivers installed, %2 drivers failed</source>
         <translation>%1 illesztőprogram telepítve, %2 illesztőprogram meghiúsult</translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="240"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="245"/>
         <source>%1 drivers installed</source>
         <translation>%1 illesztőprogram telepítve</translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="280"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="285"/>
         <source>Failed to install drivers</source>
         <translation>Az illesztőprogramok telepítése sikertelen</translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="320"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="327"/>
         <source>Network error. Reconnecting...</source>
         <translation>Hálózati hiba. Újra csatlakozás...</translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="322"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="329"/>
         <source>Download speed: %1</source>
         <translation>Letöltési sebesség: %1</translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="363"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="370"/>
         <source>Your drivers are up to date</source>
         <translation>Az illesztőprogramok naprakészek</translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="452"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="460"/>
         <source>All drivers have been backed up</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="454"/>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="496"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="462"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="504"/>
         <source>A total of %1 drivers, of which %2 have been backed up</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="492"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="500"/>
         <source>You have %1 drivers that can be backed up, it is recommended to do so immediately</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="495"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="503"/>
         <source>You have %1 drivers that can be backed up</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="540"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="548"/>
         <source>Backing up the %1 driver, a total of %2 drivers</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="541"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="549"/>
         <source>Backing up: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="579"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="587"/>
         <source>%1 drivers backed up, %2 drivers failed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="581"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="589"/>
         <source>Failed to backup drivers</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="583"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="591"/>
         <source>%1 drivers backed up</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="622"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="630"/>
         <source>You have %1 drivers that can be restored</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="623"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="631"/>
         <source>Please select a driver to restore</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="653"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="661"/>
         <source>Driver is restoring...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="654"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="662"/>
         <source>Restoring: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="797"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="805"/>
         <source>reboot</source>
         <translation>Újraindítás</translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="798"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="806"/>
         <source>Please %1 for the installed drivers to take effect</source>
         <translation>Kérjük %1, hogy a telepített illesztőprogramok érvénybe lépjenek</translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="806"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="814"/>
         <source>View backup path</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="819"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="827"/>
         <source>Backup All</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="809"/>
         <location filename="../src/Widget/DriverScanWidget.cpp" line="283"/>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="801"/>
         <source>submit feedback</source>
         <translation>Visszajelzés küldése</translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="802"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="810"/>
         <source>Please try again or %1 to us</source>
         <translation>Kérjük próbálja újra, vagy küldje el nekünk %1-et</translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="809"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="817"/>
         <source>Install All</source>
         <translation>Összes telepítése</translation>
     </message>
     <message>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="822"/>
         <location filename="../src/Widget/DriverScanWidget.cpp" line="287"/>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="814"/>
         <source>Scan Again</source>
         <translation>Újra ellenőrzés</translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="824"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="832"/>
         <source>Cancel</source>
         <translation>Mégsem</translation>
     </message>
@@ -3955,151 +3576,151 @@
         <translation>Kérjük ellenőrizze újra, vagy küldje be nekünk a %1-et</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="601"/>
+        <location filename="../src/Page/MainWindow.cpp" line="696"/>
         <source>You are installing a driver, which will be interrupted if you exit.</source>
         <translation>Az illesztőprogramok telepítése folyamatban, kilépés esetén a folyamat megszakad.</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="602"/>
-        <location filename="../src/Page/MainWindow.cpp" line="615"/>
-        <location filename="../src/Page/MainWindow.cpp" line="628"/>
+        <location filename="../src/Page/MainWindow.cpp" line="697"/>
+        <location filename="../src/Page/MainWindow.cpp" line="710"/>
+        <location filename="../src/Page/MainWindow.cpp" line="723"/>
         <source>Are you sure you want to exit?</source>
         <translation>Valóban ki szeretne lépni? </translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="605"/>
-        <location filename="../src/Page/MainWindow.cpp" line="618"/>
-        <location filename="../src/Page/MainWindow.cpp" line="631"/>
+        <location filename="../src/Page/MainWindow.cpp" line="700"/>
+        <location filename="../src/Page/MainWindow.cpp" line="713"/>
+        <location filename="../src/Page/MainWindow.cpp" line="726"/>
         <source>Exit</source>
         <comment>button</comment>
         <translation>Kilépés</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="606"/>
-        <location filename="../src/Page/MainWindow.cpp" line="619"/>
-        <location filename="../src/Page/MainWindow.cpp" line="632"/>
+        <location filename="../src/Page/MainWindow.cpp" line="701"/>
+        <location filename="../src/Page/MainWindow.cpp" line="714"/>
+        <location filename="../src/Page/MainWindow.cpp" line="727"/>
         <source>Cancel</source>
         <comment>button</comment>
         <translation>Mégsem</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="614"/>
+        <location filename="../src/Page/MainWindow.cpp" line="709"/>
         <source>You are backing up drivers, which will be interrupted if you exit.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="627"/>
+        <location filename="../src/Page/MainWindow.cpp" line="722"/>
         <source>You are restoring drivers, which will be interrupted if you exit.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="34"/>
+        <location filename="../src/Tool/commontools.cpp" line="58"/>
         <source>Bluetooth adapter</source>
         <translation>Bluetooth adapter</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="35"/>
-        <location filename="../src/Tool/commontools.cpp" line="42"/>
+        <location filename="../src/Tool/commontools.cpp" line="59"/>
+        <location filename="../src/Tool/commontools.cpp" line="66"/>
         <source>Imaging device</source>
         <translation>Képalkotó eszköz</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="36"/>
+        <location filename="../src/Tool/commontools.cpp" line="60"/>
         <source>Display adapter</source>
         <translation>Kijelző adapter</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="38"/>
+        <location filename="../src/Tool/commontools.cpp" line="62"/>
         <source>Sound card</source>
         <translation>Hangkártya</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="40"/>
+        <location filename="../src/Tool/commontools.cpp" line="64"/>
         <source>Network adapter</source>
         <translation>Hálózati adapter</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="44"/>
+        <location filename="../src/Tool/commontools.cpp" line="68"/>
         <source>Wireless network adapter</source>
         <translation>Vezeték nélküli hálózati adapter</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="63"/>
+        <location filename="../src/Tool/commontools.cpp" line="88"/>
         <source>Installation successful</source>
         <translation>A telepítés sikeres</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="64"/>
+        <location filename="../src/Tool/commontools.cpp" line="89"/>
         <source>Installation failed</source>
         <translation>A telepítés sikertelen</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="65"/>
+        <location filename="../src/Tool/commontools.cpp" line="90"/>
         <source>Downloading</source>
         <translation>Letöltés </translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="66"/>
+        <location filename="../src/Tool/commontools.cpp" line="91"/>
         <source>Installing</source>
         <translation>Telepítés</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="67"/>
+        <location filename="../src/Tool/commontools.cpp" line="92"/>
         <source>Not installed</source>
         <translation>Nincs telepítve</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="68"/>
+        <location filename="../src/Tool/commontools.cpp" line="93"/>
         <source>Out-of-date</source>
         <translation>Lejárt</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="69"/>
+        <location filename="../src/Tool/commontools.cpp" line="94"/>
         <source>Waiting</source>
         <translation>Várakozás</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="70"/>
+        <location filename="../src/Tool/commontools.cpp" line="95"/>
         <source>Not backed up</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="71"/>
+        <location filename="../src/Tool/commontools.cpp" line="96"/>
         <source>Backing up</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="72"/>
+        <location filename="../src/Tool/commontools.cpp" line="97"/>
         <source>Backup failed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="73"/>
+        <location filename="../src/Tool/commontools.cpp" line="98"/>
         <source>Backup successful</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="74"/>
+        <location filename="../src/Tool/commontools.cpp" line="99"/>
         <source>Restoring</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="78"/>
+        <location filename="../src/Tool/commontools.cpp" line="103"/>
         <source>Unknown error</source>
         <translation>Ismeretlen hiba</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="79"/>
+        <location filename="../src/Tool/commontools.cpp" line="104"/>
         <source>Network error</source>
         <translation>Hálózati hiba</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="80"/>
+        <location filename="../src/Tool/commontools.cpp" line="105"/>
         <source>Canceled</source>
         <translation>Megszakítva</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="81"/>
+        <location filename="../src/Tool/commontools.cpp" line="106"/>
         <source>Failed to get driver files</source>
         <translation>Nem sikerült beolvasni az illesztőprogram fájljait</translation>
     </message>
@@ -4128,7 +3749,7 @@
     <name>TableWidget</name>
     <message>
         <location filename="../src/Widget/TableWidget.cpp" line="34"/>
-        <location filename="../src/Widget/TableWidget.cpp" line="207"/>
+        <location filename="../src/Widget/TableWidget.cpp" line="209"/>
         <source>Disable</source>
         <translation>Letiltás</translation>
     </message>
@@ -4158,8 +3779,8 @@
         <translation>Engedélyezze számára, hogy felébressze a számítógépet</translation>
     </message>
     <message>
-        <location filename="../src/Widget/TableWidget.cpp" line="212"/>
-        <location filename="../src/Widget/TableWidget.cpp" line="319"/>
+        <location filename="../src/Widget/TableWidget.cpp" line="214"/>
+        <location filename="../src/Widget/TableWidget.cpp" line="339"/>
         <source>Enable</source>
         <translation>Engedélyezés</translation>
     </message>
@@ -4195,7 +3816,7 @@
 <context>
     <name>UrlChooserEdit</name>
     <message>
-        <location filename="../src/Widget/UrlChooserEdit.cpp" line="86"/>
+        <location filename="../src/Widget/UrlChooserEdit.cpp" line="89"/>
         <source>Select a local folder please</source>
         <translation>Kérjük válasszon egy helyi mappát</translation>
     </message>

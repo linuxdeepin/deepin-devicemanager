@@ -4,17 +4,17 @@
 <context>
     <name>BtnLabel</name>
     <message>
-        <location filename="../src/Widget/BtnLabel.cpp" line="41"/>
+        <location filename="../src/Widget/BtnLabel.cpp" line="43"/>
         <source>OK</source>
         <translation type="unfinished">OLDU</translation>
     </message>
     <message>
-        <location filename="../src/Widget/BtnLabel.cpp" line="42"/>
+        <location filename="../src/Widget/BtnLabel.cpp" line="44"/>
         <source>Feedback</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Widget/BtnLabel.cpp" line="54"/>
+        <location filename="../src/Widget/BtnLabel.cpp" line="56"/>
         <source>OK</source>
         <comment>button</comment>
         <translation>OLDU</translation>
@@ -31,17 +31,17 @@
 <context>
     <name>CommonTools</name>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="82"/>
+        <location filename="../src/Tool/commontools.cpp" line="107"/>
         <source>EC_NOTIFY_NETWORK</source>
         <translation>EC_NOTIFY_NETWORK</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="83"/>
+        <location filename="../src/Tool/commontools.cpp" line="108"/>
         <source>EC_REINSTALL</source>
         <translation>EC_REINSTALL</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="84"/>
+        <location filename="../src/Tool/commontools.cpp" line="109"/>
         <source>EC_6</source>
         <translation>EC_6</translation>
     </message>
@@ -49,13 +49,13 @@
 <context>
     <name>DetailButton</name>
     <message>
-        <location filename="../src/Page/PageDetail.cpp" line="44"/>
-        <location filename="../src/Page/PageDetail.cpp" line="47"/>
+        <location filename="../src/Page/PageDetail.cpp" line="46"/>
+        <location filename="../src/Page/PageDetail.cpp" line="49"/>
         <source>More</source>
         <translation>Daha çox</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDetail.cpp" line="45"/>
+        <location filename="../src/Page/PageDetail.cpp" line="47"/>
         <source>Collapse</source>
         <translation>Yığmaq</translation>
     </message>
@@ -90,1418 +90,2277 @@
     </message>
 </context>
 <context>
-    <name>DeviceAudio</name>
+    <name>DeviceBaseInfo</name>
     <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="308"/>
-        <source>Device Name</source>
-        <translation>Cihazın adı</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="967"/>
+        <source>Core(s)</source>
+        <translation type="unfinished">Nüvə(lər)</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="329"/>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="355"/>
-        <source>Name</source>
-        <translation>Ad</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="968"/>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1251"/>
+        <source>Processor</source>
+        <translation type="unfinished">Prosessor</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="330"/>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="356"/>
-        <source>Vendor</source>
-        <translation>İstehsalçı</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="969"/>
+        <source>ACL MTU</source>
+        <translation type="unfinished">ACL MTU</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="344"/>
-        <source>Chip</source>
-        <translation>Çip</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="970"/>
+        <source>Address</source>
+        <translation type="unfinished">Ünvan</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="345"/>
-        <source>Capabilities</source>
-        <translation>İmkanlar</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="331"/>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="342"/>
-        <source>Module Alias</source>
-        <translation type="unfinished">Modulun alternativ adı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="332"/>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="343"/>
-        <source>Physical ID</source>
-        <translation type="unfinished">Fiziki İD</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="333"/>
-        <source>SysFS_Path</source>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="971"/>
+        <source>Alias</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="334"/>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="972"/>
+        <source>ansiversion</source>
+        <translation type="unfinished">ANSİ versiyası</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="973"/>
+        <source>Application</source>
+        <translation type="unfinished">Tətbiq</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="974"/>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1242"/>
+        <source>Architecture</source>
+        <translation type="unfinished">Arxitektura</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="975"/>
+        <source>Array Handle</source>
+        <translation type="unfinished">Massiv göstəricisi</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="976"/>
+        <source>Asset Tag</source>
+        <translation type="unfinished">Dəyər etiketi</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="977"/>
+        <source>Auto Negotiation</source>
+        <translation type="unfinished">Avtomatik müzakirə</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="978"/>
+        <source>Bank Locator</source>
+        <translation type="unfinished">Yuva aşkarlayıcı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="979"/>
+        <source>Base Board Information</source>
+        <translation type="unfinished">Plata haqqında başlıca məlumat</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="980"/>
+        <source>BD Address</source>
+        <translation type="unfinished">BD ünvanı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="981"/>
+        <source>BIOS Information</source>
+        <translation type="unfinished">BİOS məlumatı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="982"/>
+        <source>BIOS Revision</source>
+        <translation type="unfinished">BİOS buraxılışı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="983"/>
+        <source>BIOS ROMSIZE</source>
+        <translation type="unfinished">BIOS ROM ÖLÇÜSÜ</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="984"/>
+        <source>Board name</source>
+        <translation type="unfinished">Platanın adı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="985"/>
+        <source>BogoMIPS</source>
+        <translation type="unfinished">BogoMIPS</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="986"/>
+        <source>Boot-up State</source>
+        <translation type="unfinished">Açılma vəziyyəti</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="987"/>
+        <source>Broadcast</source>
+        <translation type="unfinished">Yayım</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="988"/>
+        <source>Bus</source>
+        <translation type="unfinished">Kanal</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="989"/>
+        <source>bus info</source>
+        <translation type="unfinished">kanal məlumatı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="990"/>
+        <source>Bus Info</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="991"/>
+        <source>Cache Size</source>
+        <translation type="unfinished">Keş ölçüsü</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="992"/>
+        <source>Capabilities</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="993"/>
+        <source>Capacity</source>
+        <translation type="unfinished">Tutumu</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="994"/>
+        <source>Characteristics</source>
+        <translation type="unfinished">Özəllikləri</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="995"/>
+        <source>Chassis Handle</source>
+        <translation type="unfinished">Ana gövdə tanıtımı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="996"/>
+        <source>Chassis Information</source>
+        <translation type="unfinished">Ana gövdə məlumatı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="997"/>
+        <source>Chip</source>
+        <translation type="unfinished">Çip</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="998"/>
+        <source>Chipset</source>
+        <translation type="unfinished">Mikrosxem dəsti</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="999"/>
+        <source>Class</source>
+        <translation type="unfinished">Sinif</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1000"/>
+        <source>Clock</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1001"/>
+        <source>Config Status</source>
+        <translation type="unfinished">Ayarlanma vəziyyəti</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1002"/>
+        <source>Configured Speed</source>
+        <translation type="unfinished">Ayarlanmış sürət</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1003"/>
+        <source>Configured Voltage</source>
+        <translation type="unfinished">Ayarlanmış gərginlik</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1004"/>
+        <source>Contained Elements</source>
+        <translation type="unfinished">Tərkibindəki elementlər</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1005"/>
+        <source>Contained Object Handles</source>
+        <translation type="unfinished">Tərkibindəki obyektlərin göstəricisi</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1006"/>
+        <source>copies</source>
+        <translation type="unfinished">kopyalar</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1007"/>
+        <source>Core ID</source>
+        <translation type="unfinished">Nüvə İD-si</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1008"/>
+        <source>CPU architecture</source>
+        <translation type="unfinished">Mərkəzi Prosessor arxitekturası</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1009"/>
+        <source>CPU Family</source>
+        <translation type="unfinished">Mərkəzi prosessor ailəsi</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1010"/>
+        <source>CPU ID</source>
+        <translation type="unfinished">Mərkəzi Prosessor ID-si</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1011"/>
+        <source>CPU implementer</source>
+        <translation type="unfinished">Mərkəzi Prosessor icraçısı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1012"/>
+        <source>CPU part</source>
+        <translation type="unfinished">Mərkəzi Prosessor bölümü</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1013"/>
+        <source>CPU revision</source>
+        <translation type="unfinished">Mərkəzi Prosessor buraxılışı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1014"/>
+        <source>CPU variant</source>
+        <translation type="unfinished">Mərkəzi Prosessor variantı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1015"/>
+        <source>critical-action</source>
+        <translation type="unfinished">kritik əməl</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1016"/>
+        <source>Currently Installed Language</source>
+        <translation type="unfinished">Hal-hazırda quraşdırılan dil</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1017"/>
+        <source>Current Resolution</source>
+        <translation type="unfinished">Mövcud görüntü imkanı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1018"/>
+        <source>daemon-version</source>
+        <translation type="unfinished">fon xidməti versiyası</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1019"/>
+        <source>Data Width</source>
+        <translation type="unfinished">Verilənlərin genişliyi</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1020"/>
+        <source>Date</source>
+        <translation type="unfinished">Tarix</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1021"/>
+        <source>description</source>
+        <translation type="unfinished">təsviri</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1022"/>
         <source>Description</source>
         <translation type="unfinished">Təsviri</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="335"/>
-        <source>Revision</source>
-        <translation type="unfinished"></translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1023"/>
+        <source>Design Capacity</source>
+        <translation type="unfinished">Tərtibat bacarığı</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="336"/>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1024"/>
+        <source>Design Voltage</source>
+        <translation type="unfinished">Layihə gərginliyi</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1025"/>
+        <source>Device</source>
+        <translation type="unfinished">Cihaz</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1026"/>
+        <source>Device Class</source>
+        <translation type="unfinished">Cihaz sinifi</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1027"/>
+        <source>Device File</source>
+        <translation type="unfinished">Cihaz faylı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1028"/>
+        <source>Device Files</source>
+        <translation type="unfinished">Cihaz faylları</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1029"/>
+        <source>Device Name</source>
+        <translation type="unfinished">Cihazın adı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1030"/>
+        <source>Device Number</source>
+        <translation type="unfinished">Cihazın nomrəsi</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1031"/>
+        <source>DigitalOutput</source>
+        <translation type="unfinished">RəqəmsalÇıxış</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1032"/>
+        <source>Disable</source>
+        <translation type="unfinished">Söndürmək</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1033"/>
+        <source>Discoverable</source>
+        <translation type="unfinished">Tapıla bilən</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1034"/>
+        <source>Discovering</source>
+        <translation type="unfinished">Aşkarlanır</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1035"/>
+        <source>Display Input</source>
+        <translation type="unfinished">Ekran girişi</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1036"/>
+        <source>Display Output</source>
+        <translation type="unfinished">Cihaz çıxışı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1037"/>
+        <source>Display Ratio</source>
+        <translation type="unfinished">Görüntü nisbəti</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1038"/>
+        <source>DP</source>
+        <translation type="unfinished">DP</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1039"/>
+        <source>Driver</source>
+        <translation type="unfinished">Sürücü</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1040"/>
+        <source>Driver Activation Cmd</source>
+        <translation type="unfinished">Sürücünü aktivləşdirmə əmri</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1041"/>
+        <source>Driver Modules</source>
+        <translation type="unfinished">Sürücü modulları</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1042"/>
+        <source>Driver Status</source>
+        <translation type="unfinished">Sürücünün vəziyyəti</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1043"/>
+        <source>Driver Version</source>
+        <translation type="unfinished">Sürücü versiyası</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1044"/>
+        <source>Duplex</source>
+        <translation type="unfinished">İkili</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1045"/>
+        <source>DVI</source>
+        <translation type="unfinished">DVI</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1046"/>
+        <source>eDP</source>
+        <translation type="unfinished">eDP</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1047"/>
+        <source>EGL client APIs</source>
+        <translation type="unfinished">EGL müştəri APİ-ləri</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1048"/>
+        <source>EGL version</source>
+        <translation type="unfinished">EGL versiyası</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1049"/>
+        <source>energy</source>
+        <translation type="unfinished">enerji</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1050"/>
+        <source>energy-empty</source>
+        <translation type="unfinished">enerji boşalıb</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1051"/>
+        <source>energy-full</source>
+        <translation type="unfinished">enerji dolu</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1052"/>
+        <source>energy-full-design</source>
+        <translation type="unfinished">tam dolma tərtibatı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1053"/>
+        <source>energy-rate</source>
+        <translation type="unfinished">enerji dəyəri</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1054"/>
+        <source>Error Correction Type</source>
+        <translation type="unfinished">Xəta düzəlmə növü</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1055"/>
+        <source>Error Information Handle</source>
+        <translation type="unfinished">Xəta məlumatı tanıdılması</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1056"/>
+        <source>EV</source>
+        <translation type="unfinished">EV</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1057"/>
+        <source>Extensions</source>
+        <translation type="unfinished">Əlavələr</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1058"/>
+        <source>Family</source>
+        <translation type="unfinished">Ailə</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1059"/>
+        <source>Features</source>
+        <translation type="unfinished">İmkanlar</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1060"/>
+        <source>Firmware</source>
+        <translation type="unfinished">Mikroproqram</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1061"/>
+        <source>Firmware Revision</source>
+        <translation type="unfinished">Mikroproqram buraxılışı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1062"/>
+        <source>Firmware Version</source>
+        <translation type="unfinished">Mikroproqram versiyası</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1063"/>
+        <source>Flags</source>
+        <translation type="unfinished">Bayraqlar</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1064"/>
+        <source>Form Factor</source>
+        <translation type="unfinished">Formfaktor</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1065"/>
+        <source>GDDR capacity</source>
+        <translation type="unfinished">GDDR həcmi</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1066"/>
+        <source>Geometry (Logical)</source>
+        <translation type="unfinished">Geometriya (Məntiqi)</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1067"/>
+        <source>GLSL version</source>
+        <translation type="unfinished">GLSL versiyası</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1068"/>
+        <source>GL version</source>
+        <translation type="unfinished">GL versiyası</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1069"/>
+        <source>GPU type</source>
+        <translation type="unfinished">Qrafik Prosessor növü</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1070"/>
+        <source>GPU vendor</source>
+        <translation type="unfinished">Qrafik Prosessor istehsalçısı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1071"/>
+        <source>Graphics Memory</source>
+        <translation type="unfinished">Qrafik yaddaş</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1072"/>
+        <source>guid</source>
+        <translation type="unfinished">guid</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1073"/>
+        <source>Handlers</source>
+        <translation type="unfinished">İcraçılar</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1074"/>
+        <source>Hardware Class</source>
+        <translation type="unfinished">Avadanlıq sinfi</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1075"/>
+        <source>has history</source>
+        <translation type="unfinished">jurnal var</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1076"/>
+        <source>has statistics</source>
+        <translation type="unfinished">statistikalar var</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1077"/>
+        <source>HCI Version</source>
+        <translation type="unfinished">HCİ versiyas</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1078"/>
+        <source>HDMI</source>
+        <translation type="unfinished">HDMI</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1079"/>
+        <source>Height</source>
+        <translation type="unfinished">Hündürlük</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1080"/>
+        <source>icon-name</source>
+        <translation type="unfinished">nişan adı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1081"/>
+        <source>Input/Output</source>
+        <translation type="unfinished">Giriş/Çıxış</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1082"/>
+        <source>Installable Languages</source>
+        <translation type="unfinished">Quraşdırılmış Dillər</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1083"/>
+        <source>Interface</source>
+        <translation type="unfinished">İnterfeys</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1084"/>
+        <source>Interface Type</source>
+        <translation type="unfinished">İnterfeys növü</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1085"/>
+        <source>ioport</source>
+        <translation type="unfinished">internet port</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1086"/>
+        <source>IO Port</source>
+        <translation type="unfinished">Giriş/Çıxış portu</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1087"/>
+        <source>IP</source>
+        <translation type="unfinished">İP</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1088"/>
+        <source>IRQ</source>
+        <translation type="unfinished">IRQ</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1089"/>
+        <source>job-cancel-after</source>
+        <translation type="unfinished">tapşırıq bundan sonra ləğv edildi</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1090"/>
+        <source>job-hold-until</source>
+        <translation type="unfinished">tapşırığı, buna qədər təxirə salmaq</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1091"/>
+        <source>job-priority</source>
+        <translation type="unfinished">iş üstünlüyü</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1092"/>
         <source>KernelModeDriver</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="346"/>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1093"/>
+        <source>KEY</source>
+        <translation type="unfinished">AÇAR</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1094"/>
+        <source>L1d Cache</source>
+        <translation type="unfinished">L1d keş</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1095"/>
+        <source>L1i Cache</source>
+        <translation type="unfinished">L1i keşi</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1096"/>
+        <source>L2 Cache</source>
+        <translation type="unfinished">L2 keş</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1097"/>
+        <source>L3 Cache</source>
+        <translation type="unfinished">L3 keş</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1098"/>
+        <source>L4 Cache</source>
+        <translation type="unfinished">L2 keş {4 ?}</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1099"/>
+        <source>Language Description Format</source>
+        <translation type="unfinished">Dil təsviri formatı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1100"/>
+        <source>latency</source>
+        <translation type="unfinished">gecikmə</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1101"/>
+        <source>Latency</source>
+        <translation type="unfinished">Gecikmə</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1102"/>
+        <source>lid-is-closed</source>
+        <translation type="unfinished">qapaq bağlıdır</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1103"/>
+        <source>lid-is-present</source>
+        <translation type="unfinished">qapaq mövcuddur</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1104"/>
+        <source>Link</source>
+        <translation type="unfinished">Əlaqələndirmə</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1105"/>
+        <source>Link mode</source>
+        <translation type="unfinished">Əlaqələndirmə rejimi</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1106"/>
+        <source>Link policy</source>
+        <translation type="unfinished">Əlaqələndirmə siyasəti</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1107"/>
+        <source>LMP Version</source>
+        <translation type="unfinished">LMP versiyası</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1108"/>
+        <source>Location</source>
+        <translation type="unfinished">Yeri</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1109"/>
+        <source>Location In Chassis</source>
+        <translation type="unfinished">Ana gövdədəki yeri</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1110"/>
+        <source>Locator</source>
+        <translation type="unfinished">Lokator</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1111"/>
+        <source>Lock</source>
+        <translation type="unfinished">Kilidləmək</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1112"/>
+        <source>logical name</source>
+        <translation type="unfinished">məntiqi ad</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1113"/>
+        <source>Logical Name</source>
+        <translation type="unfinished">Məntiqi ad</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1114"/>
+        <source>logicalsectorsize</source>
+        <translation type="unfinished">məntiqi sektor ölçüsü</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1115"/>
+        <source>Logical Size</source>
+        <translation type="unfinished">Məntiqi ölçü</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1116"/>
+        <source>MAC Address</source>
+        <translation type="unfinished">MAC ünvanı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1117"/>
+        <source>marker-change-time</source>
+        <translation type="unfinished">markerin dəyişmə vaxtı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1118"/>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1244"/>
+        <source>Max Frequency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1119"/>
+        <source>Maximum Capacity</source>
+        <translation type="unfinished">Maksimum tutum</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1120"/>
+        <source>Maximum Current</source>
+        <translation type="unfinished">Maksimum cərəyan</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1121"/>
+        <source>Maximum Power</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1122"/>
+        <source>Maximum Rate</source>
+        <translation type="unfinished">Maksimum dərəcədə</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1123"/>
+        <source>Maximum Resolution</source>
+        <translation type="unfinished">Maksimum görüntü imkanı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1124"/>
+        <source>Maximum Voltage</source>
+        <translation type="unfinished">Maksimum gərginlik</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1125"/>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1245"/>
+        <source>Media Type</source>
+        <translation type="unfinished">Daşıyıcının növü</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1126"/>
+        <source>Memory</source>
+        <translation type="unfinished">Yaddaş</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1127"/>
         <source>Memory Address</source>
-        <translation>Yaddaş ünvanı</translation>
+        <translation type="unfinished">Yaddaş ünvanı</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="347"/>
-        <source>IRQ</source>
-        <translation>IRQ</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1128"/>
+        <source>Memory Operating Mode Capability</source>
+        <translation type="unfinished">Yaddaşın işləmə rejimi imkanı</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="365"/>
-        <source>Unavailable</source>
-        <translation>Əlçatmaz</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1129"/>
+        <source>Memory Subsystem Controller Manufacturer ID</source>
+        <translation type="unfinished">Yaddaş alt sistem nəzarətçisi məlumatları</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="369"/>
-        <source>Disable</source>
-        <translation>Söndürmək</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1130"/>
+        <source>Memory Subsystem Controller Product ID</source>
+        <translation type="unfinished">Yaddaş alt sistem nəzarətçisinin İD-si</translation>
     </message>
-</context>
-<context>
-    <name>DeviceBaseInfo</name>
     <message>
-        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="624"/>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1131"/>
+        <source>Memory Technology</source>
+        <translation type="unfinished">Yaddaş texnologiyası</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1132"/>
+        <source>Minimum Resolution</source>
+        <translation type="unfinished">Minimum görüntü imkanı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1133"/>
+        <source>Minimum Voltage</source>
+        <translation type="unfinished">Minimum gərginlik</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1134"/>
+        <source>Modalias</source>
+        <translation type="unfinished">Bağlama modu</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1136"/>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1137"/>
+        <source>Module Alias</source>
+        <translation type="unfinished">Modulun alternativ adı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1138"/>
+        <source>Module Manufacturer ID</source>
+        <translation type="unfinished">Modul istehsalçısı kimliyi</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1139"/>
+        <source>Module Product ID</source>
+        <translation type="unfinished">Modulun məhsul İD-si</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1140"/>
+        <source>MSC</source>
+        <translation type="unfinished">MSC</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1141"/>
+        <source>Multicast</source>
+        <translation type="unfinished">Çoxsaylı yayım</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1142"/>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1246"/>
         <source>Name</source>
         <translation>Adı</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="625"/>
-        <source>Vendor</source>
-        <translation>İstehsalçı</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1143"/>
+        <source>native-path</source>
+        <translation type="unfinished">yerli yol</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="626"/>
-        <source>Model</source>
-        <translation>Modeli</translation>
-    </message>
-</context>
-<context>
-    <name>DeviceBios</name>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="243"/>
-        <source>Vendor</source>
-        <translation>İstehsalçı</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1144"/>
+        <source>Negotiation Rate</source>
+        <translation type="unfinished">Razılaşma dərəcəsi</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="244"/>
-        <source>Version</source>
-        <translation>Versiya</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1145"/>
+        <source>network</source>
+        <translation type="unfinished">şəbəkə</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="245"/>
-        <source>Chipset</source>
-        <translation>Mikrosxem dəsti</translation>
-    </message>
-</context>
-<context>
-    <name>DeviceBluetooth</name>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="234"/>
-        <source>Name</source>
-        <translation>Ad</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1146"/>
+        <source>Non-Volatile Size</source>
+        <translation type="unfinished">Dəyişməz ölçü</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="235"/>
-        <source>Vendor</source>
-        <translation>İstehsalçı</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1147"/>
+        <source>Number Of Devices</source>
+        <translation type="unfinished">Cihazların sayı</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="236"/>
-        <source>Version</source>
-        <translation>Versiya</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1148"/>
+        <source>Number Of Power Cords</source>
+        <translation type="unfinished">Gec kabellərinin sayı</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="237"/>
-        <source>Model</source>
-        <translation>Model</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1149"/>
+        <source>number-up</source>
+        <translation type="unfinished">nömrələnmə</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="243"/>
-        <source>Module Alias</source>
-        <translation type="unfinished">Modulun alternativ adı</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1150"/>
+        <source>OEM Information</source>
+        <translation type="unfinished">OEM məlumatı</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="244"/>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1151"/>
+        <source>on-battery</source>
+        <translation type="unfinished">batareyadan</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1152"/>
+        <source>online</source>
+        <translation type="unfinished">onlayn</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1153"/>
+        <source>orientation-requested</source>
+        <translation type="unfinished">istiqamət tələb edilir</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1154"/>
+        <source>Packet type</source>
+        <translation type="unfinished">Paket növü</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1155"/>
+        <source>Pairable</source>
+        <translation type="unfinished">Qoşulabilən</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1156"/>
+        <source>Part Number</source>
+        <translation type="unfinished">Hissə nömrəsi</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1157"/>
+        <source>percentage</source>
+        <translation type="unfinished">faiz</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1158"/>
+        <source>Phys</source>
+        <translation type="unfinished">Fiz</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1159"/>
+        <source>physical id</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1160"/>
         <source>Physical ID</source>
         <translation type="unfinished">Fiziki İD</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="245"/>
-        <source>Speed</source>
-        <translation>Sürət</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1161"/>
+        <source>Physical Memory Array</source>
+        <translation type="unfinished">Fiziki yaddaş düzümü</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="246"/>
-        <source>Maximum Power</source>
-        <translation>Maksimum güc</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1162"/>
+        <source>Port</source>
+        <translation type="unfinished">Port</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="247"/>
-        <source>Driver Version</source>
-        <translation>Sürücü versiyası</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1163"/>
+        <source>Powered</source>
+        <translation type="unfinished">İşləyən</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="248"/>
-        <source>Driver</source>
-        <translation>Sürücü</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1164"/>
+        <source>power supply</source>
+        <translation type="unfinished">enerji təhcizatı</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="249"/>
-        <source>Capabilities</source>
-        <translation>İmkanlar</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1165"/>
+        <source>Power Supply State</source>
+        <translation type="unfinished">Enerji təhcizatı vəziyyəti</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="250"/>
-        <source>Bus Info</source>
-        <translation>Kanal haqqında məlumatlar</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1166"/>
+        <source>Primary Monitor</source>
+        <translation type="unfinished">İlkin monitor</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="251"/>
-        <source>Logical Name</source>
-        <translation>Məntiqi ad</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1167"/>
+        <source>print-color-mode</source>
+        <translation type="unfinished">rəngli çap növü</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="252"/>
-        <source>MAC Address</source>
-        <translation>MAC ünvanı</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1168"/>
+        <source>printer-is-accepting-jobs</source>
+        <translation type="unfinished">printer işi qəbul edir</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="264"/>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1169"/>
+        <source>printer-is-shared</source>
+        <translation type="unfinished">printer paylaşılandır</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1170"/>
+        <source>printer-is-temporary</source>
+        <translation type="unfinished">printer müvəqqətidir</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1171"/>
+        <source>printer-make-and-model</source>
+        <translation type="unfinished">printer istehsalçısı və modeli</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1172"/>
+        <source>printer-state-change-time</source>
+        <translation type="unfinished">printerin vəziyyətinin dəyişmə vaxtı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1173"/>
+        <source>printer-state-reasons</source>
+        <translation type="unfinished">printerin vəziyyətinin səbəbləri</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1174"/>
+        <source>printer-type</source>
+        <translation type="unfinished">çap növü</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1175"/>
+        <source>printer-uri-supported</source>
+        <translation type="unfinished">printer ünvanı dəstəyi</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1176"/>
+        <source>product</source>
+        <translation type="unfinished">məhsul</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1177"/>
+        <source>Product Date</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1178"/>
+        <source>Product Name</source>
+        <translation type="unfinished">Məhsulun adı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1179"/>
+        <source>PROP</source>
+        <translation type="unfinished">PROP</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1180"/>
+        <source>Rank</source>
+        <translation type="unfinished">Dərəcə</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1181"/>
+        <source>rechargeable</source>
+        <translation type="unfinished">təkrar doldurulabilən</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1182"/>
+        <source>Refresh Rate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1183"/>
+        <source>Release date</source>
+        <translation type="unfinished">Buraxılış tarixi</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1184"/>
+        <source>Release Date</source>
+        <translation type="unfinished">Buraxılış tarixi</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1185"/>
+        <source>Revision</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1186"/>
+        <source>ROM Size</source>
+        <translation type="unfinished">ROM ölçüsü</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1187"/>
+        <source>Rotation Rate</source>
+        <translation type="unfinished">Dönmə dərəcəsi</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1188"/>
+        <source>Runtime Size</source>
+        <translation type="unfinished">İcraolunma vaxt ölçüsü</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1189"/>
+        <source>SBDS Chemistry</source>
+        <translation type="unfinished">SBDS yığımı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1190"/>
+        <source>SBDS Manufacture Date</source>
+        <translation type="unfinished">SBDS istehsal tarixi</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1191"/>
+        <source>SBDS Serial Number</source>
+        <translation type="unfinished">SBDS seriya nömrəsi</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1192"/>
+        <source>SBDS Version</source>
+        <translation type="unfinished">SBDS Versiyası</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1193"/>
+        <source>SCO MTU</source>
+        <translation type="unfinished">SCO MTU</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1194"/>
+        <source>sectorsize</source>
+        <translation type="unfinished">sektor ölçüsü</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1195"/>
+        <source>Security Status</source>
+        <translation type="unfinished">Təhlükəsizlik vəziyyəti</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1196"/>
+        <source>Serial ID</source>
+        <translation type="unfinished">Seriya İD-si</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1197"/>
+        <source>Serial Number</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1198"/>
+        <source>Service Classes</source>
+        <translation type="unfinished">Xidmət sinifləri</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1199"/>
+        <source>Set</source>
+        <translation type="unfinished">Ayarlamaq</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1200"/>
+        <source>Shared</source>
+        <translation type="unfinished">Paylaşılan</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1201"/>
+        <source>sides</source>
+        <translation type="unfinished">tərəflər</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1202"/>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1247"/>
+        <source>Size</source>
+        <translation type="unfinished">Ölçü</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1203"/>
+        <source>SKU Number</source>
+        <translation type="unfinished">SKU nömrəsi</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1204"/>
+        <source>Slot</source>
+        <translation type="unfinished">Yuva</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1205"/>
+        <source>SMBIOS Version</source>
+        <translation type="unfinished">SMBIOS Versiyası</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1206"/>
+        <source>state</source>
+        <translation type="unfinished">vəziyyət</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1207"/>
+        <source>status</source>
+        <translation type="unfinished">status</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1208"/>
+        <source>Status</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1209"/>
+        <source>Stepping</source>
+        <translation type="unfinished">Addımlama</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1210"/>
+        <source>SubDevice</source>
+        <translation type="unfinished">AltCihaz</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1211"/>
+        <source>SubVendor</source>
+        <translation type="unfinished">Podratçı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1212"/>
+        <source>Subversion</source>
+        <translation type="unfinished">Alt versiya</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1213"/>
+        <source>Support Resolution</source>
+        <translation type="unfinished">Dəstəklənən görüntü imkanı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1214"/>
+        <source>Sysfs</source>
+        <translation type="unfinished">Sysfs</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1215"/>
+        <source>SysFS_Path</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1216"/>
+        <source>System Information</source>
+        <translation type="unfinished">Sistem haqqında</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1217"/>
+        <source>technology</source>
+        <translation type="unfinished">texnologiya</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1218"/>
+        <source>temperature</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1219"/>
+        <source>Temperature</source>
+        <translation type="unfinished">Temperatur</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1220"/>
+        <source>Thermal State</source>
+        <translation type="unfinished">Termal vəziyyəti</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1221"/>
+        <source>Threads</source>
+        <translation type="unfinished">Axınlar</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1222"/>
+        <source>Total Width</source>
+        <translation type="unfinished">Ümumi genişlik</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1223"/>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1249"/>
+        <source>Type</source>
+        <translation type="unfinished">Növ</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1224"/>
+        <source>Type Detail</source>
+        <translation type="unfinished">Növ təfərrüatları</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1225"/>
         <source>Unavailable</source>
-        <translation>Əlçatmaz</translation>
+        <translation type="unfinished">Əlçatmaz</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="268"/>
-        <source>Disable</source>
-        <translation>Söndürmək</translation>
-    </message>
-</context>
-<context>
-    <name>DeviceCdrom</name>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="128"/>
-        <source>Name</source>
-        <translation>Ad</translation>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1226"/>
+        <source>Uniq</source>
+        <translation type="unfinished">Uniq</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="129"/>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1227"/>
+        <source>updated</source>
+        <translation type="unfinished">yenilənmiş</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1228"/>
+        <source>URI</source>
+        <translation type="unfinished">URİ</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1229"/>
+        <source>UUID</source>
+        <translation type="unfinished">UUID</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1230"/>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1250"/>
         <source>Vendor</source>
         <translation>İstehsalçı</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="130"/>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1231"/>
+        <source>Version</source>
+        <translation type="unfinished">Versiya</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1232"/>
+        <source>VGA</source>
+        <translation type="unfinished">VGA</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1233"/>
+        <source>Virtualization</source>
+        <translation type="unfinished">Vizuallaşdırma</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1234"/>
+        <source>Volatile Size</source>
+        <translation type="unfinished">Dəyişkən ölçü</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1235"/>
+        <source>voltage</source>
+        <translation type="unfinished">gərginlik</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1236"/>
+        <source>Voltage</source>
+        <translation type="unfinished">Gərginlik</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1237"/>
+        <source>Wake-up Type</source>
+        <translation type="unfinished">Oyatma növü</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1238"/>
+        <source>warning-level</source>
+        <translation type="unfinished">xəbərdarləq səviyyəsi</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1239"/>
+        <source>Width</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1240"/>
+        <source>battery</source>
+        <translation type="unfinished">batareya</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1241"/>
+        <source>inch</source>
+        <translation type="unfinished">düym</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1243"/>
+        <source>Frequency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1248"/>
+        <source>Speed</source>
+        <translation type="unfinished">Sürət</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1252"/>
+        <source>Max Boost Clock</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1253"/>
+        <source>Unknown</source>
+        <translation type="unfinished">Naməlum</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1254"/>
+        <source>SSD</source>
+        <translation type="unfinished">SSD</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1255"/>
+        <source>HDD</source>
+        <translation type="unfinished">HDD</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1135"/>
         <source>Model</source>
         <translation>Modeli</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="131"/>
-        <source>Version</source>
-        <translation>Versiya</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="132"/>
-        <source>Bus Info</source>
-        <translation>Kanal haqqında məlumatlar</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="133"/>
-        <source>Capabilities</source>
-        <translation>İmkanlar</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="134"/>
-        <source>Driver</source>
-        <translation>Sürücü</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="135"/>
-        <source>Maximum Power</source>
-        <translation>Maksimum Güc</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="136"/>
-        <source>Speed</source>
-        <translation>Sürət</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="141"/>
-        <source>Module Alias</source>
-        <translation type="unfinished">Modulun alternativ adı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="142"/>
-        <source>Physical ID</source>
-        <translation type="unfinished">Fiziki İD</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="153"/>
-        <source>Unavailable</source>
-        <translation>Əlçatmaz</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="157"/>
-        <source>Disable</source>
-        <translation>Söndürmək</translation>
-    </message>
-</context>
-<context>
-    <name>DeviceComputer</name>
-    <message>
-        <location filename="../src/DeviceManager/DeviceComputer.cpp" line="163"/>
-        <source>Name</source>
-        <translation>Ad</translation>
     </message>
 </context>
 <context>
     <name>DeviceCpu</name>
     <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="11"/>
+        <source>One</source>
+        <translation type="unfinished">Bir</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="12"/>
+        <source>Two</source>
+        <translation type="unfinished">İki</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="13"/>
+        <source>Three</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="14"/>
+        <source>Four</source>
+        <translation type="unfinished">Dörd</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="15"/>
+        <source>Five</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="16"/>
+        <source>Six</source>
+        <translation type="unfinished">Altı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="17"/>
+        <source>Seven</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="18"/>
+        <source>Eight</source>
+        <translation type="unfinished">Səkkiz</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="19"/>
+        <source>Nine</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="20"/>
+        <source>Ten</source>
+        <translation type="unfinished">On</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="21"/>
+        <source>Eleven</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="22"/>
+        <source>Twelve</source>
+        <translation type="unfinished">On iki</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="23"/>
+        <source>Thirteen</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="24"/>
+        <source>Fourteen</source>
+        <translation type="unfinished">On dörd</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="25"/>
+        <source>Fifteen</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="26"/>
+        <source>Sixteen</source>
+        <translation type="unfinished">On altı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="27"/>
+        <source>Seventeen</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="28"/>
+        <source>Eighteen</source>
+        <translation type="unfinished">On səkkiz</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="29"/>
+        <source>Nineteen</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="30"/>
+        <source>Twenty</source>
+        <translation type="unfinished">İyirmi</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="31"/>
+        <source>Twenty-one</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="32"/>
+        <source>Twenty-two</source>
+        <translation type="unfinished">İyirmi iki</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="33"/>
+        <source>Twenty-three</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="34"/>
+        <source>Twenty-four</source>
+        <translation type="unfinished">İyirmi dörd</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="35"/>
+        <source>Twenty-five</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="36"/>
+        <source>Twenty-six</source>
+        <translation type="unfinished">İyirmi altı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="37"/>
+        <source>Twenty-seven</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="38"/>
+        <source>Twenty-eight</source>
+        <translation type="unfinished">İyirmi səkkiz</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="39"/>
+        <source>Twenty-nine</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="40"/>
+        <source>Thirty</source>
+        <translation type="unfinished">Otuz</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="41"/>
+        <source>Thirty-one</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="42"/>
+        <source>Thirty-two</source>
+        <translation type="unfinished">Otuz iki</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="43"/>
+        <source>Thirty-three</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="44"/>
+        <source>Thirty-four</source>
+        <translation type="unfinished">Otuz dörd</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="45"/>
+        <source>Thirty-five</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="46"/>
+        <source>Thirty-six</source>
+        <translation type="unfinished">Otuz altı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="47"/>
+        <source>Thirty-seven</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="48"/>
+        <source>Thirty-eight</source>
+        <translation type="unfinished">Otuz səkkiz</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="49"/>
+        <source>Thirty-nine</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="50"/>
+        <source>Forty</source>
+        <translation type="unfinished">Qırx</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="51"/>
+        <source>Forty-one</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="52"/>
+        <source>Forty-two</source>
+        <translation type="unfinished">Qirx iki</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="53"/>
+        <source>Forty-three</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="54"/>
+        <source>Forty-four</source>
+        <translation type="unfinished">Qırx dörd</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="55"/>
+        <source>Forty-five</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="56"/>
+        <source>Forty-six</source>
+        <translation type="unfinished">Qırx altı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="57"/>
+        <source>Forty-seven</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="58"/>
+        <source>Forty-eight</source>
+        <translation type="unfinished">Qırx səkkiz</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="59"/>
+        <source>Forty-nine</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="60"/>
+        <source>Fifty</source>
+        <translation type="unfinished">Əlli</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="61"/>
+        <source>Fifty-one</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="62"/>
+        <source>Fifty-two</source>
+        <translation type="unfinished">Əlli iki</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="63"/>
+        <source>Fifty-three</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="64"/>
+        <source>Fifty-four</source>
+        <translation type="unfinished">Əlli dörd</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="65"/>
+        <source>Fifty-five</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="66"/>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="283"/>
-        <source>Name</source>
-        <translation>Ad</translation>
+        <source>Fifty-six</source>
+        <translation type="unfinished">Əlli altı</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="67"/>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="284"/>
-        <source>Vendor</source>
-        <translation>İstehsalçı</translation>
+        <source>Fifty-seven</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="68"/>
-        <source>CPU ID</source>
-        <translation>Mərkəzi Prosessor ID-si</translation>
+        <source>Fifty-eight</source>
+        <translation type="unfinished">Əlli səkkiz</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="69"/>
-        <source>Core ID</source>
-        <translation>Nüvə İD-si</translation>
+        <source>Fifty-nine</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="70"/>
-        <source>Threads</source>
-        <translation>Axınlar</translation>
+        <source>Sixty</source>
+        <translation type="unfinished">Altmış</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="71"/>
+        <source>Sixty-one</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="72"/>
+        <source>Sixty-two</source>
+        <translation type="unfinished">Altmış iki</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="73"/>
-        <source>BogoMIPS</source>
-        <translation>BogoMIPS</translation>
+        <source>Sixty-three</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="74"/>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="286"/>
-        <source>Architecture</source>
-        <translation>Arxitektura</translation>
+        <source>Sixty-four</source>
+        <translation type="unfinished">Altmış dörd</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="75"/>
-        <source>CPU Family</source>
-        <translation>Mərkəzi prosessor ailəsi</translation>
+        <source>Sixty-five</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="76"/>
-        <source>Model</source>
-        <translation>Model</translation>
+        <source>Sixty-six</source>
+        <translation type="unfinished">Altmış altı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="77"/>
+        <source>Sixty-seven</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="78"/>
+        <source>Sixty-eight</source>
+        <translation type="unfinished">Altmış səkkiz</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="79"/>
+        <source>Sixty-nine</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="80"/>
+        <source>Seventy</source>
+        <translation type="unfinished">Yetmiş</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="81"/>
+        <source>Seventy-one</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="82"/>
+        <source>Seventy-two</source>
+        <translation type="unfinished">Yetmiş iki</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="83"/>
+        <source>Seventy-three</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="84"/>
+        <source>Seventy-four</source>
+        <translation type="unfinished">Yetmiş dörd</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="85"/>
+        <source>Seventy-five</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="86"/>
+        <source>Seventy-six</source>
+        <translation type="unfinished">Yetmiş altı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="87"/>
+        <source>Seventy-seven</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="88"/>
+        <source>Seventy-eight</source>
+        <translation type="unfinished">Yetmiş səkkiz</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="89"/>
+        <source>Seventy-nine</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="90"/>
+        <source>Eighty</source>
+        <translation type="unfinished">Səksən</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="91"/>
+        <source>Eighty-one</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="92"/>
+        <source>Eighty-two</source>
+        <translation type="unfinished">Səksən iki</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="93"/>
+        <source>Eighty-three</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="94"/>
+        <source>Eighty-four</source>
+        <translation type="unfinished">Səksən dörd</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="95"/>
+        <source>Eighty-five</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="96"/>
+        <source>Eighty-six</source>
+        <translation type="unfinished">Səksən altı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="97"/>
+        <source>Eighty-seven</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="98"/>
+        <source>Eighty-eight</source>
+        <translation type="unfinished">Səksən səkkiz</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="99"/>
+        <source>Eighty-nine</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="100"/>
+        <source>Ninety</source>
+        <translation type="unfinished">Doxsan</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="101"/>
+        <source>Ninety-one</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="102"/>
+        <source>Ninety-two</source>
+        <translation type="unfinished">Doxsan iki</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="103"/>
+        <source>Ninety-three</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="104"/>
+        <source>Ninety-four</source>
+        <translation type="unfinished">Doxsan dörd</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="105"/>
+        <source>Ninety-five</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="106"/>
+        <source>Ninety-six</source>
+        <translation type="unfinished">Doxsan altı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="107"/>
+        <source>Ninety-seven</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="108"/>
+        <source>Ninety-eight</source>
+        <translation type="unfinished">Dozsan səkkiz</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="109"/>
+        <source>Ninety-nine</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="110"/>
+        <source>One hundred</source>
+        <translation type="unfinished">Yüz</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="111"/>
+        <source>One hundred and one</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="112"/>
+        <source>One hundred and Two</source>
+        <translation type="unfinished">Yüz iki</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="113"/>
+        <source>One hundred and three</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="114"/>
+        <source>One hundred and four</source>
+        <translation type="unfinished">Yüz dörd</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="115"/>
+        <source>One hundred and five</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="116"/>
+        <source>One hundred and Six</source>
+        <translation type="unfinished">Yüz altı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="117"/>
+        <source>One hundred and seven</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="118"/>
+        <source>One hundred and Eight</source>
+        <translation type="unfinished">Yüz səkkiz</translation>
+    </message>
+    <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="119"/>
+        <source>One hundred and nine</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="120"/>
+        <source>One hundred and Ten</source>
+        <translation type="unfinished">Yüz on</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="121"/>
+        <source>One hundred and eleven</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="122"/>
+        <source>One hundred and Twelve</source>
+        <translation type="unfinished">Yüz on iki</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="123"/>
+        <source>One hundred and thirteen</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="124"/>
+        <source>One hundred and Fourteen</source>
+        <translation type="unfinished">Yüz on dörd</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="125"/>
+        <source>One hundred and fifteen</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="126"/>
+        <source>One hundred and Sixteen</source>
+        <translation type="unfinished">Yüz on altı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="127"/>
+        <source>One hundred and seventeen</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="128"/>
+        <source>One hundred and Eighteen</source>
+        <translation type="unfinished">Yüz on səkkiz</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="129"/>
+        <source>One hundred and nineteen</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="130"/>
+        <source>One hundred and Twenty</source>
+        <translation type="unfinished">Yüz iyirmi</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="131"/>
+        <source>One hundred and twenty-one</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="132"/>
+        <source>One hundred and Twenty-two</source>
+        <translation type="unfinished">Yüz iyirmi iki</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="133"/>
+        <source>One hundred and twenty-three</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="134"/>
+        <source>One hundred and Twenty-four</source>
+        <translation type="unfinished">Yüz iyirmi dörd</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="135"/>
+        <source>One hundred and twenty-five</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="136"/>
+        <source>One hundred and Twenty-six</source>
+        <translation type="unfinished">Yüz iyirmi altı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="137"/>
+        <source>One hundred and twenty-seven</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="138"/>
+        <source>One hundred and Twenty-eight</source>
+        <translation type="unfinished">Yüz iyirmi səkkiz</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="139"/>
+        <source>One hundred and Ninety-two</source>
+        <translation type="unfinished">Bir yüz və Dixsan iki</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="140"/>
+        <source>Two hundred and fifty-six</source>
+        <translation type="unfinished">İki yüz əlli altı</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="296"/>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="307"/>
         <source>Processor</source>
         <translation>Prosessor</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="117"/>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="305"/>
         <source>Core(s)</source>
         <translation>Nüvə(lər)</translation>
     </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="267"/>
-        <source>Virtualization</source>
-        <translation>Vizuallaşdırma</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="268"/>
-        <source>Flags</source>
-        <translation>Bayraqlar</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="269"/>
-        <source>Extensions</source>
-        <translation>Əlavələr</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="270"/>
-        <source>L3 Cache</source>
-        <translation>L3 keş</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="271"/>
-        <source>L2 Cache</source>
-        <translation>L2 keş</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="272"/>
-        <source>L1i Cache</source>
-        <translation>L1i keşi</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="273"/>
-        <source>L1d Cache</source>
-        <translation>L1d keş</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="274"/>
-        <source>Stepping</source>
-        <translation>Addımlama</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="285"/>
-        <source>Speed</source>
-        <translation>Sürət</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="154"/>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="72"/>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="285"/>
-        <source>Max Speed</source>
-        <translation>Maksimum sürət</translation>
-    </message>
 </context>
 <context>
-    <name>DeviceGpu</name>
+    <name>DeviceGenerator</name>
     <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="61"/>
-        <source>Name</source>
-        <translation>Ad</translation>
+        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1492"/>
+        <source>Model Name</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="62"/>
-        <source>Vendor</source>
-        <translation>İstehsalçı</translation>
+        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1496"/>
+        <source>Vendor ID</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="63"/>
-        <source>Model</source>
-        <translation>Model</translation>
+        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1500"/>
+        <source>Architecture</source>
+        <translation type="unfinished">Arxitektura</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="64"/>
-        <source>Version</source>
-        <translation>Versiya</translation>
+        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1504"/>
+        <source>CPU(s)</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="65"/>
-        <source>Graphics Memory</source>
-        <translation>Qrafik yaddaş</translation>
+        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1506"/>
+        <source>Thread(s)</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="296"/>
-        <source>Module Alias</source>
-        <translation type="unfinished">Modulun alternativ adı</translation>
+        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1515"/>
+        <source>L1d cache</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="297"/>
-        <source>Physical ID</source>
-        <translation>Fiziki İD</translation>
+        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1525"/>
+        <source>L1i cache</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="298"/>
-        <source>Memory Address</source>
-        <translation>Yaddaş ünvanı</translation>
+        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1535"/>
+        <source>L2 cache</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="299"/>
-        <source>IO Port</source>
-        <translation>Giriş/Çıxış portu</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="300"/>
-        <source>Bus Info</source>
-        <translation>Kanal haqqında məlumatlar</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="302"/>
-        <source>Maximum Resolution</source>
-        <translation>Maksimum görüntü imkanı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="303"/>
-        <source>Minimum Resolution</source>
-        <translation>Minimum görüntü imkanı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="305"/>
-        <source>Current Resolution</source>
-        <translation>Mövcud görüntü imkanı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="306"/>
-        <source>Driver</source>
-        <translation>Sürücü</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="307"/>
-        <source>Description</source>
-        <translation>Təsviri</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="309"/>
-        <source>DP</source>
-        <translation>DP</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="310"/>
-        <source>eDP</source>
-        <translation>eDP</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="311"/>
-        <source>HDMI</source>
-        <translation>HDMI</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="312"/>
-        <source>VGA</source>
-        <translation>VGA</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="313"/>
-        <source>DVI</source>
-        <translation>DVI</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="314"/>
-        <source>DigitalOutput</source>
-        <translation>RəqəmsalÇıxış</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="315"/>
-        <source>Display Output</source>
-        <translation>Cihaz çıxışı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="316"/>
-        <source>Capabilities</source>
-        <translation>İmkanlar</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="317"/>
-        <source>IRQ</source>
-        <translation>IRQ</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="329"/>
-        <source>Unavailable</source>
-        <translation>Əlçatmaz</translation>
-    </message>
-</context>
-<context>
-    <name>DeviceImage</name>
-    <message>
-        <location filename="../src/DeviceManager/DeviceImage.cpp" line="159"/>
-        <source>Name</source>
-        <translation>Ad</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceImage.cpp" line="160"/>
-        <source>Vendor</source>
-        <translation>İstehsalçı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceImage.cpp" line="161"/>
-        <source>Version</source>
-        <translation>Versiya</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceImage.cpp" line="162"/>
-        <source>Model</source>
-        <translation>Model</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceImage.cpp" line="163"/>
-        <source>Bus Info</source>
-        <translation>Kanal haqqında məlumatlar</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceImage.cpp" line="169"/>
-        <source>Module Alias</source>
-        <translation type="unfinished">Modulun alternativ adı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceImage.cpp" line="170"/>
-        <source>Physical ID</source>
-        <translation type="unfinished">Fiziki İD</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceImage.cpp" line="171"/>
-        <source>Speed</source>
-        <translation>Sürət</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceImage.cpp" line="172"/>
-        <source>Maximum Power</source>
-        <translation>Maksimum güc</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceImage.cpp" line="173"/>
-        <source>Driver</source>
-        <translation>Sürücü</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceImage.cpp" line="174"/>
-        <source>Capabilities</source>
-        <translation>İmkanlar</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceImage.cpp" line="176"/>
-        <source>Serial Number</source>
-        <translation>Seriya nömrəsi</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceImage.cpp" line="188"/>
-        <source>Unavailable</source>
-        <translation>Əlçatmaz</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceImage.cpp" line="192"/>
-        <source>Disable</source>
-        <translation>Söndürmək</translation>
-    </message>
-</context>
-<context>
-    <name>DeviceInput</name>
-    <message>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="444"/>
-        <source>Name</source>
-        <translation>Adı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="445"/>
-        <source>Vendor</source>
-        <translation>İstehsalçı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="446"/>
-        <source>Model</source>
-        <translation>Model</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="447"/>
-        <source>Interface</source>
-        <translation>İnterfeys</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="448"/>
-        <source>Bus Info</source>
-        <translation>Kanal haqqında məlumatlar</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="454"/>
-        <source>Module Alias</source>
-        <translation type="unfinished">Modulun alternativ adı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="455"/>
-        <source>Physical ID</source>
-        <translation type="unfinished">Fiziki İD</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="456"/>
-        <source>Speed</source>
-        <translation>Sürət</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="457"/>
-        <source>Maximum Current</source>
-        <translation>Maksimum cərəyan</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="458"/>
-        <source>Driver</source>
-        <translation>Sürücü</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="459"/>
-        <source>Capabilities</source>
-        <translation>İmkanlar</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="460"/>
-        <source>Version</source>
-        <translation>Versiya</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="472"/>
-        <source>Unavailable</source>
-        <translation>Əlçatmaz</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="476"/>
-        <source>Disable</source>
-        <translation>Söndürmək</translation>
+        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1545"/>
+        <source>L3 cache</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
     <name>DeviceManager</name>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="138"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="279"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1464"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1484"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1505"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1516"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1530"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1543"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1558"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1574"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="142"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="283"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1685"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1705"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1726"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1737"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1751"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1764"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1779"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1795"/>
         <source>Overview</source>
         <translation>İcmal</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="144"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="257"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1660"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="148"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="261"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1881"/>
         <source>CPU</source>
         <translation>Mərkəzi prosessor</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="149"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1663"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="153"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1884"/>
         <source>CPU quantity</source>
         <translation>Mərkəzi Prosessor sayı</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="160"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="258"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="164"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="262"/>
         <source>Motherboard</source>
         <translation>Ana plata</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="165"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="259"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="169"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="263"/>
         <source>Memory</source>
         <translation>Yaddaş</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="170"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="260"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="174"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="264"/>
         <source>Display Adapter</source>
         <translation>Ekran uzlaşdırıcısı</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="175"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="261"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="179"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="265"/>
         <source>Sound Adapter</source>
         <translation>Səs uzlaşdırıcısı</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="180"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="262"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="184"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="266"/>
         <source>Storage</source>
         <translation>Saxlama</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="185"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="263"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="189"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="267"/>
         <source>Other PCI Devices</source>
         <translation>Digər PCİ qurğular</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="190"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="264"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="194"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="268"/>
         <source>Battery</source>
         <translation>Batareya</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="201"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="265"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="205"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="269"/>
         <source>Bluetooth</source>
         <translation>Bluetooth</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="206"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="266"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="210"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="270"/>
         <source>Network Adapter</source>
         <translation>Şəbəkə uzlaşdırıcısı</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="217"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="267"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="221"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="271"/>
         <source>Mouse</source>
         <translation>Siçan</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="222"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="268"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="226"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="272"/>
         <source>Keyboard</source>
         <translation>Klaviatura</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="232"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="269"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="236"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="273"/>
         <source>Monitor</source>
         <translation>Monitor</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="236"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="270"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="240"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="274"/>
         <source>CD-ROM</source>
         <translation>CD-ROM</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="240"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="271"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="244"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="275"/>
         <source>Printer</source>
         <translation>Printer</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="244"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="272"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="248"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="276"/>
         <source>Camera</source>
         <translation>Kamera</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="248"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="273"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="252"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="277"/>
         <source>Other Devices</source>
         <comment>Other Input Devices</comment>
         <translation>Digər qurğular</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1470"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1534"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1565"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1691"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1755"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1786"/>
         <source>Device</source>
         <translation>Cihaz</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1478"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1538"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1569"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1699"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1759"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1790"/>
         <source>OS</source>
         <translation>ƏS</translation>
     </message>
 </context>
 <context>
-    <name>DeviceMemory</name>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="134"/>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="165"/>
-        <source>Name</source>
-        <translation>Ad</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="135"/>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="166"/>
-        <source>Vendor</source>
-        <translation>İstehsalçı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="136"/>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="169"/>
-        <source>Size</source>
-        <translation>Ölçü</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="137"/>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="167"/>
-        <source>Type</source>
-        <translation>Növ</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="138"/>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="168"/>
-        <source>Speed</source>
-        <translation>Sürət</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="139"/>
-        <source>Total Width</source>
-        <translation>Ümumi genişlik</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="140"/>
-        <source>Locator</source>
-        <translation>Lokator</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="141"/>
-        <source>Serial Number</source>
-        <translation>Seriya Nömrəsi</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="149"/>
-        <source>Configured Voltage</source>
-        <translation>Ayarlanmış gərginlik</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="150"/>
-        <source>Maximum Voltage</source>
-        <translation>Maksimum gərginlik</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="151"/>
-        <source>Minimum Voltage</source>
-        <translation>Minimum gərginlik</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="152"/>
-        <source>Configured Speed</source>
-        <translation>Ayarlanmış sürət</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="156"/>
-        <source>Data Width</source>
-        <translation>Verilənlərin genişliyi</translation>
-    </message>
-</context>
-<context>
     <name>DeviceMonitor</name>
     <message>
-        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="268"/>
-        <source>Name</source>
-        <translation>Adı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="269"/>
-        <source>Vendor</source>
-        <translation>İstehsalçı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="270"/>
-        <source>Type</source>
-        <translation>Növ</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="271"/>
-        <source>Display Input</source>
-        <translation>Ekran girişi</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="272"/>
-        <source>Interface Type</source>
-        <translation>İnterfeys növü</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="278"/>
-        <source>Support Resolution</source>
-        <translation>Dəstəklənən görüntü imkanı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="280"/>
-        <source>Current Resolution</source>
-        <translation>Mövcud görüntü imkanı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="281"/>
-        <source>Display Ratio</source>
-        <translation>Görüntü nisbəti</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="283"/>
-        <source>Primary Monitor</source>
-        <translation>İlkin monitor</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="284"/>
-        <source>Size</source>
-        <translation>Ölçü</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="285"/>
-        <source>Serial Number</source>
-        <translation>Seriya nömrəsi</translation>
-    </message>
-</context>
-<context>
-    <name>DeviceNetwork</name>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="287"/>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="326"/>
-        <source>Name</source>
-        <translation>Adı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="288"/>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="327"/>
-        <source>Vendor</source>
-        <translation>İstehsalçı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="289"/>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="328"/>
-        <source>Type</source>
-        <translation>Növ</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="290"/>
-        <source>Version</source>
-        <translation>Versiya</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="291"/>
-        <source>Bus Info</source>
-        <translation>Kanal haqqında məlumatlar</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="292"/>
-        <source>Capabilities</source>
-        <translation>İmkanlar</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="293"/>
-        <source>Driver</source>
-        <translation>Sürücü</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="294"/>
-        <source>Driver Version</source>
-        <translation>Sürücü versiyası</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="300"/>
-        <source>Module Alias</source>
-        <translation type="unfinished">Modulun alternativ adı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="301"/>
-        <source>Physical ID</source>
-        <translation type="unfinished">Fiziki İD</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="302"/>
-        <source>Maximum Rate</source>
-        <translation>Maksimum dərəcədə</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="303"/>
-        <source>Negotiation Rate</source>
-        <translation>Razılaşma dərəcəsi</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="304"/>
-        <source>Port</source>
-        <translation>Port</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="305"/>
-        <source>Multicast</source>
-        <translation>Çoxsaylı yayım</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="306"/>
-        <source>Link</source>
-        <translation>Əlaqələndirmə</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="307"/>
-        <source>Latency</source>
-        <translation>Gecikmə</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="308"/>
-        <source>IP</source>
-        <translation>İP</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="309"/>
-        <source>Firmware</source>
-        <translation>Mikroproqram</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="310"/>
-        <source>Duplex</source>
-        <translation>İkili</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="311"/>
-        <source>Broadcast</source>
-        <translation>Yayım</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="312"/>
-        <source>Auto Negotiation</source>
-        <translation>Avtomatik müzakirə</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="315"/>
-        <source>Memory Address</source>
-        <translation>Yaddaş ünvanı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="316"/>
-        <source>IRQ</source>
-        <translation>IRQ</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="317"/>
-        <source>MAC Address</source>
-        <translation>MAC ünvanı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="318"/>
-        <source>Logical Name</source>
-        <translation>Məntiqi ad</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="337"/>
-        <source>Unavailable</source>
-        <translation>Əlçatmaz</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="341"/>
-        <source>Disable</source>
-        <translation>Söndürmək</translation>
-    </message>
-</context>
-<context>
-    <name>DeviceOtherPCI</name>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOtherPCI.cpp" line="74"/>
-        <source>Name</source>
-        <translation>Adı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOtherPCI.cpp" line="75"/>
-        <source>Vendor</source>
-        <translation>İstehsalçı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOtherPCI.cpp" line="76"/>
-        <source>Model</source>
-        <translation>Modeli</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOtherPCI.cpp" line="77"/>
-        <source>Bus Info</source>
-        <translation>Kanal haqqında məlumat</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOtherPCI.cpp" line="78"/>
-        <source>Version</source>
-        <translation>Versiya</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOtherPCI.cpp" line="84"/>
-        <source>Input/Output</source>
-        <translation>Giriş/Çıxış</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOtherPCI.cpp" line="85"/>
-        <source>Memory</source>
-        <translation>Yaddaş</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOtherPCI.cpp" line="86"/>
-        <source>IRQ</source>
-        <translation>IRQ</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOtherPCI.cpp" line="87"/>
-        <source>Latency</source>
-        <translation>Gecikmə</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOtherPCI.cpp" line="90"/>
-        <source>Driver</source>
-        <translation>Sürücü</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOtherPCI.cpp" line="91"/>
-        <source>Capabilities</source>
-        <translation>İmkanlar</translation>
-    </message>
-</context>
-<context>
-    <name>DeviceOthers</name>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOthers.cpp" line="182"/>
-        <source>Name</source>
-        <translation>Ad</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOthers.cpp" line="183"/>
-        <source>Vendor</source>
-        <translation>İstehsalçı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOthers.cpp" line="184"/>
-        <source>Model</source>
-        <translation>Model</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOthers.cpp" line="185"/>
-        <source>Version</source>
-        <translation>Versiya</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOthers.cpp" line="186"/>
-        <source>Bus Info</source>
-        <translation>Kanal haqqında məlumatlar</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOthers.cpp" line="187"/>
-        <source>Capabilities</source>
-        <translation>İmkanlar</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOthers.cpp" line="188"/>
-        <source>Driver</source>
-        <translation>Sürücü</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOthers.cpp" line="189"/>
-        <source>Maximum Power</source>
-        <translation>Maksimum güc</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOthers.cpp" line="190"/>
-        <source>Speed</source>
-        <translation>Sürət</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOthers.cpp" line="196"/>
-        <source>Serial Number</source>
-        <translation>Seriya nömrəsi</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOthers.cpp" line="205"/>
-        <source>Unavailable</source>
-        <translation>Əlçatmaz</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceOthers.cpp" line="208"/>
-        <source>Disable</source>
-        <translation>Söndürmək</translation>
-    </message>
-</context>
-<context>
-    <name>DevicePower</name>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="178"/>
-        <source>Name</source>
-        <translation>Adı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="179"/>
-        <source>Model</source>
-        <translation>Model</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="180"/>
-        <source>Vendor</source>
-        <translation>İstehsalçı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="181"/>
-        <source>Serial Number</source>
-        <translation>Seriya nömrəsi</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="182"/>
-        <source>Type</source>
-        <translation>Növ</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="183"/>
-        <source>Status</source>
-        <translation>Vəziyyət</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="184"/>
-        <source>Capacity</source>
-        <translation>Tutumu</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="185"/>
-        <source>Voltage</source>
-        <translation>Gərginlik</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="186"/>
-        <source>Slot</source>
-        <translation>Yuva</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="187"/>
-        <source>Design Capacity</source>
-        <translation>Tərtibat bacarığı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="188"/>
-        <source>Design Voltage</source>
-        <translation>Layihə gərginliyi</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="189"/>
-        <source>SBDS Version</source>
-        <translation>SBDS Versiyası</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="190"/>
-        <source>SBDS Serial Number</source>
-        <translation>SBDS seriya nömrəsi</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="191"/>
-        <source>SBDS Manufacture Date</source>
-        <translation>SBDS istehsal tarixi</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="192"/>
-        <source>SBDS Chemistry</source>
-        <translation>SBDS yığımı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="193"/>
-        <source>Temperature</source>
-        <translation>Temperatur</translation>
-    </message>
-</context>
-<context>
-    <name>DevicePrint</name>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="150"/>
-        <source>Name</source>
-        <translation>Ad</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="151"/>
-        <source>Model</source>
-        <translation>Model</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="152"/>
-        <source>Vendor</source>
-        <translation>İstehsalçı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="153"/>
-        <source>Serial Number</source>
-        <translation>Seriya Nömrəsi</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="159"/>
-        <source>Shared</source>
-        <translation>Paylaşılan</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="160"/>
-        <source>URI</source>
-        <translation>URİ</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="161"/>
-        <source>Status</source>
-        <translation>Status</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="162"/>
-        <source>Interface Type</source>
-        <translation>İnterfeys növü</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="173"/>
-        <source>Disable</source>
-        <translation>Söndürmək</translation>
-    </message>
-</context>
-<context>
-    <name>DeviceStorage</name>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="504"/>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="537"/>
-        <source>Vendor</source>
-        <translation>İstehsalçı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="505"/>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="538"/>
-        <source>Media Type</source>
-        <translation>Daşıyıcının növü</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="338"/>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="506"/>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="539"/>
-        <source>Size</source>
-        <translation>Ölçü</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="503"/>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="536"/>
-        <source>Name</source>
+        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="644"/>
+        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="647"/>
+        <source>%1@%2Hz</source>
         <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="507"/>
-        <source>Version</source>
-        <translation>Versiya</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="508"/>
-        <source>Capabilities</source>
-        <translation>Bacarıqlar</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="514"/>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="522"/>
-        <source>Module Alias</source>
-        <translation type="unfinished">Modulun alternativ adı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="515"/>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="523"/>
-        <source>Physical ID</source>
-        <translation type="unfinished">Fiziki İD</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="516"/>
-        <source>Firmware Version</source>
-        <translation>Mikroproqram versiyası</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="517"/>
-        <source>Speed</source>
-        <translation>Sürət</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="518"/>
-        <source>Description</source>
-        <translation>Təsviri</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="519"/>
-        <source>Serial Number</source>
-        <translation>Seriya nömrəsi</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="520"/>
-        <source>Interface</source>
-        <translation>İnterfeys</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="521"/>
-        <source>Rotation Rate</source>
-        <translation>Dönmə dərəcəsi</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="547"/>
-        <source>Unavailable</source>
-        <translation>Əlçatmaz</translation>
     </message>
 </context>
 <context>
@@ -1602,88 +2461,88 @@
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="186"/>
+        <location filename="../src/Page/MainWindow.cpp" line="256"/>
         <source>Device Info</source>
         <comment>export file&apos;s name</comment>
         <translation>Cihaz məlumatı</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="257"/>
+        <location filename="../src/Page/MainWindow.cpp" line="327"/>
         <source>Display shortcuts</source>
         <translation>Qısayolları göstərmək</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="258"/>
+        <location filename="../src/Page/MainWindow.cpp" line="328"/>
         <source>Close</source>
         <translation>Bağlamaq</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="259"/>
+        <location filename="../src/Page/MainWindow.cpp" line="329"/>
         <source>Help</source>
         <translation>Kömək</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="260"/>
+        <location filename="../src/Page/MainWindow.cpp" line="330"/>
         <source>Copy</source>
         <translation>Kopyalamaq</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="264"/>
+        <location filename="../src/Page/MainWindow.cpp" line="334"/>
         <source>System</source>
         <translation>Sİstem</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="271"/>
+        <location filename="../src/Page/MainWindow.cpp" line="341"/>
         <source>Export</source>
         <translation>İxrac</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="272"/>
+        <location filename="../src/Page/MainWindow.cpp" line="342"/>
         <source>Refresh</source>
         <translation>Təzələmək</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="276"/>
+        <location filename="../src/Page/MainWindow.cpp" line="346"/>
         <source>Device Manager</source>
         <translation>Cihaz idarəetməsi</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="345"/>
+        <location filename="../src/Page/MainWindow.cpp" line="415"/>
         <source>Hardware</source>
         <translation>Avadanlıq</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="345"/>
+        <location filename="../src/Page/MainWindow.cpp" line="415"/>
         <source>Drivers</source>
         <translation>Sürücülər</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="489"/>
+        <location filename="../src/Page/MainWindow.cpp" line="574"/>
         <source>Monitor</source>
         <translation>Monitor</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="489"/>
+        <location filename="../src/Page/MainWindow.cpp" line="574"/>
         <source>Overview</source>
         <translation>İcmal</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="493"/>
+        <location filename="../src/Page/MainWindow.cpp" line="578"/>
         <source>Display Adapter</source>
         <translation>Ekran uzlaşdırıcısı</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="497"/>
+        <location filename="../src/Page/MainWindow.cpp" line="582"/>
         <source>CPU</source>
         <translation>Mərkəzi Prosessor</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="501"/>
+        <location filename="../src/Page/MainWindow.cpp" line="586"/>
         <source>Network Adapter</source>
         <translation>Şəbəkə uzlaşdırıcısı</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="507"/>
+        <location filename="../src/Page/MainWindow.cpp" line="592"/>
         <source>Battery</source>
         <translation>Batareya</translation>
     </message>
@@ -1691,7 +2550,7 @@
 <context>
     <name>PageDetail</name>
     <message>
-        <location filename="../src/Page/PageDetail.cpp" line="308"/>
+        <location filename="../src/Page/PageDetail.cpp" line="321"/>
         <source>More</source>
         <translation>Daha çox</translation>
     </message>
@@ -1699,40 +2558,40 @@
 <context>
     <name>PageDriverBackupInfo</name>
     <message>
-        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="89"/>
-        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="101"/>
+        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="92"/>
+        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="104"/>
         <source>Name</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="90"/>
-        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="101"/>
+        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="93"/>
+        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="104"/>
         <source>Current Version</source>
         <translation type="unfinished">Cari versiya</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="90"/>
-        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="101"/>
+        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="93"/>
+        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="104"/>
         <source>Driver Platform Version</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="91"/>
+        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="94"/>
         <source>Status</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="91"/>
+        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="94"/>
         <source>Action</source>
         <translation type="unfinished">Əməl</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="176"/>
+        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="179"/>
         <source>Backupable Drivers</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="177"/>
+        <location filename="../src/Page/PageDriverBackupInfo.cpp" line="180"/>
         <source>Backed up Drivers</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1740,137 +2599,137 @@
 <context>
     <name>PageDriverControl</name>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="95"/>
-        <location filename="../src/Page/PageDriverControl.cpp" line="228"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="98"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="232"/>
         <source>Updating</source>
         <translation>Yenilənir</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="100"/>
-        <location filename="../src/Page/PageDriverControl.cpp" line="122"/>
-        <location filename="../src/Page/PageDriverControl.cpp" line="181"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="103"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="125"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="184"/>
         <source>Cancel</source>
         <comment>button</comment>
         <translation>İmtina</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="101"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="104"/>
         <source>Next</source>
         <translation>Sonrakı</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="119"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="122"/>
         <source>Warning</source>
         <translation>Xəbərdarlıq</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="119"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="122"/>
         <source>The device will be unavailable after the driver uninstallation</source>
         <translation>Sürücü silindikdən sonra cihaz əlçatmaz olacaq</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="123"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="126"/>
         <source>Uninstall</source>
         <comment>button</comment>
         <translation>Silmək</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="127"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="130"/>
         <source>Uninstalling</source>
         <translation>Silinir</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="153"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="156"/>
         <source>Update successful</source>
         <translation>Uğurla yeniləndi</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="153"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="156"/>
         <source>Uninstallation successful</source>
         <translation>Uğurla silindi</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="154"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="157"/>
         <source>Update failed</source>
         <translation>Yenilənmə alınmadı</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="154"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="157"/>
         <source>Uninstallation failed</source>
         <translation>Silinmə uğursuz oldu</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="161"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="164"/>
         <source>OK</source>
         <comment>button</comment>
         <translation>OLDU</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="180"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="183"/>
         <source>Next</source>
         <comment>button</comment>
         <translation>Sonrakı</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="201"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="204"/>
         <source>The selected folder does not exist, please select again</source>
         <translation>Seçilmiş fayl mövcud deyil, lütfən yenidən seçin</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="206"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="209"/>
         <source>Update</source>
         <comment>button</comment>
         <translation>Yeniləmə</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="207"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="210"/>
         <source>Previous</source>
         <comment>button</comment>
         <translation>Əvvəlkilər</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="240"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="244"/>
         <source>Broken package</source>
         <translation>Zədələnmiş paket</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="244"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="248"/>
         <source>Unmatched package architecture</source>
         <translation>Uyğun gəlməyən paket arxitekturası</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="249"/>
-        <location filename="../src/Page/PageDriverControl.cpp" line="332"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="253"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="336"/>
         <source>The selected file does not exist, please select again</source>
         <translation>Seçilmiş fayl mövcud deyil, lütfən yenidən seçin</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="333"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="337"/>
         <source>It is not a driver</source>
         <translation>Bu sürücü deyil</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="334"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="338"/>
         <source>Unable to install - no digital signature</source>
         <translation>Quraşdırmaq mümkün deyil - rəqəmsal imza yoxdur</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="328"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="332"/>
         <source>Unknown error</source>
         <translation>Bilinməyən xəta</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="329"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="333"/>
         <source>The driver module was not found</source>
         <translation>Sürücü modulu tapılmadı</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="330"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="334"/>
         <source>Invalid module format</source>
         <translation>Səhv modul formatı</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverControl.cpp" line="331"/>
+        <location filename="../src/Page/PageDriverControl.cpp" line="335"/>
         <source>The driver module has dependencies</source>
         <translation>Sürücü modulunda asılılıqlar var</translation>
     </message>
@@ -1878,57 +2737,57 @@
 <context>
     <name>PageDriverInstallInfo</name>
     <message>
-        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="102"/>
-        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="115"/>
-        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="128"/>
+        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="113"/>
+        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="126"/>
+        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="139"/>
         <source>Device Name</source>
         <translation type="unfinished">Cihazın adı</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="103"/>
+        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="114"/>
         <source>Version Available</source>
         <translation type="unfinished">Əlçatan versiya</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="104"/>
-        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="117"/>
+        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="115"/>
+        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="128"/>
         <source>Size</source>
         <translation type="unfinished">Ölçü</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="105"/>
-        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="118"/>
+        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="116"/>
+        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="129"/>
         <source>Status</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="106"/>
-        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="119"/>
+        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="117"/>
+        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="130"/>
         <source>Action</source>
         <translation type="unfinished">Əməl</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="116"/>
+        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="127"/>
         <source>New Version</source>
         <translation type="unfinished">Yeni versiya</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="128"/>
+        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="139"/>
         <source>Current Version</source>
         <translation type="unfinished">Cari versiya</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="212"/>
+        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="223"/>
         <source>Missing drivers (%1)</source>
         <translation type="unfinished">Sürücülər çatışmır (%1)</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="213"/>
+        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="224"/>
         <source>Outdated drivers (%1)</source>
         <translation type="unfinished">Köhnəlmiş sürücülər (%1)</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="214"/>
+        <location filename="../src/Page/PageDriverInstallInfo.cpp" line="225"/>
         <source>Up-to-date drivers (%1)</source>
         <translation type="unfinished">Yenilənmiş sürücülər (%1)</translation>
     </message>
@@ -1936,33 +2795,33 @@
 <context>
     <name>PageDriverManager</name>
     <message>
-        <location filename="../src/Page/PageDriverManager.cpp" line="55"/>
-        <location filename="../src/Page/PageDriverManager.cpp" line="101"/>
-        <location filename="../src/Page/PageDriverManager.cpp" line="454"/>
+        <location filename="../src/Page/PageDriverManager.cpp" line="57"/>
+        <location filename="../src/Page/PageDriverManager.cpp" line="111"/>
+        <location filename="../src/Page/PageDriverManager.cpp" line="483"/>
         <source>Driver Install</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverManager.cpp" line="86"/>
-        <location filename="../src/Page/PageDriverManager.cpp" line="87"/>
-        <location filename="../src/Page/PageDriverManager.cpp" line="102"/>
-        <location filename="../src/Page/PageDriverManager.cpp" line="456"/>
+        <location filename="../src/Page/PageDriverManager.cpp" line="95"/>
+        <location filename="../src/Page/PageDriverManager.cpp" line="96"/>
+        <location filename="../src/Page/PageDriverManager.cpp" line="112"/>
+        <location filename="../src/Page/PageDriverManager.cpp" line="485"/>
         <source>Driver Backup</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverManager.cpp" line="103"/>
-        <location filename="../src/Page/PageDriverManager.cpp" line="458"/>
+        <location filename="../src/Page/PageDriverManager.cpp" line="113"/>
+        <location filename="../src/Page/PageDriverManager.cpp" line="487"/>
         <source>Driver Restore</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverManager.cpp" line="581"/>
+        <location filename="../src/Page/PageDriverManager.cpp" line="629"/>
         <source>OK</source>
         <translation type="unfinished">OLDU</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverManager.cpp" line="582"/>
+        <location filename="../src/Page/PageDriverManager.cpp" line="630"/>
         <source>Feedback</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1970,37 +2829,37 @@
 <context>
     <name>PageDriverRestoreInfo</name>
     <message>
-        <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="92"/>
+        <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="93"/>
         <source>You do not have any drivers to restore, please backup first</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="95"/>
+        <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="96"/>
         <source>Go to Backup Driver</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="120"/>
+        <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="122"/>
         <source>Name</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="121"/>
+        <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="123"/>
         <source>Current Version</source>
         <translation type="unfinished">Cari versiya</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="122"/>
+        <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="124"/>
         <source>Backup Version</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="123"/>
+        <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="125"/>
         <source>Action</source>
         <translation type="unfinished">Əməl</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="165"/>
+        <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="167"/>
         <source>Restorable Drivers</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2041,27 +2900,48 @@
 <context>
     <name>PageMultiInfo</name>
     <message>
-        <location filename="../src/Page/PageMultiInfo.cpp" line="154"/>
+        <location filename="../src/Page/PageMultiInfo.cpp" line="130"/>
+        <location filename="../src/Page/PageMultiInfo.cpp" line="169"/>
+        <location filename="../src/Page/PageMultiInfo.cpp" line="177"/>
+        <source>Storage</source>
+        <translation type="unfinished">Saxlama</translation>
+    </message>
+    <message>
+        <location filename="../src/Page/PageMultiInfo.cpp" line="130"/>
+        <location filename="../src/Page/PageMultiInfo.cpp" line="169"/>
+        <location filename="../src/Page/PageMultiInfo.cpp" line="177"/>
+        <source>Memory</source>
+        <translation type="unfinished">Yaddaş</translation>
+    </message>
+    <message>
+        <location filename="../src/Page/PageMultiInfo.cpp" line="130"/>
+        <location filename="../src/Page/PageMultiInfo.cpp" line="169"/>
+        <location filename="../src/Page/PageMultiInfo.cpp" line="177"/>
+        <source>Monitor</source>
+        <translation type="unfinished">Monitor</translation>
+    </message>
+    <message>
+        <location filename="../src/Page/PageMultiInfo.cpp" line="211"/>
         <source>Failed to enable the device</source>
         <translation>Cihaz aktiv edilə bilmədi</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageMultiInfo.cpp" line="157"/>
+        <location filename="../src/Page/PageMultiInfo.cpp" line="214"/>
         <source>Failed to disable the device</source>
         <translation>Cihaz söndürülə bilmədi</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageMultiInfo.cpp" line="162"/>
+        <location filename="../src/Page/PageMultiInfo.cpp" line="219"/>
         <source>Failed to disable it: unable to get the device SN</source>
         <translation>Bunu söndürmək baş tutmadı: cihazın SN-ni əldə etmək mümkün deyil</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageMultiInfo.cpp" line="184"/>
+        <location filename="../src/Page/PageMultiInfo.cpp" line="241"/>
         <source>Update Drivers</source>
         <translation>Sürücüləri yeniləyin</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageMultiInfo.cpp" line="202"/>
+        <location filename="../src/Page/PageMultiInfo.cpp" line="259"/>
         <source>Uninstall Drivers</source>
         <translation>Sürücüləri silin</translation>
     </message>
@@ -2092,69 +2972,69 @@
 <context>
     <name>PageSingleInfo</name>
     <message>
-        <location filename="../src/Page/PageSingleInfo.cpp" line="38"/>
+        <location filename="../src/Page/PageSingleInfo.cpp" line="42"/>
         <source>Refresh</source>
         <translation>Təzələmək</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageSingleInfo.cpp" line="39"/>
+        <location filename="../src/Page/PageSingleInfo.cpp" line="43"/>
         <source>Export</source>
         <translation>İxrac</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageSingleInfo.cpp" line="40"/>
+        <location filename="../src/Page/PageSingleInfo.cpp" line="44"/>
         <source>Copy</source>
         <translation>Kopyalamaq</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageSingleInfo.cpp" line="41"/>
-        <location filename="../src/Page/PageSingleInfo.cpp" line="200"/>
+        <location filename="../src/Page/PageSingleInfo.cpp" line="45"/>
+        <location filename="../src/Page/PageSingleInfo.cpp" line="204"/>
         <source>Enable</source>
         <translation>Aktiv etmək</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageSingleInfo.cpp" line="42"/>
+        <location filename="../src/Page/PageSingleInfo.cpp" line="46"/>
         <source>Update drivers</source>
         <translation>Sürücüləri yeniləyin</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageSingleInfo.cpp" line="43"/>
+        <location filename="../src/Page/PageSingleInfo.cpp" line="47"/>
         <source>Uninstall drivers</source>
         <translation>Sürücüləri silin</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageSingleInfo.cpp" line="44"/>
+        <location filename="../src/Page/PageSingleInfo.cpp" line="48"/>
         <source>Allow it to wake the computer</source>
         <translation>Kompyuteri ayıltmağa ona icazə verin</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageSingleInfo.cpp" line="202"/>
+        <location filename="../src/Page/PageSingleInfo.cpp" line="206"/>
         <source>Disable</source>
         <translation>Söndürmək</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageSingleInfo.cpp" line="284"/>
-        <location filename="../src/Page/PageSingleInfo.cpp" line="301"/>
+        <location filename="../src/Page/PageSingleInfo.cpp" line="292"/>
+        <location filename="../src/Page/PageSingleInfo.cpp" line="309"/>
         <source>Failed to disable it: unable to get the device SN</source>
         <translation>Bunu söndürmək baş tutmadı: cihazın SN-ni əldə etmək mümkün deyil</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageSingleInfo.cpp" line="288"/>
+        <location filename="../src/Page/PageSingleInfo.cpp" line="296"/>
         <source>Failed to disable the device</source>
         <translation>Cihaz söndürülə bilmədi</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageSingleInfo.cpp" line="305"/>
+        <location filename="../src/Page/PageSingleInfo.cpp" line="313"/>
         <source>Failed to enable the device</source>
         <translation>Cihaz aktiv edilə bilmədi</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageSingleInfo.cpp" line="320"/>
+        <location filename="../src/Page/PageSingleInfo.cpp" line="328"/>
         <source>Update Drivers</source>
         <translation>Sürücüləri yeniləyin</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageSingleInfo.cpp" line="337"/>
+        <location filename="../src/Page/PageSingleInfo.cpp" line="345"/>
         <source>Uninstall Drivers</source>
         <translation>Sürücüləri silin</translation>
     </message>
@@ -2162,1585 +3042,326 @@
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="40"/>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="309"/>
-        <source>SubVendor</source>
-        <translation>Podratçı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="41"/>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="310"/>
-        <source>SubDevice</source>
-        <translation>AltCihaz</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="323"/>
-        <source>Driver</source>
-        <translation>Sürücü</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="311"/>
-        <source>Driver Status</source>
-        <translation>Sürücünün vəziyyəti</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="312"/>
-        <source>Driver Activation Cmd</source>
-        <translation>Sürücünü aktivləşdirmə əmri</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="494"/>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="43"/>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="114"/>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="313"/>
-        <source>Config Status</source>
-        <translation>Ayarlanma vəziyyəti</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="44"/>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="314"/>
-        <source>latency</source>
-        <translation>gecikmə</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="315"/>
-        <source>Phys</source>
-        <translation>Fiz</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="316"/>
-        <source>Sysfs</source>
-        <translation>Sysfs</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="317"/>
-        <source>Handlers</source>
-        <translation>İcraçılar</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="430"/>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="318"/>
-        <source>PROP</source>
-        <translation>PROP</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="431"/>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="319"/>
-        <source>EV</source>
-        <translation>EV</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="432"/>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="320"/>
-        <source>KEY</source>
-        <translation>AÇAR</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="322"/>
-        <source>Version</source>
-        <translation>Versiya</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="140"/>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="201"/>
-        <location filename="../src/DeviceManager/DeviceAudio.cpp" line="321"/>
-        <source>Bus</source>
-        <translation>Kanal</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="42"/>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="226"/>
-        <source>BIOS Information</source>
-        <translation>BİOS məlumatı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="64"/>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="227"/>
-        <source>Base Board Information</source>
-        <translation>Plata haqqında başlıca məlumat</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="86"/>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="228"/>
-        <source>System Information</source>
-        <translation>Sistem haqqında</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="102"/>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="229"/>
-        <source>Chassis Information</source>
-        <translation>Ana gövdə məlumatı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="118"/>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="230"/>
-        <source>Physical Memory Array</source>
-        <translation>Fiziki yaddaş düzümü</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="176"/>
-        <source>Release Date</source>
-        <translation>Buraxılış tarixi</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="177"/>
-        <source>Address</source>
-        <translation>Ünvan</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="178"/>
-        <source>Runtime Size</source>
-        <translation>İcraolunma vaxt ölçüsü</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="179"/>
-        <source>ROM Size</source>
-        <translation>ROM ölçüsü</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="180"/>
-        <source>Characteristics</source>
-        <translation>Özəllikləri</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="181"/>
-        <source>BIOS Revision</source>
-        <translation>BİOS buraxılışı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="182"/>
-        <source>Firmware Revision</source>
-        <translation>Mikroproqram buraxılışı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="184"/>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="193"/>
-        <source>Product Name</source>
-        <translation>Məhsulun adı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="185"/>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="194"/>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="203"/>
-        <source>Serial Number</source>
-        <translation>Seriya nömrəsi</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="115"/>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="186"/>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="204"/>
-        <source>Asset Tag</source>
-        <translation>Dəyər etiketi</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="205"/>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="187"/>
-        <source>Features</source>
-        <translation>İmkanlar</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="188"/>
-        <source>Location In Chassis</source>
-        <translation>Ana gövdədəki yeri</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="189"/>
-        <source>Chassis Handle</source>
-        <translation>Ana gövdə tanıtımı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="190"/>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="201"/>
-        <source>Type</source>
-        <translation>Növ</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="191"/>
-        <source>Contained Object Handles</source>
-        <translation>Tərkibindəki obyektlərin göstəricisi</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="226"/>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="195"/>
-        <source>UUID</source>
-        <translation>UUID</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="196"/>
-        <source>Wake-up Type</source>
-        <translation>Oyatma növü</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="197"/>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="213"/>
-        <source>SKU Number</source>
-        <translation>SKU nömrəsi</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="198"/>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="224"/>
-        <source>Family</source>
-        <translation>Ailə</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="202"/>
-        <source>Lock</source>
-        <translation>Kilidləmək</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="205"/>
-        <source>Boot-up State</source>
-        <translation>Açılma vəziyyəti</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="206"/>
-        <source>Power Supply State</source>
-        <translation>Enerji təhcizatı vəziyyəti</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="207"/>
-        <source>Thermal State</source>
-        <translation>Termal vəziyyəti</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="208"/>
-        <source>Security Status</source>
-        <translation>Təhlükəsizlik vəziyyəti</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="209"/>
-        <source>OEM Information</source>
-        <translation>OEM məlumatı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="210"/>
-        <source>Height</source>
-        <translation>Hündürlük</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="211"/>
-        <source>Number Of Power Cords</source>
-        <translation>Gec kabellərinin sayı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="212"/>
-        <source>Contained Elements</source>
-        <translation>Tərkibindəki elementlər</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="215"/>
-        <source>Location</source>
-        <translation>Yeri</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="216"/>
-        <source>Error Correction Type</source>
-        <translation>Xəta düzəlmə növü</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="217"/>
-        <source>Maximum Capacity</source>
-        <translation>Maksimum tutum</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="110"/>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="218"/>
-        <source>Error Information Handle</source>
-        <translation>Xəta məlumatı tanıdılması</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="219"/>
-        <source>Number Of Devices</source>
-        <translation>Cihazların sayı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="221"/>
-        <source>BIOS ROMSIZE</source>
-        <translation>BIOS ROM ÖLÇÜSÜ</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="222"/>
-        <source>Release date</source>
-        <translation>Buraxılış tarixi</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="223"/>
-        <source>Board name</source>
-        <translation>Platanın adı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="232"/>
-        <source>SMBIOS Version</source>
-        <translation>SMBIOS Versiyası</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="234"/>
-        <source>Language Description Format</source>
-        <translation>Dil təsviri formatı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="235"/>
-        <source>Installable Languages</source>
-        <translation>Quraşdırılmış Dillər</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBios.cpp" line="236"/>
-        <source>Currently Installed Language</source>
-        <translation>Hal-hazırda quraşdırılan dil</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="202"/>
-        <source>BD Address</source>
-        <translation>BD ünvanı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="203"/>
-        <source>ACL MTU</source>
-        <translation>ACL MTU</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="204"/>
-        <source>SCO MTU</source>
-        <translation>SCO MTU</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="206"/>
-        <source>Packet type</source>
-        <translation>Paket növü</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="207"/>
-        <source>Link policy</source>
-        <translation>Əlaqələndirmə siyasəti</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="208"/>
-        <source>Link mode</source>
-        <translation>Əlaqələndirmə rejimi</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="209"/>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="222"/>
-        <source>Class</source>
-        <translation>Sinif</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="210"/>
-        <source>Service Classes</source>
-        <translation>Xidmət sinifləri</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="211"/>
-        <source>Device Class</source>
-        <translation>Cihaz sinifi</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="212"/>
-        <source>HCI Version</source>
-        <translation>HCİ versiyas</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="213"/>
-        <source>LMP Version</source>
-        <translation>LMP versiyası</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="214"/>
-        <source>Subversion</source>
-        <translation>Alt versiya</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="39"/>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="216"/>
-        <source>Device</source>
-        <translation>Cihaz</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="108"/>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="217"/>
-        <source>Serial ID</source>
-        <translation>Seriya İD-si</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="219"/>
-        <source>product</source>
-        <translation>məhsul</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="220"/>
-        <source>description</source>
-        <translation>təsviri</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="223"/>
-        <source>Powered</source>
-        <translation>İşləyən</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="224"/>
-        <source>Discoverable</source>
-        <translation>Tapıla bilən</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="225"/>
-        <source>Pairable</source>
-        <translation>Qoşulabilən</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="227"/>
-        <source>Modalias</source>
-        <translation>Bağlama modu</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceBluetooth.cpp" line="228"/>
-        <source>Discovering</source>
-        <translation>Aşkarlanır</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="42"/>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="109"/>
-        <source>Driver Modules</source>
-        <translation>Sürücü modulları</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="397"/>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="486"/>
-        <location filename="../src/DeviceManager/DeviceOthers.cpp" line="175"/>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="434"/>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="110"/>
-        <source>Device File</source>
-        <translation>Cihaz faylı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="111"/>
-        <source>Device Files</source>
-        <translation>Cihaz faylları</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="399"/>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="495"/>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="112"/>
-        <source>Device Number</source>
-        <translation>Cihazın nomrəsi</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="115"/>
-        <source>Application</source>
-        <translation>Tətbiq</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="118"/>
-        <source>status</source>
-        <translation>status</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="400"/>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="489"/>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="119"/>
-        <source>logical name</source>
-        <translation>məntiqi ad</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="487"/>
-        <location filename="../src/DeviceManager/DeviceCdrom.cpp" line="121"/>
-        <source>ansiversion</source>
-        <translation>ANSİ versiyası</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="56"/>
-        <source>CPU implementer</source>
-        <translation>Mərkəzi Prosessor icraçısı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="57"/>
-        <source>CPU architecture</source>
-        <translation>Mərkəzi Prosessor arxitekturası</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="58"/>
-        <source>CPU variant</source>
-        <translation>Mərkəzi Prosessor variantı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="59"/>
-        <source>CPU part</source>
-        <translation>Mərkəzi Prosessor bölümü</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="60"/>
-        <source>CPU revision</source>
-        <translation>Mərkəzi Prosessor buraxılışı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="301"/>
-        <source>One</source>
-        <translation>Bir</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="302"/>
-        <source>Two</source>
-        <translation>İki</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="303"/>
-        <source>Four</source>
-        <translation>Dörd</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="304"/>
-        <source>Six</source>
-        <translation>Altı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="305"/>
-        <source>Eight</source>
-        <translation>Səkkiz</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="307"/>
-        <source>Ten</source>
-        <translation>On</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="308"/>
-        <source>Twelve</source>
-        <translation>On iki</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="309"/>
-        <source>Fourteen</source>
-        <translation>On dörd</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="310"/>
-        <source>Sixteen</source>
-        <translation>On altı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="311"/>
-        <source>Eighteen</source>
-        <translation>On səkkiz</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="313"/>
-        <source>Twenty</source>
-        <translation>İyirmi</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="314"/>
-        <source>Twenty-two</source>
-        <translation>İyirmi iki</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="315"/>
-        <source>Twenty-four</source>
-        <translation>İyirmi dörd</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="316"/>
-        <source>Twenty-six</source>
-        <translation>İyirmi altı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="317"/>
-        <source>Twenty-eight</source>
-        <translation>İyirmi səkkiz</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="319"/>
-        <source>Thirty</source>
-        <translation>Otuz</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="320"/>
-        <source>Thirty-two</source>
-        <translation>Otuz iki</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="321"/>
-        <source>Thirty-four</source>
-        <translation>Otuz dörd</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="322"/>
-        <source>Thirty-six</source>
-        <translation>Otuz altı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="323"/>
-        <source>Thirty-eight</source>
-        <translation>Otuz səkkiz</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="325"/>
-        <source>Forty</source>
-        <translation>Qırx</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="326"/>
-        <source>Forty-two</source>
-        <translation>Qirx iki</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="327"/>
-        <source>Forty-four</source>
-        <translation>Qırx dörd</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="328"/>
-        <source>Forty-six</source>
-        <translation>Qırx altı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="329"/>
-        <source>Forty-eight</source>
-        <translation>Qırx səkkiz</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="331"/>
-        <source>Fifty</source>
-        <translation>Əlli</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="332"/>
-        <source>Fifty-two</source>
-        <translation>Əlli iki</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="333"/>
-        <source>Fifty-four</source>
-        <translation>Əlli dörd</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="334"/>
-        <source>Fifty-six</source>
-        <translation>Əlli altı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="335"/>
-        <source>Fifty-eight</source>
-        <translation>Əlli səkkiz</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="337"/>
-        <source>Sixty</source>
-        <translation>Altmış</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="338"/>
-        <source>Sixty-two</source>
-        <translation>Altmış iki</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="339"/>
-        <source>Sixty-four</source>
-        <translation>Altmış dörd</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="340"/>
-        <source>Sixty-six</source>
-        <translation>Altmış altı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="341"/>
-        <source>Sixty-eight</source>
-        <translation>Altmış səkkiz</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="343"/>
-        <source>Seventy</source>
-        <translation>Yetmiş</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="344"/>
-        <source>Seventy-two</source>
-        <translation>Yetmiş iki</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="345"/>
-        <source>Seventy-four</source>
-        <translation>Yetmiş dörd</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="346"/>
-        <source>Seventy-six</source>
-        <translation>Yetmiş altı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="347"/>
-        <source>Seventy-eight</source>
-        <translation>Yetmiş səkkiz</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="349"/>
-        <source>Eighty</source>
-        <translation>Səksən</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="350"/>
-        <source>Eighty-two</source>
-        <translation>Səksən iki</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="351"/>
-        <source>Eighty-four</source>
-        <translation>Səksən dörd</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="352"/>
-        <source>Eighty-six</source>
-        <translation>Səksən altı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="353"/>
-        <source>Eighty-eight</source>
-        <translation>Səksən səkkiz</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="355"/>
-        <source>Ninety</source>
-        <translation>Doxsan</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="356"/>
-        <source>Ninety-two</source>
-        <translation>Doxsan iki</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="357"/>
-        <source>Ninety-four</source>
-        <translation>Doxsan dörd</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="358"/>
-        <source>Ninety-six</source>
-        <translation>Doxsan altı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="359"/>
-        <source>Ninety-eight</source>
-        <translation>Dozsan səkkiz</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="361"/>
-        <source>One hundred</source>
-        <translation>Yüz</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="362"/>
-        <source>One hundred and Two</source>
-        <translation>Yüz iki</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="363"/>
-        <source>One hundred and four</source>
-        <translation>Yüz dörd</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="364"/>
-        <source>One hundred and Six</source>
-        <translation>Yüz altı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="365"/>
-        <source>One hundred and Eight</source>
-        <translation>Yüz səkkiz</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="367"/>
-        <source>One hundred and Ten</source>
-        <translation>Yüz on</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="368"/>
-        <source>One hundred and Twelve</source>
-        <translation>Yüz on iki</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="369"/>
-        <source>One hundred and Fourteen</source>
-        <translation>Yüz on dörd</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="370"/>
-        <source>One hundred and Sixteen</source>
-        <translation>Yüz on altı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="371"/>
-        <source>One hundred and Eighteen</source>
-        <translation>Yüz on səkkiz</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="373"/>
-        <source>One hundred and Twenty</source>
-        <translation>Yüz iyirmi</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="374"/>
-        <source>One hundred and Twenty-two</source>
-        <translation>Yüz iyirmi iki</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="375"/>
-        <source>One hundred and Twenty-four</source>
-        <translation>Yüz iyirmi dörd</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="376"/>
-        <source>One hundred and Twenty-six</source>
-        <translation>Yüz iyirmi altı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="377"/>
-        <source>One hundred and Twenty-eight</source>
-        <translation>Yüz iyirmi səkkiz</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="378"/>
-        <source>One hundred and Ninety-two</source>
-        <translation>Bir yüz və Dixsan iki</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="379"/>
-        <source>Two hundred and fifty-six</source>
-        <translation>İki yüz əlli altı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="47"/>
-        <source>GDDR capacity</source>
-        <translation>GDDR həcmi</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="48"/>
-        <source>GPU vendor</source>
-        <translation>Qrafik Prosessor istehsalçısı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="49"/>
-        <source>GPU type</source>
-        <translation>Qrafik Prosessor növü</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="50"/>
-        <source>EGL version</source>
-        <translation>EGL versiyası</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="51"/>
-        <source>EGL client APIs</source>
-        <translation>EGL müştəri APİ-ləri</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="52"/>
-        <source>GL version</source>
-        <translation>GL versiyası</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceGpu.cpp" line="53"/>
-        <source>GLSL version</source>
-        <translation>GLSL versiyası</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="265"/>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="283"/>
-        <location filename="../src/DeviceManager/DeviceInfo.cpp" line="90"/>
-        <source>Unknown</source>
-        <translation>Naməlum</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="429"/>
-        <source>Uniq</source>
-        <translation>Uniq</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="433"/>
-        <source>MSC</source>
-        <translation>MSC</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="485"/>
-        <location filename="../src/DeviceManager/DeviceOthers.cpp" line="176"/>
-        <location filename="../src/DeviceManager/DeviceInput.cpp" line="435"/>
-        <source>Hardware Class</source>
-        <translation>Avadanlıq sinfi</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1338"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1366"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1394"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1430"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1559"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1587"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1615"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1651"/>
         <source>CPU</source>
         <translation>Mərkəzi Prosessor</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1338"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1366"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1394"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1430"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1559"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1587"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1615"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1651"/>
         <source>No CPU found</source>
         <translation>Mərkəzi Orosessor tapılmadı</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1339"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1367"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1395"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1431"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1560"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1588"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1616"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1652"/>
         <source>Motherboard</source>
         <translation>Ana plata</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1339"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1367"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1395"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1431"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1560"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1588"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1616"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1652"/>
         <source>No motherboard found</source>
         <translation>Ana plata tapılmadı</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1340"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1368"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1396"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1432"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1561"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1589"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1617"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1653"/>
         <source>Memory</source>
         <translation>Yaddaş</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1340"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1368"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1396"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1432"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1561"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1589"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1617"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1653"/>
         <source>No memory found</source>
         <translation>Yaddaş tapılmadı</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1341"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1369"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1397"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1433"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1562"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1590"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1618"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1654"/>
         <source>Storage</source>
         <translation>Saxlama</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1341"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1369"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1397"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1433"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1562"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1590"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1618"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1654"/>
         <source>No disk found</source>
         <translation>Disk tapılmadı</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverManager.cpp" line="579"/>
+        <location filename="../src/Page/PageDriverManager.cpp" line="627"/>
         <source>Driver restore failed!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Widget/BtnLabel.cpp" line="33"/>
-        <location filename="../src/Page/PageDriverManager.cpp" line="575"/>
+        <location filename="../src/Page/PageDriverManager.cpp" line="623"/>
+        <location filename="../src/Widget/BtnLabel.cpp" line="35"/>
         <source>Please try again or give us feedback</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Widget/BtnLabel.cpp" line="39"/>
+        <location filename="../src/Widget/BtnLabel.cpp" line="41"/>
         <source>Driver backup failed!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverManager.cpp" line="625"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1342"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1370"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1398"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1434"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1563"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1591"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1619"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1655"/>
+        <location filename="../src/Page/PageDriverManager.cpp" line="674"/>
         <source>Display Adapter</source>
         <translation>Ekran uzlaşdırıcısı</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1342"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1370"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1398"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1434"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1563"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1591"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1619"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1655"/>
         <source>No GPU found</source>
         <translation>Qrafik Prosessor tapılmadı</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1343"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1371"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1399"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1435"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1564"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1592"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1620"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1656"/>
+        <location filename="../src/Page/MainWindow.cpp" line="535"/>
         <source>Monitor</source>
         <translation>Monitor</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1343"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1371"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1399"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1435"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1564"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1592"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1620"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1656"/>
         <source>No monitor found</source>
         <translation>Monitor tapılmadı</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverManager.cpp" line="634"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1344"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1372"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1400"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1436"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1565"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1593"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1621"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1657"/>
+        <location filename="../src/Page/PageDriverManager.cpp" line="683"/>
         <source>Network Adapter</source>
         <translation>Şəbəkə uzlaşdırıcısı</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1344"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1372"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1400"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1436"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1565"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1593"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1621"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1657"/>
         <source>No network adapter found</source>
         <translation>Şəbəkə uzlaşdırıcısı tapılmadı</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverManager.cpp" line="628"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1345"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1373"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1401"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1437"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1566"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1594"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1622"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1658"/>
+        <location filename="../src/Page/PageDriverManager.cpp" line="677"/>
         <source>Sound Adapter</source>
         <translation>Səs uzlaşdırıcısı</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1345"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1373"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1401"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1437"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1566"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1594"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1622"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1658"/>
         <source>No audio device found</source>
         <translation>Səs cihazı tapılmadı</translation>
     </message>
     <message>
-        <location filename="../src/Page/PageDriverManager.cpp" line="631"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1346"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1374"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1402"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1438"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1567"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1595"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1623"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1659"/>
+        <location filename="../src/Page/PageDriverManager.cpp" line="680"/>
         <source>Bluetooth</source>
         <translation>Bluetooth</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1346"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1374"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1402"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1438"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1567"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1595"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1623"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1659"/>
         <source>No Bluetooth device found</source>
         <translation>Bluetooth cihazı tapılmadı</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1347"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1375"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1403"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1439"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1568"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1596"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1624"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1660"/>
         <source>Other PCI Devices</source>
         <translation>Digər PCİ qurğular</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1347"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1375"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1403"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1439"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1568"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1596"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1624"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1660"/>
         <source>No other PCI devices found</source>
         <translation>Başqa PCİ qurğuları tapılmadı</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1348"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1376"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1404"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1440"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1569"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1597"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1625"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1661"/>
         <source>Power</source>
         <translation>Güc</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1348"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1376"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1404"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1440"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1569"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1597"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1625"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1661"/>
         <source>No battery found</source>
         <translation>Batareya tapılmadı</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="37"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1349"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1377"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1405"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1441"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1570"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1598"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1626"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1662"/>
+        <location filename="../src/Tool/commontools.cpp" line="61"/>
         <source>Keyboard</source>
         <translation>Klaviatura</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1349"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1377"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1405"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1441"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1570"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1598"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1626"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1662"/>
         <source>No keyboard found</source>
         <translation>Klaviatura tapılmadı</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="39"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1350"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1378"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1406"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1442"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1571"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1599"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1627"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1663"/>
+        <location filename="../src/Tool/commontools.cpp" line="63"/>
         <source>Mouse</source>
         <translation>Siçan</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1350"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1378"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1406"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1442"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1571"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1599"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1627"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1663"/>
         <source>No mouse found</source>
         <translation>Siçan tapılmadı</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="41"/>
-        <location filename="../src/Page/PageDriverManager.cpp" line="640"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1351"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1379"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1407"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1443"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1572"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1600"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1628"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1664"/>
+        <location filename="../src/Tool/commontools.cpp" line="65"/>
         <source>Printer</source>
         <translation>Printer</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1351"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1379"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1407"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1443"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1572"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1600"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1628"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1664"/>
         <source>No printer found</source>
         <translation>Printer tapılmadı</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1352"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1380"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1408"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1444"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1573"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1601"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1629"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1665"/>
         <source>Camera</source>
         <translation>Kamera</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1352"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1380"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1408"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1444"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1573"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1601"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1629"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1665"/>
         <source>No camera found</source>
         <translation>Kamera tapılmadı</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1353"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1381"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1409"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1445"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1574"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1602"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1630"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1666"/>
         <source>CD-ROM</source>
         <translation>CD-ROM</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1353"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1381"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1409"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1445"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1574"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1602"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1630"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1666"/>
         <source>No CD-ROM found</source>
         <translation>CD-ROM tapılmadı</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="43"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1354"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1382"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1410"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1446"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1575"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1603"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1631"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1667"/>
+        <location filename="../src/Tool/commontools.cpp" line="67"/>
+        <location filename="../src/Tool/commontools.cpp" line="69"/>
         <source>Other Devices</source>
         <translation>Digər cihazlar</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1354"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1382"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1410"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1446"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1575"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1603"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1631"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1667"/>
         <source>No other devices found</source>
         <translation>Başqa cihazlar tapılmadı</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="109"/>
-        <source>Array Handle</source>
-        <translation>Massiv göstəricisi</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="111"/>
-        <source>Form Factor</source>
-        <translation>Formfaktor</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="112"/>
-        <source>Set</source>
-        <translation>Ayarlamaq</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="113"/>
-        <source>Bank Locator</source>
-        <translation>Yuva aşkarlayıcı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="114"/>
-        <source>Type Detail</source>
-        <translation>Növ təfərrüatları</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="116"/>
-        <source>Part Number</source>
-        <translation>Hissə nömrəsi</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="117"/>
-        <source>Rank</source>
-        <translation>Dərəcə</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="118"/>
-        <source>Memory Technology</source>
-        <translation>Yaddaş texnologiyası</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="119"/>
-        <source>Memory Operating Mode Capability</source>
-        <translation>Yaddaşın işləmə rejimi imkanı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="120"/>
-        <source>Firmware Version</source>
-        <translation>Mikroproqram versiyası</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="121"/>
-        <source>Module Manufacturer ID</source>
-        <translation>Modul istehsalçısı kimliyi</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="122"/>
-        <source>Module Product ID</source>
-        <translation>Modulun məhsul İD-si</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="123"/>
-        <source>Memory Subsystem Controller Manufacturer ID</source>
-        <translation>Yaddaş alt sistem nəzarətçisi məlumatları</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="124"/>
-        <source>Memory Subsystem Controller Product ID</source>
-        <translation>Yaddaş alt sistem nəzarətçisinin İD-si</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="125"/>
-        <source>Non-Volatile Size</source>
-        <translation>Dəyişməz ölçü</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="126"/>
-        <source>Volatile Size</source>
-        <translation>Dəyişkən ölçü</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="127"/>
-        <source>Cache Size</source>
-        <translation>Keş ölçüsü</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceMemory.cpp" line="128"/>
-        <source>Logical Size</source>
-        <translation>Məntiqi ölçü</translation>
-    </message>
-    <message>
-        <location filename="../src/Tool/EDIDParser.cpp" line="179"/>
-        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="62"/>
-        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="79"/>
-        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="390"/>
-        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="420"/>
+        <location filename="../src/Tool/EDIDParser.cpp" line="218"/>
         <source>inch</source>
         <translation>düym</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="262"/>
-        <source>Date</source>
-        <translation>Tarix</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="280"/>
-        <source>ioport</source>
-        <translation>internet port</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceNetwork.cpp" line="281"/>
-        <source>network</source>
-        <translation>şəbəkə</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="111"/>
-        <source>battery</source>
-        <translation>batareya</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="149"/>
-        <source>native-path</source>
-        <translation>yerli yol</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="150"/>
-        <source>power supply</source>
-        <translation>enerji təhcizatı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="151"/>
-        <source>updated</source>
-        <translation>yenilənmiş</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="152"/>
-        <source>has history</source>
-        <translation>jurnal var</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="153"/>
-        <source>has statistics</source>
-        <translation>statistikalar var</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="154"/>
-        <source>rechargeable</source>
-        <translation>təkrar doldurulabilən</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="155"/>
-        <source>state</source>
-        <translation>vəziyyət</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="156"/>
-        <source>warning-level</source>
-        <translation>xəbərdarləq səviyyəsi</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="157"/>
-        <source>energy</source>
-        <translation>enerji</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="158"/>
-        <source>energy-empty</source>
-        <translation>enerji boşalıb</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="159"/>
-        <source>energy-full</source>
-        <translation>enerji dolu</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="160"/>
-        <source>energy-full-design</source>
-        <translation>tam dolma tərtibatı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="161"/>
-        <source>energy-rate</source>
-        <translation>enerji dəyəri</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="162"/>
-        <source>voltage</source>
-        <translation>gərginlik</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="163"/>
-        <source>percentage</source>
-        <translation>faiz</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="165"/>
-        <source>technology</source>
-        <translation>texnologiya</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="166"/>
-        <source>icon-name</source>
-        <translation>nişan adı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="167"/>
-        <source>online</source>
-        <translation>onlayn</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="168"/>
-        <source>daemon-version</source>
-        <translation>fon xidməti versiyası</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="169"/>
-        <source>on-battery</source>
-        <translation>batareyadan</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="170"/>
-        <source>lid-is-closed</source>
-        <translation>qapaq bağlıdır</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="171"/>
-        <source>lid-is-present</source>
-        <translation>qapaq mövcuddur</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePower.cpp" line="172"/>
-        <source>critical-action</source>
-        <translation>kritik əməl</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="128"/>
-        <source>copies</source>
-        <translation>kopyalar</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="129"/>
-        <source>job-cancel-after</source>
-        <translation>tapşırıq bundan sonra ləğv edildi</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="130"/>
-        <source>job-hold-until</source>
-        <translation>tapşırığı, buna qədər təxirə salmaq</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="131"/>
-        <source>job-priority</source>
-        <translation>iş üstünlüyü</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="132"/>
-        <source>marker-change-time</source>
-        <translation>markerin dəyişmə vaxtı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="133"/>
-        <source>number-up</source>
-        <translation>nömrələnmə</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="134"/>
-        <source>orientation-requested</source>
-        <translation>istiqamət tələb edilir</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="135"/>
-        <source>print-color-mode</source>
-        <translation>rəngli çap növü</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="136"/>
-        <source>printer-is-accepting-jobs</source>
-        <translation>printer işi qəbul edir</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="137"/>
-        <source>printer-is-shared</source>
-        <translation>printer paylaşılandır</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="138"/>
-        <source>printer-is-temporary</source>
-        <translation>printer müvəqqətidir</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="163"/>
-        <source>printer-make-and-model</source>
-        <translation>printer istehsalçısı və modeli</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="140"/>
-        <source>printer-state-change-time</source>
-        <translation>printerin vəziyyətinin dəyişmə vaxtı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="141"/>
-        <source>printer-state-reasons</source>
-        <translation>printerin vəziyyətinin səbəbləri</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="142"/>
-        <source>printer-type</source>
-        <translation>çap növü</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="143"/>
-        <source>printer-uri-supported</source>
-        <translation>printer ünvanı dəstəyi</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DevicePrint.cpp" line="144"/>
-        <source>sides</source>
-        <translation>tərəflər</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="261"/>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="279"/>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="526"/>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="577"/>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="593"/>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="597"/>
-        <source>SSD</source>
-        <translation>SSD</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="263"/>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="281"/>
-        <source>HDD</source>
-        <translation>HDD</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="396"/>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="488"/>
-        <source>bus info</source>
-        <translation>kanal məlumatı</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="490"/>
-        <source>logicalsectorsize</source>
-        <translation>məntiqi sektor ölçüsü</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="492"/>
-        <source>sectorsize</source>
-        <translation>sektor ölçüsü</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="493"/>
-        <source>guid</source>
-        <translation>guid</translation>
-    </message>
-    <message>
-        <location filename="../src/DeviceManager/DeviceStorage.cpp" line="496"/>
-        <source>Geometry (Logical)</source>
-        <translation>Geometriya (Məntiqi)</translation>
-    </message>
-    <message>
-        <location filename="../src/main.cpp" line="63"/>
-        <location filename="../src/main.cpp" line="65"/>
+        <location filename="../src/main.cpp" line="85"/>
+        <location filename="../src/main.cpp" line="87"/>
         <source>Device Manager</source>
         <translation>Cihaz idarəetməsi</translation>
     </message>
     <message>
-        <location filename="../src/main.cpp" line="66"/>
+        <location filename="../src/main.cpp" line="88"/>
         <source>Device Manager is a handy tool for viewing hardware information and managing the devices.</source>
         <translation>Cihaz İdarəetməsi avadanlıq haqqında məlumatlara baxmaq və cihazları idarə etmək üçün lazımlı bir vasitədir.</translation>
     </message>
     <message>
-        <location filename="../src/main.cpp" line="112"/>
+        <location filename="../src/main.cpp" line="177"/>
         <source>New drivers available! Install or update them now.</source>
         <translation>Yeni sürücülər əlçatandır! Onları indi quraşdırın və ya yeniləyin.</translation>
     </message>
     <message>
-        <location filename="../src/main.cpp" line="113"/>
+        <location filename="../src/main.cpp" line="178"/>
         <source>View</source>
         <translation type="unfinished"></translation>
     </message>
@@ -3755,171 +3376,171 @@
         <translation>Sürücüləri bu yolda axtarın</translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="92"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="97"/>
         <source>%1 driver updates available</source>
         <translation>%1 sürücü yenilənmələri əlçatandır</translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="98"/>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="366"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="103"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="373"/>
         <source>Time checked: %1</source>
         <translation>Yoxlanılma vaxtı: %1</translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="148"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="153"/>
         <source>Downloading drivers for %1...</source>
         <translation>%1 üçün sürücülər endirilir...</translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="150"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="155"/>
         <source>Download speed: %1 Downloaded %2/%3</source>
         <translation>Endirmə sürəti: %1 Endirildi: %2/%3</translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="196"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="201"/>
         <source>Installing drivers for %1...</source>
         <translation>%1 üçün sürücülər quraşdırılır...</translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="238"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="243"/>
         <source>%1 drivers installed, %2 drivers failed</source>
         <translation>%1 sürücü quraşdırıldı, %2 sürücü alınmadı</translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="240"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="245"/>
         <source>%1 drivers installed</source>
         <translation>%1 sürücüquraşdırıldı</translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="280"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="285"/>
         <source>Failed to install drivers</source>
         <translation>Sürücülərin quraşdırılması baş tutmadı</translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="320"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="327"/>
         <source>Network error. Reconnecting...</source>
         <translation>Şəbəkə xətası. Yenidən qoşulur...</translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="322"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="329"/>
         <source>Download speed: %1</source>
         <translation>Endirmə srəti: %1</translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="363"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="370"/>
         <source>Your drivers are up to date</source>
         <translation>Sürücüləriniz köhnəlib</translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="452"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="460"/>
         <source>All drivers have been backed up</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="454"/>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="496"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="462"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="504"/>
         <source>A total of %1 drivers, of which %2 have been backed up</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="492"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="500"/>
         <source>You have %1 drivers that can be backed up, it is recommended to do so immediately</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="495"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="503"/>
         <source>You have %1 drivers that can be backed up</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="540"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="548"/>
         <source>Backing up the %1 driver, a total of %2 drivers</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="541"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="549"/>
         <source>Backing up: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="579"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="587"/>
         <source>%1 drivers backed up, %2 drivers failed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="581"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="589"/>
         <source>Failed to backup drivers</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="583"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="591"/>
         <source>%1 drivers backed up</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="622"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="630"/>
         <source>You have %1 drivers that can be restored</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="623"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="631"/>
         <source>Please select a driver to restore</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="653"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="661"/>
         <source>Driver is restoring...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="654"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="662"/>
         <source>Restoring: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="797"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="805"/>
         <source>reboot</source>
         <translation>yenidən başladın</translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="798"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="806"/>
         <source>Please %1 for the installed drivers to take effect</source>
         <translation>Sürücülərin işə düşməsi üçün lütfən %1</translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="806"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="814"/>
         <source>View backup path</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="819"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="827"/>
         <source>Backup All</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="809"/>
         <location filename="../src/Widget/DriverScanWidget.cpp" line="283"/>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="801"/>
         <source>submit feedback</source>
         <translation>rəy göndərin</translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="802"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="810"/>
         <source>Please try again or %1 to us</source>
         <translation>Lütfən yenidən cəhd edin və ya bizə %1</translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="809"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="817"/>
         <source>Install All</source>
         <translation>Hamısını quraşdırın</translation>
     </message>
     <message>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="822"/>
         <location filename="../src/Widget/DriverScanWidget.cpp" line="287"/>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="814"/>
         <source>Scan Again</source>
         <translation>Yenidən axtarılsın</translation>
     </message>
     <message>
-        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="824"/>
+        <location filename="../src/Widget/DetectedStatusWidget.cpp" line="832"/>
         <source>Cancel</source>
         <translation>İmtina</translation>
     </message>
@@ -3955,151 +3576,151 @@
         <translation>Lütfən yenidən axtarın edin və ya bizə %1</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="601"/>
+        <location filename="../src/Page/MainWindow.cpp" line="696"/>
         <source>You are installing a driver, which will be interrupted if you exit.</source>
         <translation>Sürücü quraşdırılır, indi çıxsanız quraşdırma pozulacaq.</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="602"/>
-        <location filename="../src/Page/MainWindow.cpp" line="615"/>
-        <location filename="../src/Page/MainWindow.cpp" line="628"/>
+        <location filename="../src/Page/MainWindow.cpp" line="697"/>
+        <location filename="../src/Page/MainWindow.cpp" line="710"/>
+        <location filename="../src/Page/MainWindow.cpp" line="723"/>
         <source>Are you sure you want to exit?</source>
         <translation>Çıxmaq istədiyinizə əminsiniz?</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="605"/>
-        <location filename="../src/Page/MainWindow.cpp" line="618"/>
-        <location filename="../src/Page/MainWindow.cpp" line="631"/>
+        <location filename="../src/Page/MainWindow.cpp" line="700"/>
+        <location filename="../src/Page/MainWindow.cpp" line="713"/>
+        <location filename="../src/Page/MainWindow.cpp" line="726"/>
         <source>Exit</source>
         <comment>button</comment>
         <translation>Çıxış</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="606"/>
-        <location filename="../src/Page/MainWindow.cpp" line="619"/>
-        <location filename="../src/Page/MainWindow.cpp" line="632"/>
+        <location filename="../src/Page/MainWindow.cpp" line="701"/>
+        <location filename="../src/Page/MainWindow.cpp" line="714"/>
+        <location filename="../src/Page/MainWindow.cpp" line="727"/>
         <source>Cancel</source>
         <comment>button</comment>
         <translation>İmtina</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="614"/>
+        <location filename="../src/Page/MainWindow.cpp" line="709"/>
         <source>You are backing up drivers, which will be interrupted if you exit.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="627"/>
+        <location filename="../src/Page/MainWindow.cpp" line="722"/>
         <source>You are restoring drivers, which will be interrupted if you exit.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="34"/>
+        <location filename="../src/Tool/commontools.cpp" line="58"/>
         <source>Bluetooth adapter</source>
         <translation>Bluetooth uzlaşdırıcı</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="35"/>
-        <location filename="../src/Tool/commontools.cpp" line="42"/>
+        <location filename="../src/Tool/commontools.cpp" line="59"/>
+        <location filename="../src/Tool/commontools.cpp" line="66"/>
         <source>Imaging device</source>
         <translation>Təsvir cihazı</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="36"/>
+        <location filename="../src/Tool/commontools.cpp" line="60"/>
         <source>Display adapter</source>
         <translation>Ekran uzlaşdırıcı</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="38"/>
+        <location filename="../src/Tool/commontools.cpp" line="62"/>
         <source>Sound card</source>
         <translation>Səs kartı</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="40"/>
+        <location filename="../src/Tool/commontools.cpp" line="64"/>
         <source>Network adapter</source>
         <translation>Şəbəkə uzlaşdırıcısı</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="44"/>
+        <location filename="../src/Tool/commontools.cpp" line="68"/>
         <source>Wireless network adapter</source>
         <translation>Simsiz şəbəkə uzlaşdırıcısı</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="63"/>
+        <location filename="../src/Tool/commontools.cpp" line="88"/>
         <source>Installation successful</source>
         <translation>Quraşdırma uğurlu oldu</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="64"/>
+        <location filename="../src/Tool/commontools.cpp" line="89"/>
         <source>Installation failed</source>
         <translation>Quraşdırılma alınmadı</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="65"/>
+        <location filename="../src/Tool/commontools.cpp" line="90"/>
         <source>Downloading</source>
         <translation>Endirilir</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="66"/>
+        <location filename="../src/Tool/commontools.cpp" line="91"/>
         <source>Installing</source>
         <translation>Quraşdırılır</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="67"/>
+        <location filename="../src/Tool/commontools.cpp" line="92"/>
         <source>Not installed</source>
         <translation>Quraşdırılmadı</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="68"/>
+        <location filename="../src/Tool/commontools.cpp" line="93"/>
         <source>Out-of-date</source>
         <translation>Köhnəlib</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="69"/>
+        <location filename="../src/Tool/commontools.cpp" line="94"/>
         <source>Waiting</source>
         <translation>Gözləyir</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="70"/>
+        <location filename="../src/Tool/commontools.cpp" line="95"/>
         <source>Not backed up</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="71"/>
+        <location filename="../src/Tool/commontools.cpp" line="96"/>
         <source>Backing up</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="72"/>
+        <location filename="../src/Tool/commontools.cpp" line="97"/>
         <source>Backup failed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="73"/>
+        <location filename="../src/Tool/commontools.cpp" line="98"/>
         <source>Backup successful</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="74"/>
+        <location filename="../src/Tool/commontools.cpp" line="99"/>
         <source>Restoring</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="78"/>
+        <location filename="../src/Tool/commontools.cpp" line="103"/>
         <source>Unknown error</source>
         <translation>Bilinməyən xəta</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="79"/>
+        <location filename="../src/Tool/commontools.cpp" line="104"/>
         <source>Network error</source>
         <translation>Şəbəkə xətası</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="80"/>
+        <location filename="../src/Tool/commontools.cpp" line="105"/>
         <source>Canceled</source>
         <translation>İmtina edildi</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="81"/>
+        <location filename="../src/Tool/commontools.cpp" line="106"/>
         <source>Failed to get driver files</source>
         <translation>Sürücü faylları alına bilmədi</translation>
     </message>
@@ -4128,7 +3749,7 @@
     <name>TableWidget</name>
     <message>
         <location filename="../src/Widget/TableWidget.cpp" line="34"/>
-        <location filename="../src/Widget/TableWidget.cpp" line="207"/>
+        <location filename="../src/Widget/TableWidget.cpp" line="209"/>
         <source>Disable</source>
         <translation>Söndürmək</translation>
     </message>
@@ -4158,8 +3779,8 @@
         <translation>Kompyuteri ayıltmağa ona icazə verin</translation>
     </message>
     <message>
-        <location filename="../src/Widget/TableWidget.cpp" line="212"/>
-        <location filename="../src/Widget/TableWidget.cpp" line="319"/>
+        <location filename="../src/Widget/TableWidget.cpp" line="214"/>
+        <location filename="../src/Widget/TableWidget.cpp" line="339"/>
         <source>Enable</source>
         <translation>Aktiv etmək</translation>
     </message>
@@ -4195,7 +3816,7 @@
 <context>
     <name>UrlChooserEdit</name>
     <message>
-        <location filename="../src/Widget/UrlChooserEdit.cpp" line="86"/>
+        <location filename="../src/Widget/UrlChooserEdit.cpp" line="89"/>
         <source>Select a local folder please</source>
         <translation>Yerli qovluğu seçin</translation>
     </message>
