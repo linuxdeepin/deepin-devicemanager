@@ -31,17 +31,17 @@
 <context>
     <name>CommonTools</name>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="101"/>
+        <location filename="../src/Tool/commontools.cpp" line="107"/>
         <source>EC_NOTIFY_NETWORK</source>
         <translation>EC_NOTIFY_NETWORK</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="102"/>
+        <location filename="../src/Tool/commontools.cpp" line="108"/>
         <source>EC_REINSTALL</source>
         <translation>EC_REINSTALL</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="103"/>
+        <location filename="../src/Tool/commontools.cpp" line="109"/>
         <source>EC_6</source>
         <translation>EC_6</translation>
     </message>
@@ -1504,13 +1504,13 @@
 <context>
     <name>DeviceCpu</name>
     <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="253"/>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="264"/>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="296"/>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="307"/>
         <source>Processor</source>
         <translation>بىر تەرەپ قىلغۇچ</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="262"/>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="305"/>
         <source>Core(s)</source>
         <translation>يادرو</translation>
     </message>
@@ -2168,47 +2168,47 @@
 <context>
     <name>DeviceGenerator</name>
     <message>
-        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1291"/>
+        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1492"/>
         <source>Model Name</source>
         <translation>نامى</translation>
     </message>
     <message>
-        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1295"/>
+        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1496"/>
         <source>Vendor ID</source>
         <translation>ئىشلەپچىقارغۇچى</translation>
     </message>
     <message>
-        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1299"/>
+        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1500"/>
         <source>Architecture</source>
         <translation>قۇرۇلما</translation>
     </message>
     <message>
-        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1303"/>
+        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1504"/>
         <source>CPU(s)</source>
         <translation>مەنتىقىي پىروتسېسور</translation>
     </message>
     <message>
-        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1305"/>
+        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1506"/>
         <source>Thread(s)</source>
         <translation>ھەر يادرو خېتى سانى</translation>
     </message>
     <message>
-        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1314"/>
+        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1515"/>
         <source>L1d cache</source>
         <translation>كېش (سانلىق) L1</translation>
     </message>
     <message>
-        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1324"/>
+        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1525"/>
         <source>L1i cache</source>
         <translation>كېش (بۇيرۇق) L1</translation>
     </message>
     <message>
-        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1334"/>
+        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1535"/>
         <source>L2 cache</source>
         <translation>كېش L2</translation>
     </message>
     <message>
-        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1344"/>
+        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1545"/>
         <source>L3 cache</source>
         <translation>كېش L3</translation>
     </message>
@@ -2218,27 +2218,27 @@
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="142"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="283"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1701"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1721"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1742"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1753"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1767"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1780"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1685"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1705"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1726"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1737"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1751"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1764"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1779"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1795"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1811"/>
         <source>Overview</source>
         <translation>ئومۇمىي چۈشەنچە</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="148"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="261"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1897"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1881"/>
         <source>CPU</source>
         <translation>بىر تەرەپ قىلغۇچ</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="153"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1900"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1884"/>
         <source>CPU quantity</source>
         <translation>بىر تەرەپ قىلغۇچ مىقدارى</translation>
     </message>
@@ -2340,16 +2340,16 @@
         <translation>باشقا ئۈسكۈنىلەر</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1707"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1771"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1802"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1691"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1755"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1786"/>
         <source>Device</source>
         <translation>ئۈسكۈنە</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1715"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1775"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1806"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1699"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1759"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1790"/>
         <source>OS</source>
         <translation>مەشغۇلات سىستېمىسى</translation>
     </message>
@@ -2357,8 +2357,8 @@
 <context>
     <name>DeviceMonitor</name>
     <message>
-        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="578"/>
-        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="581"/>
+        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="644"/>
+        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="647"/>
         <source>%1@%2Hz</source>
         <translation>%1@%2Hz</translation>
     </message>
@@ -2461,88 +2461,88 @@
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="241"/>
+        <location filename="../src/Page/MainWindow.cpp" line="256"/>
         <source>Device Info</source>
         <comment>export file&apos;s name</comment>
         <translation>ئۈسكۈنە ئۇچۇرى</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="312"/>
+        <location filename="../src/Page/MainWindow.cpp" line="327"/>
         <source>Display shortcuts</source>
         <translation>تېزلەتمىلەرنى كۆرسەت</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="313"/>
+        <location filename="../src/Page/MainWindow.cpp" line="328"/>
         <source>Close</source>
         <translation>تاقاش</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="314"/>
+        <location filename="../src/Page/MainWindow.cpp" line="329"/>
         <source>Help</source>
         <translation>ياردەم</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="315"/>
+        <location filename="../src/Page/MainWindow.cpp" line="330"/>
         <source>Copy</source>
         <translation>كۆچۈرۈش</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="319"/>
+        <location filename="../src/Page/MainWindow.cpp" line="334"/>
         <source>System</source>
         <translation>سىستېما</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="326"/>
+        <location filename="../src/Page/MainWindow.cpp" line="341"/>
         <source>Export</source>
         <translation>ئېكسپورت</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="327"/>
+        <location filename="../src/Page/MainWindow.cpp" line="342"/>
         <source>Refresh</source>
         <translation>يېڭىلاش</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="331"/>
+        <location filename="../src/Page/MainWindow.cpp" line="346"/>
         <source>Device Manager</source>
         <translation>ئۈسكۈنە باشقۇرغۇچى</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="400"/>
+        <location filename="../src/Page/MainWindow.cpp" line="415"/>
         <source>Hardware</source>
         <translation>قاتتىق دېتال</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="400"/>
+        <location filename="../src/Page/MainWindow.cpp" line="415"/>
         <source>Drivers</source>
         <translation>قوزغاتقۇچ</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="552"/>
+        <location filename="../src/Page/MainWindow.cpp" line="574"/>
         <source>Monitor</source>
         <translation>كۆرسىتىش ئۈسكۈنىسى</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="552"/>
+        <location filename="../src/Page/MainWindow.cpp" line="574"/>
         <source>Overview</source>
         <translation>ئومۇمىي چۈشەنچە</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="556"/>
+        <location filename="../src/Page/MainWindow.cpp" line="578"/>
         <source>Display Adapter</source>
         <translation>كۆرسەتكۈچ ماسلاشتۇرغۇچ</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="560"/>
+        <location filename="../src/Page/MainWindow.cpp" line="582"/>
         <source>CPU</source>
         <translation>بىر تەرەپ قىلغۇچ</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="564"/>
+        <location filename="../src/Page/MainWindow.cpp" line="586"/>
         <source>Network Adapter</source>
         <translation>تور ماسلاشتۇرغۇچ</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="570"/>
+        <location filename="../src/Page/MainWindow.cpp" line="592"/>
         <source>Battery</source>
         <translation>باتارېيە</translation>
     </message>
@@ -3042,66 +3042,66 @@
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1575"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1603"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1631"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1667"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1559"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1587"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1615"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1651"/>
         <source>CPU</source>
         <translation>بىر تەرەپ قىلغۇچ</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1575"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1603"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1631"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1667"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1559"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1587"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1615"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1651"/>
         <source>No CPU found</source>
         <translation>بىر تەرەپ قىلغۇچ تېپىلمىدى</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1576"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1604"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1632"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1668"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1560"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1588"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1616"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1652"/>
         <source>Motherboard</source>
         <translation>ئانا تاختا</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1576"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1604"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1632"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1668"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1560"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1588"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1616"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1652"/>
         <source>No motherboard found</source>
         <translation>باش تاختا تېپىلمىدى</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1577"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1605"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1633"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1669"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1561"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1589"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1617"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1653"/>
         <source>Memory</source>
         <translation>ساقلىغۇ</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1577"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1605"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1633"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1669"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1561"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1589"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1617"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1653"/>
         <source>No memory found</source>
         <translation>ئىچكى ساقلىغۇچ تېپىلمىدى</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1578"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1606"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1634"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1670"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1562"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1590"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1618"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1654"/>
         <source>Storage</source>
         <translation>ساقلاش</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1578"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1606"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1634"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1670"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1562"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1590"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1618"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1654"/>
         <source>No disk found</source>
         <translation>دىسكا تېپىلمىدى</translation>
     </message>
@@ -3122,220 +3122,220 @@
         <translation>قوزغاتقۇچنى زاپاسلاش مەغلۇپ بولدى!</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1579"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1607"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1635"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1671"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1563"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1591"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1619"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1655"/>
         <location filename="../src/Page/PageDriverManager.cpp" line="674"/>
         <source>Display Adapter</source>
         <translation>ماسلاشتۇرغۇچنى كۆرسىتىش</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1579"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1607"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1635"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1671"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1563"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1591"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1619"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1655"/>
         <source>No GPU found</source>
         <translation>GPU تېپىلمىدى</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1580"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1608"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1636"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1672"/>
-        <location filename="../src/Page/MainWindow.cpp" line="513"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1564"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1592"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1620"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1656"/>
+        <location filename="../src/Page/MainWindow.cpp" line="535"/>
         <source>Monitor</source>
         <translation>نازارەتچى</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1580"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1608"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1636"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1672"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1564"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1592"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1620"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1656"/>
         <source>No monitor found</source>
         <translation>نازارەتچى تېپىلمىدى</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1581"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1609"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1637"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1673"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1565"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1593"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1621"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1657"/>
         <location filename="../src/Page/PageDriverManager.cpp" line="683"/>
         <source>Network Adapter</source>
         <translation>تور ماسلاشتۇرغۇچ</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1581"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1609"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1637"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1673"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1565"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1593"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1621"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1657"/>
         <source>No network adapter found</source>
         <translation>تور ماسلاشتۇرغۇچ تېپىلمىدى</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1582"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1610"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1638"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1674"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1566"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1594"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1622"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1658"/>
         <location filename="../src/Page/PageDriverManager.cpp" line="677"/>
         <source>Sound Adapter</source>
         <translation>ئاۋاز ماسلاشتۇرغۇچ</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1582"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1610"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1638"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1674"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1566"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1594"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1622"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1658"/>
         <source>No audio device found</source>
         <translation>ئاۋاز ئۈسكۈنىسى تېپىلمىدى</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1583"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1611"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1639"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1675"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1567"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1595"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1623"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1659"/>
         <location filename="../src/Page/PageDriverManager.cpp" line="680"/>
         <source>Bluetooth</source>
         <translation>كۆك چىش</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1583"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1611"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1639"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1675"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1567"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1595"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1623"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1659"/>
         <source>No Bluetooth device found</source>
         <translation>كۆك چىش ئۈسكۈنىسى تېپىلمىدى</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1584"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1612"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1640"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1676"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1568"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1596"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1624"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1660"/>
         <source>Other PCI Devices</source>
         <translation>باشقا PCI ئۈسكۈنىلىرى</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1584"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1612"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1640"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1676"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1568"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1596"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1624"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1660"/>
         <source>No other PCI devices found</source>
         <translation>باشقا PCI ئۈسكۈنىلىرى تېپىلمىدى</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1585"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1613"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1641"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1677"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1569"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1597"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1625"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1661"/>
         <source>Power</source>
         <translation>توك</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1585"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1613"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1641"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1677"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1569"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1597"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1625"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1661"/>
         <source>No battery found</source>
         <translation>باتارېيە تېپىلمىدى</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1586"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1614"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1642"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1678"/>
-        <location filename="../src/Tool/commontools.cpp" line="55"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1570"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1598"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1626"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1662"/>
+        <location filename="../src/Tool/commontools.cpp" line="61"/>
         <source>Keyboard</source>
         <translation>كۇنۇپكا تاختىسى</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1586"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1614"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1642"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1678"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1570"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1598"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1626"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1662"/>
         <source>No keyboard found</source>
         <translation>ھېچقانداق كۇنۇپكا تاختىسى تېپىلمىدى</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1587"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1615"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1643"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1679"/>
-        <location filename="../src/Tool/commontools.cpp" line="57"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1571"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1599"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1627"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1663"/>
+        <location filename="../src/Tool/commontools.cpp" line="63"/>
         <source>Mouse</source>
         <translation>چاشقىنەك</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1587"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1615"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1643"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1679"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1571"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1599"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1627"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1663"/>
         <source>No mouse found</source>
         <translation>مائۇس تېپىلمىدى</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1588"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1616"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1644"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1680"/>
-        <location filename="../src/Tool/commontools.cpp" line="59"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1572"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1600"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1628"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1664"/>
+        <location filename="../src/Tool/commontools.cpp" line="65"/>
         <source>Printer</source>
         <translation>پىرىنتېر</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1588"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1616"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1644"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1680"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1572"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1600"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1628"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1664"/>
         <source>No printer found</source>
         <translation>پىرىنتېر تېپىلمىدى</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1589"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1617"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1645"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1681"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1573"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1601"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1629"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1665"/>
         <source>Camera</source>
         <translation>كامېرا</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1589"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1617"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1645"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1681"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1573"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1601"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1629"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1665"/>
         <source>No camera found</source>
         <translation>كامېرا تېپىلمىدى</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1590"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1618"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1646"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1682"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1574"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1602"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1630"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1666"/>
         <source>CD-ROM</source>
         <translation>قوزغاتقۇچ</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1590"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1618"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1646"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1682"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1574"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1602"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1630"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1666"/>
         <source>No CD-ROM found</source>
         <translation>قوزغاتقۇچ تېپىلمىدى</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1591"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1619"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1647"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1683"/>
-        <location filename="../src/Tool/commontools.cpp" line="61"/>
-        <location filename="../src/Tool/commontools.cpp" line="63"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1575"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1603"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1631"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1667"/>
+        <location filename="../src/Tool/commontools.cpp" line="67"/>
+        <location filename="../src/Tool/commontools.cpp" line="69"/>
         <source>Other Devices</source>
         <translation>باشقا ئۈسكۈنىلەر</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1591"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1619"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1647"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1683"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1575"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1603"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1631"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1667"/>
         <source>No other devices found</source>
         <translation>باشقا ئۈسكۈنىلەر تېپىلمىدى</translation>
     </message>
@@ -3576,151 +3576,151 @@
         <translation>قايتا تەكشۈرۈڭ ياكى بىزگە %1 قىلىڭ</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="680"/>
+        <location filename="../src/Page/MainWindow.cpp" line="696"/>
         <source>You are installing a driver, which will be interrupted if you exit.</source>
         <translation>ھازىر قوزغاتقۇچ قاچىلاۋاتىسىز، چىقىپ كەتسىڭىز ۋەزىپە ئۈزۈلۈپ قالىدۇ</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="681"/>
-        <location filename="../src/Page/MainWindow.cpp" line="694"/>
-        <location filename="../src/Page/MainWindow.cpp" line="707"/>
+        <location filename="../src/Page/MainWindow.cpp" line="697"/>
+        <location filename="../src/Page/MainWindow.cpp" line="710"/>
+        <location filename="../src/Page/MainWindow.cpp" line="723"/>
         <source>Are you sure you want to exit?</source>
         <translation>چىقىشنى جەزىملەمسىز؟</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="684"/>
-        <location filename="../src/Page/MainWindow.cpp" line="697"/>
-        <location filename="../src/Page/MainWindow.cpp" line="710"/>
+        <location filename="../src/Page/MainWindow.cpp" line="700"/>
+        <location filename="../src/Page/MainWindow.cpp" line="713"/>
+        <location filename="../src/Page/MainWindow.cpp" line="726"/>
         <source>Exit</source>
         <comment>button</comment>
         <translation>چىقىش</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="685"/>
-        <location filename="../src/Page/MainWindow.cpp" line="698"/>
-        <location filename="../src/Page/MainWindow.cpp" line="711"/>
+        <location filename="../src/Page/MainWindow.cpp" line="701"/>
+        <location filename="../src/Page/MainWindow.cpp" line="714"/>
+        <location filename="../src/Page/MainWindow.cpp" line="727"/>
         <source>Cancel</source>
         <comment>button</comment>
         <translation>بىكار قىلىش</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="693"/>
+        <location filename="../src/Page/MainWindow.cpp" line="709"/>
         <source>You are backing up drivers, which will be interrupted if you exit.</source>
         <translation>ھازىر قوزغاتقۇچ زاپاسلاۋاتىسىز، چىقىپ كەتسىڭىز ۋەزىپە ئۈزۈلۈپ قالىدۇ</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="706"/>
+        <location filename="../src/Page/MainWindow.cpp" line="722"/>
         <source>You are restoring drivers, which will be interrupted if you exit.</source>
         <translation>ھازىر قوزغاتقۇچنى ئەسلىگە كەلتۈرۈۋاتىسىز، چىقىپ كەتسىڭىز ۋەزىپە ئۈزۈلۈپ قالىدۇ</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="52"/>
+        <location filename="../src/Tool/commontools.cpp" line="58"/>
         <source>Bluetooth adapter</source>
         <translation>كۆك چىش ماسلاشتۇرغۇچ</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="53"/>
-        <location filename="../src/Tool/commontools.cpp" line="60"/>
+        <location filename="../src/Tool/commontools.cpp" line="59"/>
+        <location filename="../src/Tool/commontools.cpp" line="66"/>
         <source>Imaging device</source>
         <translation>رەسىم ئۈسكۈنىسى</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="54"/>
+        <location filename="../src/Tool/commontools.cpp" line="60"/>
         <source>Display adapter</source>
         <translation>كۆرسەتكۈچ ماسلاشتۇرغۇچ</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="56"/>
+        <location filename="../src/Tool/commontools.cpp" line="62"/>
         <source>Sound card</source>
         <translation>ئاۋاز كارتىسى</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="58"/>
+        <location filename="../src/Tool/commontools.cpp" line="64"/>
         <source>Network adapter</source>
         <translation>تور ماسلاشتۇرغۇچ</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="62"/>
+        <location filename="../src/Tool/commontools.cpp" line="68"/>
         <source>Wireless network adapter</source>
         <translation>سىمسىز تور ماسلاشتۇرغۇچ</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="82"/>
+        <location filename="../src/Tool/commontools.cpp" line="88"/>
         <source>Installation successful</source>
         <translation>قاچىلاش مۇۋەپپەقىيەتلىك بولدى</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="83"/>
+        <location filename="../src/Tool/commontools.cpp" line="89"/>
         <source>Installation failed</source>
         <translation>قاچىلاش مەغلۇپ بولدى</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="84"/>
+        <location filename="../src/Tool/commontools.cpp" line="90"/>
         <source>Downloading</source>
         <translation>چۈشۈرۈۋاتىدۇ</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="85"/>
+        <location filename="../src/Tool/commontools.cpp" line="91"/>
         <source>Installing</source>
         <translation>قاچىلاۋاتىدۇ</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="86"/>
+        <location filename="../src/Tool/commontools.cpp" line="92"/>
         <source>Not installed</source>
         <translation>قوزغاتقۇچ قاچىلانمىغان</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="87"/>
+        <location filename="../src/Tool/commontools.cpp" line="93"/>
         <source>Out-of-date</source>
         <translation>قوزغاتقۇچنى يېڭىلىغىلى بولىدۇ</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="88"/>
+        <location filename="../src/Tool/commontools.cpp" line="94"/>
         <source>Waiting</source>
         <translation>كۈتۈۋاتىدۇ</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="89"/>
+        <location filename="../src/Tool/commontools.cpp" line="95"/>
         <source>Not backed up</source>
         <translation>قوزغاتقۇچ زاپاسلانمىغان</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="90"/>
+        <location filename="../src/Tool/commontools.cpp" line="96"/>
         <source>Backing up</source>
         <translation>زاپاسلاۋاتىدۇ</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="91"/>
+        <location filename="../src/Tool/commontools.cpp" line="97"/>
         <source>Backup failed</source>
         <translation>زاپاسلاش مەغلۇپ بولدى</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="92"/>
+        <location filename="../src/Tool/commontools.cpp" line="98"/>
         <source>Backup successful</source>
         <translation>زاپاسلاش مۇۋەپپەقىيەتلىك بولدى</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="93"/>
+        <location filename="../src/Tool/commontools.cpp" line="99"/>
         <source>Restoring</source>
         <translation>ئەسلىگە كەلتۈرۈۋاتىدۇ</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="97"/>
+        <location filename="../src/Tool/commontools.cpp" line="103"/>
         <source>Unknown error</source>
         <translation>نامەلۇم خاتالىق</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="98"/>
+        <location filename="../src/Tool/commontools.cpp" line="104"/>
         <source>Network error</source>
         <translation>تور خاتالىقى</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="99"/>
+        <location filename="../src/Tool/commontools.cpp" line="105"/>
         <source>Canceled</source>
         <translation>بىكار قىلىندى</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="100"/>
+        <location filename="../src/Tool/commontools.cpp" line="106"/>
         <source>Failed to get driver files</source>
         <translation>قوزغاتقۇچ ھۆججەتلىرىنى ئېلىش مەغلۇپ بولدى</translation>
     </message>

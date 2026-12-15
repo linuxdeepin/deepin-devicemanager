@@ -31,17 +31,17 @@
 <context>
     <name>CommonTools</name>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="101"/>
+        <location filename="../src/Tool/commontools.cpp" line="107"/>
         <source>EC_NOTIFY_NETWORK</source>
         <translation>EC_NOTIFY_NETWORK</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="102"/>
+        <location filename="../src/Tool/commontools.cpp" line="108"/>
         <source>EC_REINSTALL</source>
         <translation>EC_REINSTALL</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="103"/>
+        <location filename="../src/Tool/commontools.cpp" line="109"/>
         <source>EC_6</source>
         <translation>EC_6</translation>
     </message>
@@ -1504,13 +1504,13 @@
 <context>
     <name>DeviceCpu</name>
     <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="253"/>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="264"/>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="296"/>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="307"/>
         <source>Processor</source>
         <translation>གཏན་ཚིགས་ཐག་གཅོད་ཆས།</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="262"/>
+        <location filename="../src/DeviceManager/DeviceCpu.cpp" line="305"/>
         <source>Core(s)</source>
         <translation>ལྟེ་བ།</translation>
     </message>
@@ -2168,47 +2168,47 @@
 <context>
     <name>DeviceGenerator</name>
     <message>
-        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1291"/>
+        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1492"/>
         <source>Model Name</source>
         <translation>མིང་།</translation>
     </message>
     <message>
-        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1295"/>
+        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1496"/>
         <source>Vendor ID</source>
         <translation>བཟོ་བྱེད་མཁན།</translation>
     </message>
     <message>
-        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1299"/>
+        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1500"/>
         <source>Architecture</source>
         <translation>གཞི་སྒྲོམ།</translation>
     </message>
     <message>
-        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1303"/>
+        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1504"/>
         <source>CPU(s)</source>
         <translation>འཚར་ལོན་སྒྲིག་བྱེད།</translation>
     </message>
     <message>
-        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1305"/>
+        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1506"/>
         <source>Thread(s)</source>
         <translation>སྙིང་རྫས་རེའི་ཐིག་སྒྲོན་གྲངས།</translation>
     </message>
     <message>
-        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1314"/>
+        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1515"/>
         <source>L1d cache</source>
         <translation>L1 གཏོགས་ཁང་ (གཞི་གྲངས)</translation>
     </message>
     <message>
-        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1324"/>
+        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1525"/>
         <source>L1i cache</source>
         <translation>L1 གཏོགས་ཁང་ (བཀའ་རིན)</translation>
     </message>
     <message>
-        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1334"/>
+        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1535"/>
         <source>L2 cache</source>
         <translation>L2 གཏོགས་ཁང་</translation>
     </message>
     <message>
-        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1344"/>
+        <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1545"/>
         <source>L3 cache</source>
         <translation>L3 གཏོགས་ཁང་</translation>
     </message>
@@ -2218,27 +2218,27 @@
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="142"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="283"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1701"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1721"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1742"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1753"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1767"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1780"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1685"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1705"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1726"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1737"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1751"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1764"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1779"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1795"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1811"/>
         <source>Overview</source>
         <translation>གནས་ཚུལ་རགས་བསྡུས།</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="148"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="261"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1897"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1881"/>
         <source>CPU</source>
         <translation>ཐག་གཅོད་ཆས།</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="153"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1900"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1884"/>
         <source>CPU quantity</source>
         <translation>CPUགྲངས་ཚད།</translation>
     </message>
@@ -2340,16 +2340,16 @@
         <translation>སྒྲིག་ཆས་གཞན་དག</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1707"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1771"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1802"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1691"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1755"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1786"/>
         <source>Device</source>
         <translation>སྒྲིག་ཆས།</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1715"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1775"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1806"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1699"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1759"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1790"/>
         <source>OS</source>
         <translation>བཀོལ་སྤྱོད་མ་ལག</translation>
     </message>
@@ -2357,8 +2357,8 @@
 <context>
     <name>DeviceMonitor</name>
     <message>
-        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="578"/>
-        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="581"/>
+        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="644"/>
+        <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="647"/>
         <source>%1@%2Hz</source>
         <translation>%1@%2Hz</translation>
     </message>
@@ -2461,88 +2461,88 @@
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="241"/>
+        <location filename="../src/Page/MainWindow.cpp" line="256"/>
         <source>Device Info</source>
         <comment>export file&apos;s name</comment>
         <translation>སྒྲིག་ཆས་ཆ་འཕྲིན།</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="312"/>
+        <location filename="../src/Page/MainWindow.cpp" line="327"/>
         <source>Display shortcuts</source>
         <translation>མྱུར་མཐེབ་འཆར་བ།</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="313"/>
+        <location filename="../src/Page/MainWindow.cpp" line="328"/>
         <source>Close</source>
         <translation>ཁ་རྒྱག</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="314"/>
+        <location filename="../src/Page/MainWindow.cpp" line="329"/>
         <source>Help</source>
         <translation>རོགས་པ།</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="315"/>
+        <location filename="../src/Page/MainWindow.cpp" line="330"/>
         <source>Copy</source>
         <translation>པར་སློག</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="319"/>
+        <location filename="../src/Page/MainWindow.cpp" line="334"/>
         <source>System</source>
         <translation>མ་ལག</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="326"/>
+        <location filename="../src/Page/MainWindow.cpp" line="341"/>
         <source>Export</source>
         <translation>ཕྱིར་འདྲེན།</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="327"/>
+        <location filename="../src/Page/MainWindow.cpp" line="342"/>
         <source>Refresh</source>
         <translation>གསར་འཇུག</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="331"/>
+        <location filename="../src/Page/MainWindow.cpp" line="346"/>
         <source>Device Manager</source>
         <translation>སྒྲིག་ཆས་དོ་དམ་ཆས།</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="400"/>
+        <location filename="../src/Page/MainWindow.cpp" line="415"/>
         <source>Hardware</source>
         <translation>མཁྲེགས་ཆས།</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="400"/>
+        <location filename="../src/Page/MainWindow.cpp" line="415"/>
         <source>Drivers</source>
         <translation>སྒུལ་བྱེད།</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="552"/>
+        <location filename="../src/Page/MainWindow.cpp" line="574"/>
         <source>Monitor</source>
         <translation>སྒྲིག་ཆས་མངོན་སྟོན།</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="552"/>
+        <location filename="../src/Page/MainWindow.cpp" line="574"/>
         <source>Overview</source>
         <translation>གནས་ཚུལ་རགས་བསྡུས།</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="556"/>
+        <location filename="../src/Page/MainWindow.cpp" line="578"/>
         <source>Display Adapter</source>
         <translation>འཚམ་སྒྲིག་ཆས་མངོན་སྟོན།</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="560"/>
+        <location filename="../src/Page/MainWindow.cpp" line="582"/>
         <source>CPU</source>
         <translation>ཐག་གཅོད་ཆས།</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="564"/>
+        <location filename="../src/Page/MainWindow.cpp" line="586"/>
         <source>Network Adapter</source>
         <translation>དྲ་བའི་འཚམ་སྒྲིག་ཆས།</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="570"/>
+        <location filename="../src/Page/MainWindow.cpp" line="592"/>
         <source>Battery</source>
         <translation>གློག་རྫས།</translation>
     </message>
@@ -3042,66 +3042,66 @@
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1575"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1603"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1631"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1667"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1559"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1587"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1615"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1651"/>
         <source>CPU</source>
         <translation>ཐག་གཅོད་ཆས།</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1575"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1603"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1631"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1667"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1559"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1587"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1615"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1651"/>
         <source>No CPU found</source>
         <translation>ཐག་གཅོད་ཆས་ཤེས་རྟོགས་བྱུང་མེད།</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1576"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1604"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1632"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1668"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1560"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1588"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1616"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1652"/>
         <source>Motherboard</source>
         <translation>མ་པང་།</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1576"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1604"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1632"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1668"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1560"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1588"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1616"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1652"/>
         <source>No motherboard found</source>
         <translation>མ་པང་ཤེས་རྟོགས་བྱུང་མེད།</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1577"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1605"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1633"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1669"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1561"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1589"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1617"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1653"/>
         <source>Memory</source>
         <translation>ནང་གསོག</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1577"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1605"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1633"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1669"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1561"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1589"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1617"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1653"/>
         <source>No memory found</source>
         <translation>ནང་གསོག་ཤེས་རྟོགས་བྱུང་མེད།</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1578"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1606"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1634"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1670"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1562"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1590"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1618"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1654"/>
         <source>Storage</source>
         <translation>གསོག་འཇོག་སྒྲིག་ཆས།</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1578"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1606"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1634"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1670"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1562"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1590"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1618"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1654"/>
         <source>No disk found</source>
         <translation>སྡུད་སྡེར་ཤེས་རྟོགས་བྱུང་མེད།</translation>
     </message>
@@ -3122,220 +3122,220 @@
         <translation>སྒུལ་བྱེད་གསོག་ཉར་ཐུབ་མ་སོང་།</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1579"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1607"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1635"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1671"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1563"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1591"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1619"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1655"/>
         <location filename="../src/Page/PageDriverManager.cpp" line="674"/>
         <source>Display Adapter</source>
         <translation>འཚམ་སྒྲིག་ཆས་འཆར་བ།</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1579"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1607"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1635"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1671"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1563"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1591"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1619"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1655"/>
         <source>No GPU found</source>
         <translation>GPUཤེས་རྟོགས་བྱུང་མེད།</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1580"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1608"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1636"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1672"/>
-        <location filename="../src/Page/MainWindow.cpp" line="513"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1564"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1592"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1620"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1656"/>
+        <location filename="../src/Page/MainWindow.cpp" line="535"/>
         <source>Monitor</source>
         <translation>སྒྲིག་ཆས་འཆར་བ།</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1580"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1608"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1636"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1672"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1564"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1592"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1620"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1656"/>
         <source>No monitor found</source>
         <translation>འཆར་བའི་སྒྲིག་ཆས་ཤེས་རྟོགས་བྱུང་མེད།</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1581"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1609"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1637"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1673"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1565"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1593"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1621"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1657"/>
         <location filename="../src/Page/PageDriverManager.cpp" line="683"/>
         <source>Network Adapter</source>
         <translation>དྲ་བའི་འཚམ་སྒྲིག་ཆས།</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1581"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1609"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1637"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1673"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1565"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1593"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1621"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1657"/>
         <source>No network adapter found</source>
         <translation>དྲ་བའི་འཚམ་སྒྲིག་ཆས་ཤེས་རྟོགས་བྱུང་མེད།</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1582"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1610"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1638"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1674"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1566"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1594"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1622"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1658"/>
         <location filename="../src/Page/PageDriverManager.cpp" line="677"/>
         <source>Sound Adapter</source>
         <translation>སྒྲ་ཟློས་འཚམ་སྒྲིག་ཆས།</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1582"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1610"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1638"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1674"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1566"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1594"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1622"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1658"/>
         <source>No audio device found</source>
         <translation>སྒྲ་ཟློས་སྒྲིག་ཆས་ཤེས་རྟོགས་བྱུང་མེད།</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1583"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1611"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1639"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1675"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1567"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1595"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1623"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1659"/>
         <location filename="../src/Page/PageDriverManager.cpp" line="680"/>
         <source>Bluetooth</source>
         <translation>སོ་སྔོན།</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1583"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1611"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1639"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1675"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1567"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1595"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1623"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1659"/>
         <source>No Bluetooth device found</source>
         <translation>སོ་སྔོན་སྒྲིག་ཆས་ཤེས་རྟོགས་བྱུང་མེད།</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1584"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1612"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1640"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1676"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1568"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1596"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1624"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1660"/>
         <source>Other PCI Devices</source>
         <translation>PCIསྒྲིག་ཆས་གཞན་དག</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1584"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1612"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1640"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1676"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1568"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1596"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1624"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1660"/>
         <source>No other PCI devices found</source>
         <translation>PCIསྒྲིག་ཆས་གཞན་དག་ཤེས་རྟོགས་བྱུང་མེད།</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1585"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1613"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1641"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1677"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1569"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1597"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1625"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1661"/>
         <source>Power</source>
         <translation>གློག་རྫས།</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1585"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1613"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1641"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1677"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1569"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1597"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1625"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1661"/>
         <source>No battery found</source>
         <translation>གློག་རྫས་ཤེས་རྟོགས་བྱུང་མེད།</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1586"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1614"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1642"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1678"/>
-        <location filename="../src/Tool/commontools.cpp" line="55"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1570"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1598"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1626"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1662"/>
+        <location filename="../src/Tool/commontools.cpp" line="61"/>
         <source>Keyboard</source>
         <translation>མཐེབ་གཞོང་།</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1586"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1614"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1642"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1678"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1570"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1598"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1626"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1662"/>
         <source>No keyboard found</source>
         <translation>མཐེབ་གཞོང་ཤེས་རྟོགས་བྱུང་མེད།</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1587"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1615"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1643"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1679"/>
-        <location filename="../src/Tool/commontools.cpp" line="57"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1571"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1599"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1627"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1663"/>
+        <location filename="../src/Tool/commontools.cpp" line="63"/>
         <source>Mouse</source>
         <translation>ཙི་གུ།</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1587"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1615"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1643"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1679"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1571"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1599"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1627"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1663"/>
         <source>No mouse found</source>
         <translation>ཙི་གུ་ཤེས་རྟོགས་བྱུང་མེད།</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1588"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1616"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1644"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1680"/>
-        <location filename="../src/Tool/commontools.cpp" line="59"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1572"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1600"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1628"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1664"/>
+        <location filename="../src/Tool/commontools.cpp" line="65"/>
         <source>Printer</source>
         <translation>པར་འདེབས་ཆས།</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1588"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1616"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1644"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1680"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1572"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1600"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1628"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1664"/>
         <source>No printer found</source>
         <translation>པར་འདེབས་ཆས་ཤེས་རྟོགས་བྱུང་མེད།</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1589"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1617"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1645"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1681"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1573"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1601"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1629"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1665"/>
         <source>Camera</source>
         <translation>པར་རིས་སྒྲིག་ཆས།</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1589"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1617"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1645"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1681"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1573"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1601"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1629"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1665"/>
         <source>No camera found</source>
         <translation>པར་རིས་སྒྲིག་ཆས་ཤེས་རྟོགས་བྱུང་མེད།</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1590"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1618"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1646"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1682"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1574"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1602"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1630"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1666"/>
         <source>CD-ROM</source>
         <translation>CD-ROM</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1590"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1618"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1646"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1682"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1574"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1602"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1630"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1666"/>
         <source>No CD-ROM found</source>
         <translation>CD-ROMཤེས་རྟོགས་བྱུང་མེད།</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1591"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1619"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1647"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1683"/>
-        <location filename="../src/Tool/commontools.cpp" line="61"/>
-        <location filename="../src/Tool/commontools.cpp" line="63"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1575"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1603"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1631"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1667"/>
+        <location filename="../src/Tool/commontools.cpp" line="67"/>
+        <location filename="../src/Tool/commontools.cpp" line="69"/>
         <source>Other Devices</source>
         <translation>སྒྲིག་ཆས་གཞན་དག</translation>
     </message>
     <message>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1591"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1619"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1647"/>
-        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1683"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1575"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1603"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1631"/>
+        <location filename="../src/DeviceManager/DeviceManager.cpp" line="1667"/>
         <source>No other devices found</source>
         <translation>སྒྲིག་ཆས་གཞན་དག་རྙེད་མ་བྱུང་།</translation>
     </message>
@@ -3576,151 +3576,151 @@
         <translation>ཡང་བསྐྱར་ཞིབ་བཤེར་གནང་རོགས། མིན་ན་ང་ཚོར་%1 གནང་།</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="680"/>
+        <location filename="../src/Page/MainWindow.cpp" line="696"/>
         <source>You are installing a driver, which will be interrupted if you exit.</source>
         <translation>མིག་སྔར་སྒུལ་བྱེད་སྒྲིག་སྦྱོར་བཞིན་ཡོད་པས། ཕྱིར་ཐོན་ན་ལས་འགན་བར་ཆད་ཡོང་།</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="681"/>
-        <location filename="../src/Page/MainWindow.cpp" line="694"/>
-        <location filename="../src/Page/MainWindow.cpp" line="707"/>
+        <location filename="../src/Page/MainWindow.cpp" line="697"/>
+        <location filename="../src/Page/MainWindow.cpp" line="710"/>
+        <location filename="../src/Page/MainWindow.cpp" line="723"/>
         <source>Are you sure you want to exit?</source>
         <translation>ཕྱིར་ཐོན་རྒྱུ་གཏན་ཁེལ་ཡིན་ནམ།</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="684"/>
-        <location filename="../src/Page/MainWindow.cpp" line="697"/>
-        <location filename="../src/Page/MainWindow.cpp" line="710"/>
+        <location filename="../src/Page/MainWindow.cpp" line="700"/>
+        <location filename="../src/Page/MainWindow.cpp" line="713"/>
+        <location filename="../src/Page/MainWindow.cpp" line="726"/>
         <source>Exit</source>
         <comment>button</comment>
         <translation>ཕྱིར་ཐོན།</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="685"/>
-        <location filename="../src/Page/MainWindow.cpp" line="698"/>
-        <location filename="../src/Page/MainWindow.cpp" line="711"/>
+        <location filename="../src/Page/MainWindow.cpp" line="701"/>
+        <location filename="../src/Page/MainWindow.cpp" line="714"/>
+        <location filename="../src/Page/MainWindow.cpp" line="727"/>
         <source>Cancel</source>
         <comment>button</comment>
         <translation>འདོར་བ།</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="693"/>
+        <location filename="../src/Page/MainWindow.cpp" line="709"/>
         <source>You are backing up drivers, which will be interrupted if you exit.</source>
         <translation>མིག་སྔར་སྒུལ་བྱེད་གསོག་ཉར་བཞིན་ཡོད་པས། ཕྱིར་ཐོན་ན་ལས་འགན་བར་ཆད་ཡོང་།</translation>
     </message>
     <message>
-        <location filename="../src/Page/MainWindow.cpp" line="706"/>
+        <location filename="../src/Page/MainWindow.cpp" line="722"/>
         <source>You are restoring drivers, which will be interrupted if you exit.</source>
         <translation>མིག་སྔར་སྒུལ་བྱེད་སླར་གསོ་བཞིན་ཡོད་པས། ཕྱིར་ཐོན་ན་ལས་འགན་བར་ཆད་ཡོང་།</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="52"/>
+        <location filename="../src/Tool/commontools.cpp" line="58"/>
         <source>Bluetooth adapter</source>
         <translation>སོ་སྔོན་འཚམ་སྒྲིག་ཆས།</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="53"/>
-        <location filename="../src/Tool/commontools.cpp" line="60"/>
+        <location filename="../src/Tool/commontools.cpp" line="59"/>
+        <location filename="../src/Tool/commontools.cpp" line="66"/>
         <source>Imaging device</source>
         <translation>པར་ལེན་སྒྲིག་ཆས།</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="54"/>
+        <location filename="../src/Tool/commontools.cpp" line="60"/>
         <source>Display adapter</source>
         <translation>འཚམ་སྒྲིག་ཆས་འཆར་བ།</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="56"/>
+        <location filename="../src/Tool/commontools.cpp" line="62"/>
         <source>Sound card</source>
         <translation>སྒྲ་ཟློས་འཚམ་སྒྲིག་ཆས།</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="58"/>
+        <location filename="../src/Tool/commontools.cpp" line="64"/>
         <source>Network adapter</source>
         <translation>དྲ་བའི་འཚམ་སྒྲིག་ཆས།</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="62"/>
+        <location filename="../src/Tool/commontools.cpp" line="68"/>
         <source>Wireless network adapter</source>
         <translation>རླབས་མེད་དྲ་བའི་འཚམ་སྒྲིག་ཆས།</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="82"/>
+        <location filename="../src/Tool/commontools.cpp" line="88"/>
         <source>Installation successful</source>
         <translation>སྒྲིག་སྦྱོར་ཐུབ་སོང་།</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="83"/>
+        <location filename="../src/Tool/commontools.cpp" line="89"/>
         <source>Installation failed</source>
         <translation>སྒྲིག་སྦྱོར་ཐུབ་མ་སོང་།</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="84"/>
+        <location filename="../src/Tool/commontools.cpp" line="90"/>
         <source>Downloading</source>
         <translation>ཕབ་ལེན་བཞིན་པ།</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="85"/>
+        <location filename="../src/Tool/commontools.cpp" line="91"/>
         <source>Installing</source>
         <translation>སྒྲིག་སྦྱོར་བཞིན་པ།</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="86"/>
+        <location filename="../src/Tool/commontools.cpp" line="92"/>
         <source>Not installed</source>
         <translation>སྒུལ་བྱེད་སྒྲིག་སྦྱོར་མ་བྱས།</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="87"/>
+        <location filename="../src/Tool/commontools.cpp" line="93"/>
         <source>Out-of-date</source>
         <translation>སྒུལ་བྱེད་གསར་སྒྱུར་བྱ་རུང་བ།</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="88"/>
+        <location filename="../src/Tool/commontools.cpp" line="94"/>
         <source>Waiting</source>
         <translation>སྒུག་བཞིན་པ།</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="89"/>
+        <location filename="../src/Tool/commontools.cpp" line="95"/>
         <source>Not backed up</source>
         <translation>སྒུལ་བྱེད་གསོག་ཉར་མ་བྱས།</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="90"/>
+        <location filename="../src/Tool/commontools.cpp" line="96"/>
         <source>Backing up</source>
         <translation>གསོག་ཉར་བཞིན་པ།</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="91"/>
+        <location filename="../src/Tool/commontools.cpp" line="97"/>
         <source>Backup failed</source>
         <translation>གསོག་ཉར་ཐུབ་མ་སོང་།</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="92"/>
+        <location filename="../src/Tool/commontools.cpp" line="98"/>
         <source>Backup successful</source>
         <translation>གསོག་ཉར་ཐུབ་སོང་།</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="93"/>
+        <location filename="../src/Tool/commontools.cpp" line="99"/>
         <source>Restoring</source>
         <translation>སླར་གསོ་བཞིན་པ།</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="97"/>
+        <location filename="../src/Tool/commontools.cpp" line="103"/>
         <source>Unknown error</source>
         <translation>མ་ཤེས་པའི་ནོར་འཁྲུལ།</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="98"/>
+        <location filename="../src/Tool/commontools.cpp" line="104"/>
         <source>Network error</source>
         <translation>དྲ་བའི་ནོར་འཁྲུལ།</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="99"/>
+        <location filename="../src/Tool/commontools.cpp" line="105"/>
         <source>Canceled</source>
         <translation>ཆ་བཞག་པ།</translation>
     </message>
     <message>
-        <location filename="../src/Tool/commontools.cpp" line="100"/>
+        <location filename="../src/Tool/commontools.cpp" line="106"/>
         <source>Failed to get driver files</source>
         <translation>སྒུལ་བྱེད་ཀྱི་ཡིག་ཆ་ལེན་ཐབས་མ་བྱུང་།</translation>
     </message>
