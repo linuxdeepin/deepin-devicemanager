@@ -106,7 +106,8 @@ QString HttpDriverInterface::getRequestBoard(QString strManufacturer, QString st
     QString arch = Common::getArchStore();
     QString build = getOsBuild();
     QString major, minor, strUrl;
-    if (getVersion(major, minor) && major =="25") {
+    if (getVersion(major, minor)
+            && (major == QStringLiteral("25") || major == QStringLiteral("27"))) {
         strUrl = CommonTools::getUrl() + "?deb_manufacturer=" + strManufacturer;
         if (!strModels.isEmpty()) {
             strUrl += "&desc=" + strModels;

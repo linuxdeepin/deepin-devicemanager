@@ -90,8 +90,9 @@ QString HttpDriverInterface::getRequestBoard(QString strManufacturer, QString st
     QString arch = Common::getArchStore();
     QString build = Utils::getOsBuild();
     QString major, minor, strUrl;
-    if (Utils::getVersion(major, minor) && major == "25") {
-        // V25版本的URL构建逻辑
+    if (Utils::getVersion(major, minor)
+            && (major == QStringLiteral("25") || major == QStringLiteral("27"))) {
+        // V25/V27版本的URL构建逻辑
         strUrl = Utils::getUrl() + "?deb_manufacturer=" + strManufacturer;
         if (!strProducts.isEmpty()) {
             strUrl += "&desc=" + strProducts;
