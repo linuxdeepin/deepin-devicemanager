@@ -7,7 +7,7 @@
 // | HttpDriverInterface(ctor) | low | - | 1 | 1 |
 // | getDriverInfoFromJson | high | complexity:12 | 3 | 3 |
 // | checkDriverInfo(json) | high | cognitive:19 | 3 | 7 |
-// | getRequestBoard | high | complexity:11 | 3 | 3 |
+// | getRequestBoard | high | complexity:11 | 3 | 4 |
 // | getRequestJson | high | - | 2 | 2 |
 // | getRequestPrinter | high | - | 2 | 2 |
 // | getRequestCamera | high | - | 2 | 2 |
@@ -44,7 +44,8 @@
 //                         B2 正常返回 payload       | GetRequestJson_Success_ReturnsPayload
 //   getRequestBoard:       B1 厂商为空 ""            | GetRequestBoard_EmptyManufacturer_ReturnsEmpty
 //                         B2 V25 分支新版 URL       | GetRequestBoard_V25_BuildsVersionedUrl
-//                         B3 旧分支 product/class   | GetRequestBoard_Legacy_BuildsProductUrl
+//                         B3 V27 分支新版 URL       | GetRequestBoard_V27_BuildsVersionedUrl
+//                         B4 旧分支 product/class   | GetRequestBoard_Legacy_BuildsProductUrl
 //   getRequestPrinter:     B1 无厂商仅 arch/system   | GetRequestPrinter_NoManufacturer_OmitsParam
 //                         B2 HP 归一化              | GetRequestPrinter_HPManufacturer_NormalizesName
 //   getRequestCamera:      B1 带 desc                | GetRequestCamera_WithDesc_AppendsDesc
@@ -139,12 +140,12 @@ public:
     }
 
     // 安装 URL 组装所需静态依赖的 stub（含 DSysInfo，避免读真实系统配置）
-    void installUrlDepsStub()
+    void installUrlDepsStub(const QString &majorVersion)
     {
         stub.set_lamda(&Utils::getOsBuild, []() { return QString("0100"); });
         stub.set_lamda(&Utils::getUrl, []() { return QString("http://mock-url"); });
-        stub.set_lamda(&Utils::getVersion, [](QString &major, QString &minor) {
-            major = "25"; minor = "0"; return true;
+        stub.set_lamda(&Utils::getVersion, [majorVersion](QString &major, QString &minor) {
+            major = majorVersion; minor = "0"; return true;
         });
         stub.set_lamda(&Common::getArchStore, []() { return QString("amd64"); });
         stub.set_lamda(&Utils::executeServerCmd, [](const QString &, const QStringList &, const QString &, int, bool) {
@@ -465,7 +466,7 @@ TEST_F(HttpDriverInterfaceTest, GetRequestBoard_V25_BuildsVersionedUrl)
 {
     // Arrange
     HttpDriverInterface *iface = HttpDriverInterface::getInstance();
-    installUrlDepsStub(); // V25 分支：getVersion true 且 major==25
+    installUrlDepsStub(QStringLiteral("25")); // V25 分支
     const QByteArray payload = R"({"msg":"success","code":"0","data":{"list":[]}})";
     installNetStub(payload, QNetworkReply::NoError);
 
@@ -475,6 +476,23 @@ TEST_F(HttpDriverInterfaceTest, GetRequestBoard_V25_BuildsVersionedUrl)
     // Assert — 出站 URL（V25 分支）与返回载荷
     EXPECT_EQ(g_lastRequestUrl, QString("http://mock-url?deb_manufacturer=Intel&desc=UHD-630&arch=amd64")
               + "&system=1-0&majorVersion=25&minorVersion=0"); // getOsBuild "0100" → build[1]=='1'
+    EXPECT_EQ(json, QString::fromUtf8(payload));
+}
+
+TEST_F(HttpDriverInterfaceTest, GetRequestBoard_V27_BuildsVersionedUrl)
+{
+    // Arrange
+    HttpDriverInterface *iface = HttpDriverInterface::getInstance();
+    installUrlDepsStub(QStringLiteral("27"));
+    const QByteArray payload = R"({"msg":"success","code":"0","data":{"list":[]}})";
+    installNetStub(payload, QNetworkReply::NoError);
+
+    // Act
+    const QString json = iface->getRequestBoard("Intel", "UHD-630", 1, 2);
+
+    // Assert
+    EXPECT_EQ(g_lastRequestUrl, QString("http://mock-url?deb_manufacturer=Intel&desc=UHD-630&arch=amd64")
+              + "&system=1-0&majorVersion=27&minorVersion=0");
     EXPECT_EQ(json, QString::fromUtf8(payload));
 }
 

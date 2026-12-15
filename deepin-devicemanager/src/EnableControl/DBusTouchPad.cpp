@@ -24,7 +24,12 @@ const QString Path_V20 = "/com/deepin/daemon/InputDevice/TouchPad";
 const QString Interface_V20 = "com.deepin.daemon.InputDevice.TouchPad";
 
 inline bool isV20() { return Dtk::Core::DSysInfo::majorVersion() == "20"; }
-inline bool isV25() { return Dtk::Core::DSysInfo::majorVersion() == "25"; }
+inline bool isV25OrV27()
+{
+    const QString majorVersion = Dtk::Core::DSysInfo::majorVersion();
+    return majorVersion == QStringLiteral("25")
+        || majorVersion == QStringLiteral("27");
+}
 const QString Service = isV20() ? Service_V20 : Service_V23;
 const QString Path = isV20() ? Path_V20 : Path_V23;
 const QString Interface = isV20() ? Interface_V20 : Interface_V23;
@@ -66,7 +71,7 @@ void DBusTouchPad::setEnable(bool state)
 {
     qCDebug(appLog) << "Set touchpad enable state to:" << state;
     if (m_dbusTouchPad->isValid()) {
-        if (isV25()) {
+        if (isV25OrV27()) {
             m_dbusTouchPad->call("Enable", state);
         } else {
             m_dbusTouchPad->setProperty("TPadEnable", state);

@@ -321,6 +321,26 @@ TEST_F(UT_HttpDriverInterfaceCheck, getRequestBoard_major25_url)
     EXPECT_EQ(QStringLiteral("board-json"), url);   // 返回值为 getRequestJson 的解析结果
 }
 
+TEST_F(UT_HttpDriverInterfaceCheck, getRequestBoard_major27_url)
+{
+    Stub stub;
+    stub.set(ADDR(HttpDriverInterface, getOsBuild), ut_stub_getOsBuild);
+    stub.set(ADDR(HttpDriverInterface, getVersion), ut_stub_getVersion);
+    stub.set(ADDR(HttpDriverInterface, getRequestJson), ut_stub_getRequestJson);
+    stub.set(ADDR(CommonTools, getUrl), ut_stub_getUrl);
+    stub.set(ADDR(Common, getArchStore), ut_stub_getArchStore);
+    ut_version_ok = true;
+    ut_version_major = "27";
+    ut_version_minor = "0";
+    ut_os_build.clear();
+    ut_board_json_ret = "board-json";
+    const QString url = HttpDriverInterface::getInstance()->getRequestBoard("UTMan", "UTModel");
+    EXPECT_EQ(QStringLiteral("http://ut.url?deb_manufacturer=UTMan&desc=UTModel&arch=amd64"
+                             "&majorVersion=27&minorVersion=0"),
+              ut_board_url);
+    EXPECT_EQ(QStringLiteral("board-json"), url);
+}
+
 TEST_F(UT_HttpDriverInterfaceCheck, getRequestBoard_defaultBranch_url)
 {
     Stub stub;

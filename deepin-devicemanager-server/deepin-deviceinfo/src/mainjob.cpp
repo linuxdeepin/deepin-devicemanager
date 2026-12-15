@@ -155,7 +155,8 @@ void MainJob::initDriverRepoSource()
     }
 
     QString major, minor;
-    if (getVersion(major, minor) && major == "25") {
+    if (getVersion(major, minor)
+            && (major == QStringLiteral("25") || major == QStringLiteral("27"))) {
         file.write("deb https://pro-driver-packages.uniontech.com/driver-V25 snipe non-free\n");
     } else {
         file.write("deb https://pro-driver-packages.uniontech.com eagle non-free\n");
