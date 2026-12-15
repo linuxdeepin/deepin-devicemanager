@@ -6,18 +6,18 @@
     <message>
         <location filename="../src/Widget/BtnLabel.cpp" line="43"/>
         <source>OK</source>
-        <translation type="unfinished"></translation>
+        <translation>U redu</translation>
     </message>
     <message>
         <location filename="../src/Widget/BtnLabel.cpp" line="44"/>
         <source>Feedback</source>
-        <translation type="unfinished"></translation>
+        <translation>Povratne informacije</translation>
     </message>
     <message>
         <location filename="../src/Widget/BtnLabel.cpp" line="56"/>
         <source>OK</source>
         <comment>button</comment>
-        <translation type="unfinished"></translation>
+        <translation>U redu</translation>
     </message>
 </context>
 <context>
@@ -25,7 +25,7 @@
     <message>
         <location filename="../src/Widget/CmdButtonWidget.cpp" line="22"/>
         <source>More</source>
-        <translation type="unfinished"></translation>
+        <translation>Više</translation>
     </message>
 </context>
 <context>
@@ -33,17 +33,17 @@
     <message>
         <location filename="../src/Tool/commontools.cpp" line="107"/>
         <source>EC_NOTIFY_NETWORK</source>
-        <translation type="unfinished"></translation>
+        <translation>Obavijestite mrežu</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="108"/>
         <source>EC_REINSTALL</source>
-        <translation type="unfinished"></translation>
+        <translation>Ponovno instalirajte</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="109"/>
         <source>EC_6</source>
-        <translation type="unfinished"></translation>
+        <translation>EC_6</translation>
     </message>
 </context>
 <context>
@@ -52,12 +52,12 @@
         <location filename="../src/Page/PageDetail.cpp" line="46"/>
         <location filename="../src/Page/PageDetail.cpp" line="49"/>
         <source>More</source>
-        <translation type="unfinished"></translation>
+        <translation>Više</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDetail.cpp" line="47"/>
         <source>Collapse</source>
-        <translation type="unfinished"></translation>
+        <translation>Skrivite</translation>
     </message>
 </context>
 <context>
@@ -66,13 +66,13 @@
         <location filename="../src/Widget/DetailTreeView.cpp" line="141"/>
         <location filename="../src/Widget/DetailTreeView.cpp" line="362"/>
         <source>More</source>
-        <translation type="unfinished"></translation>
+        <translation>Više</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetailTreeView.cpp" line="145"/>
         <location filename="../src/Widget/DetailTreeView.cpp" line="369"/>
         <source>Collapse</source>
-        <translation type="unfinished"></translation>
+        <translation>Skrivite</translation>
     </message>
 </context>
 <context>
@@ -81,12 +81,12 @@
         <location filename="../src/Widget/DetailViewDelegate.cpp" line="229"/>
         <location filename="../src/Widget/DetailViewDelegate.cpp" line="240"/>
         <source>Disable</source>
-        <translation type="unfinished"></translation>
+        <translation>Onemogućite</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetailViewDelegate.cpp" line="232"/>
         <source>Unavailable</source>
-        <translation type="unfinished"></translation>
+        <translation>Nedostupno</translation>
     </message>
 </context>
 <context>
@@ -94,1411 +94,1411 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="967"/>
         <source>Core(s)</source>
-        <translation type="unfinished"></translation>
+        <translation>Jezgra(š)</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="968"/>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1251"/>
         <source>Processor</source>
-        <translation type="unfinished"></translation>
+        <translation>Procesor</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="969"/>
         <source>ACL MTU</source>
-        <translation type="unfinished"></translation>
+        <translation>ACL MTU</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="970"/>
         <source>Address</source>
-        <translation type="unfinished"></translation>
+        <translation>Adresa</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="971"/>
         <source>Alias</source>
-        <translation type="unfinished"></translation>
+        <translation>Pseudonim</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="972"/>
         <source>ansiversion</source>
-        <translation type="unfinished"></translation>
+        <translation>ansiversion</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="973"/>
         <source>Application</source>
-        <translation type="unfinished"></translation>
+        <translation>Aplikacija</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="974"/>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1242"/>
         <source>Architecture</source>
-        <translation type="unfinished"></translation>
+        <translation>Arhitektura</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="975"/>
         <source>Array Handle</source>
-        <translation type="unfinished"></translation>
+        <translation>Niz rukovodioca</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="976"/>
         <source>Asset Tag</source>
-        <translation type="unfinished"></translation>
+        <translation>Oznaka imovine</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="977"/>
         <source>Auto Negotiation</source>
-        <translation type="unfinished"></translation>
+        <translation>Automatsko pregovaranje</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="978"/>
         <source>Bank Locator</source>
-        <translation type="unfinished"></translation>
+        <translation>Lokator banke</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="979"/>
         <source>Base Board Information</source>
-        <translation type="unfinished"></translation>
+        <translation>Informacije o osnovnoj ploči</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="980"/>
         <source>BD Address</source>
-        <translation type="unfinished"></translation>
+        <translation>BD Adresa</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="981"/>
         <source>BIOS Information</source>
-        <translation type="unfinished"></translation>
+        <translation>Informacije o BIOS-u</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="982"/>
         <source>BIOS Revision</source>
-        <translation type="unfinished"></translation>
+        <translation>Revisionsija BIOS-a</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="983"/>
         <source>BIOS ROMSIZE</source>
-        <translation type="unfinished"></translation>
+        <translation>Veličina BIOS ROM</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="984"/>
         <source>Board name</source>
-        <translation type="unfinished"></translation>
+        <translation>Naziv ploče</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="985"/>
         <source>BogoMIPS</source>
-        <translation type="unfinished"></translation>
+        <translation>BogoMIPS</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="986"/>
         <source>Boot-up State</source>
-        <translation type="unfinished"></translation>
+        <translation>Stanje pri pokretanju</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="987"/>
         <source>Broadcast</source>
-        <translation type="unfinished"></translation>
+        <translation>Emitiranje</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="988"/>
         <source>Bus</source>
-        <translation type="unfinished"></translation>
+        <translation>Bus</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="989"/>
         <source>bus info</source>
-        <translation type="unfinished"></translation>
+        <translation>informacije o upravljaču</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="990"/>
         <source>Bus Info</source>
-        <translation type="unfinished"></translation>
+        <translation>Informacije o upravljaču</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="991"/>
         <source>Cache Size</source>
-        <translation type="unfinished"></translation>
+        <translation>Veličina cache memorije</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="992"/>
         <source>Capabilities</source>
-        <translation type="unfinished"></translation>
+        <translation>Mogućnosti</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="993"/>
         <source>Capacity</source>
-        <translation type="unfinished"></translation>
+        <translation>Kapacitet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="994"/>
         <source>Characteristics</source>
-        <translation type="unfinished"></translation>
+        <translation>Značajke</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="995"/>
         <source>Chassis Handle</source>
-        <translation type="unfinished"></translation>
+        <translation>Rukohvat korpe</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="996"/>
         <source>Chassis Information</source>
-        <translation type="unfinished"></translation>
+        <translation>Informacije o korpama</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="997"/>
         <source>Chip</source>
-        <translation type="unfinished"></translation>
+        <translation>Čip</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="998"/>
         <source>Chipset</source>
-        <translation type="unfinished"></translation>
+        <translation>Chipset</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="999"/>
         <source>Class</source>
-        <translation type="unfinished"></translation>
+        <translation>Klasa</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1000"/>
         <source>Clock</source>
-        <translation type="unfinished"></translation>
+        <translation>Sat</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1001"/>
         <source>Config Status</source>
-        <translation type="unfinished"></translation>
+        <translation>Status konfiguracije</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1002"/>
         <source>Configured Speed</source>
-        <translation type="unfinished"></translation>
+        <translation>Postavljena brzina</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1003"/>
         <source>Configured Voltage</source>
-        <translation type="unfinished"></translation>
+        <translation>Postavljena napetost</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1004"/>
         <source>Contained Elements</source>
-        <translation type="unfinished"></translation>
+        <translation>Sadržani elementi</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1005"/>
         <source>Contained Object Handles</source>
-        <translation type="unfinished"></translation>
+        <translation>Sadržani objekti rukohvata</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1006"/>
         <source>copies</source>
-        <translation type="unfinished"></translation>
+        <translation>kopije</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1007"/>
         <source>Core ID</source>
-        <translation type="unfinished"></translation>
+        <translation>ID jezgra</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1008"/>
         <source>CPU architecture</source>
-        <translation type="unfinished"></translation>
+        <translation>Arhitektura procesora</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1009"/>
         <source>CPU Family</source>
-        <translation type="unfinished"></translation>
+        <translation>Porodica procesora</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1010"/>
         <source>CPU ID</source>
-        <translation type="unfinished"></translation>
+        <translation>ID procesora</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1011"/>
         <source>CPU implementer</source>
-        <translation type="unfinished"></translation>
+        <translation>Implementer procesora</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1012"/>
         <source>CPU part</source>
-        <translation type="unfinished"></translation>
+        <translation>Dijel procesora</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1013"/>
         <source>CPU revision</source>
-        <translation type="unfinished"></translation>
+        <translation>Rezim procesora</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1014"/>
         <source>CPU variant</source>
-        <translation type="unfinished"></translation>
+        <translation>Varijanta procesora</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1015"/>
         <source>critical-action</source>
-        <translation type="unfinished"></translation>
+        <translation>kritična akcija</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1016"/>
         <source>Currently Installed Language</source>
-        <translation type="unfinished"></translation>
+        <translation>Trenutno instalirani jezik</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1017"/>
         <source>Current Resolution</source>
-        <translation type="unfinished"></translation>
+        <translation>Trenutna rezolucija</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1018"/>
         <source>daemon-version</source>
-        <translation type="unfinished"></translation>
+        <translation>verzija demonja</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1019"/>
         <source>Data Width</source>
-        <translation type="unfinished"></translation>
+        <translation>Širina podataka</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1020"/>
         <source>Date</source>
-        <translation type="unfinished"></translation>
+        <translation>Datum</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1021"/>
         <source>description</source>
-        <translation type="unfinished"></translation>
+        <translation>opis</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1022"/>
         <source>Description</source>
-        <translation type="unfinished"></translation>
+        <translation>Opis</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1023"/>
         <source>Design Capacity</source>
-        <translation type="unfinished"></translation>
+        <translation>Dizajn Kapacitet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1024"/>
         <source>Design Voltage</source>
-        <translation type="unfinished"></translation>
+        <translation>Projektirani napon</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1025"/>
         <source>Device</source>
-        <translation type="unfinished"></translation>
+        <translation>Uređaj</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1026"/>
         <source>Device Class</source>
-        <translation type="unfinished"></translation>
+        <translation>Klasa uređaja</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1027"/>
         <source>Device File</source>
-        <translation type="unfinished"></translation>
+        <translation>Datoteka uređaja</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1028"/>
         <source>Device Files</source>
-        <translation type="unfinished"></translation>
+        <translation>Datoteke uređaja</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1029"/>
         <source>Device Name</source>
-        <translation type="unfinished"></translation>
+        <translation>Naziv uređaja</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1030"/>
         <source>Device Number</source>
-        <translation type="unfinished"></translation>
+        <translation>Broj uređaja</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1031"/>
         <source>DigitalOutput</source>
-        <translation type="unfinished"></translation>
+        <translation>Digital Output</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1032"/>
         <source>Disable</source>
-        <translation type="unfinished"></translation>
+        <translation>Onemogućite</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1033"/>
         <source>Discoverable</source>
-        <translation type="unfinished"></translation>
+        <translation>Otkrivljiv</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1034"/>
         <source>Discovering</source>
-        <translation type="unfinished"></translation>
+        <translation>Otkrivanje</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1035"/>
         <source>Display Input</source>
-        <translation type="unfinished"></translation>
+        <translation>Ulaz za prikaz</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1036"/>
         <source>Display Output</source>
-        <translation type="unfinished"></translation>
+        <translation>Izlaz za prikaz</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1037"/>
         <source>Display Ratio</source>
-        <translation type="unfinished"></translation>
+        <translation>Omjer prikaza</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1038"/>
         <source>DP</source>
-        <translation type="unfinished"></translation>
+        <translation>DP</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1039"/>
         <source>Driver</source>
-        <translation type="unfinished"></translation>
+        <translation>Vozač</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1040"/>
         <source>Driver Activation Cmd</source>
-        <translation type="unfinished"></translation>
+        <translation>Naredba za aktivaciju vođera</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1041"/>
         <source>Driver Modules</source>
-        <translation type="unfinished"></translation>
+        <translation>Moduli vodiča</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1042"/>
         <source>Driver Status</source>
-        <translation type="unfinished"></translation>
+        <translation>Status vođera</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1043"/>
         <source>Driver Version</source>
-        <translation type="unfinished"></translation>
+        <translation>Verzija vozača</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1044"/>
         <source>Duplex</source>
-        <translation type="unfinished"></translation>
+        <translation>Duplex</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1045"/>
         <source>DVI</source>
-        <translation type="unfinished"></translation>
+        <translation>DVI</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1046"/>
         <source>eDP</source>
-        <translation type="unfinished"></translation>
+        <translation>eDP</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1047"/>
         <source>EGL client APIs</source>
-        <translation type="unfinished"></translation>
+        <translation>EGL klijentske API-je</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1048"/>
         <source>EGL version</source>
-        <translation type="unfinished"></translation>
+        <translation>Verzija EGL</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1049"/>
         <source>energy</source>
-        <translation type="unfinished"></translation>
+        <translation>Energija</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1050"/>
         <source>energy-empty</source>
-        <translation type="unfinished"></translation>
+        <translation>Energija prazna</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1051"/>
         <source>energy-full</source>
-        <translation type="unfinished"></translation>
+        <translation>Energija puna</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1052"/>
         <source>energy-full-design</source>
-        <translation type="unfinished"></translation>
+        <translation>Energija puna u dizajnu</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1053"/>
         <source>energy-rate</source>
-        <translation type="unfinished"></translation>
+        <translation>Stopa energije</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1054"/>
         <source>Error Correction Type</source>
-        <translation type="unfinished"></translation>
+        <translation>Vrsta ispravljanja pogrešaka</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1055"/>
         <source>Error Information Handle</source>
-        <translation type="unfinished"></translation>
+        <translation>Rukohvat informacija o pogrešci</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1056"/>
         <source>EV</source>
-        <translation type="unfinished"></translation>
+        <translation>EV</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1057"/>
         <source>Extensions</source>
-        <translation type="unfinished"></translation>
+        <translation>Proširenja</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1058"/>
         <source>Family</source>
-        <translation type="unfinished"></translation>
+        <translation>Porodica</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1059"/>
         <source>Features</source>
-        <translation type="unfinished"></translation>
+        <translation>Značajke</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1060"/>
         <source>Firmware</source>
-        <translation type="unfinished"></translation>
+        <translation>Firmware</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1061"/>
         <source>Firmware Revision</source>
-        <translation type="unfinished"></translation>
+        <translation>Revisionsija firmware-a</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1062"/>
         <source>Firmware Version</source>
-        <translation type="unfinished"></translation>
+        <translation>Verzija firmware-a</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1063"/>
         <source>Flags</source>
-        <translation type="unfinished"></translation>
+        <translation>Zastavice</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1064"/>
         <source>Form Factor</source>
-        <translation type="unfinished"></translation>
+        <translation>Oblik faktora</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1065"/>
         <source>GDDR capacity</source>
-        <translation type="unfinished"></translation>
+        <translation>Kapacitet GDDR</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1066"/>
         <source>Geometry (Logical)</source>
-        <translation type="unfinished"></translation>
+        <translation>Geometrija (Logička)</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1067"/>
         <source>GLSL version</source>
-        <translation type="unfinished"></translation>
+        <translation>Verzija GLSL</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1068"/>
         <source>GL version</source>
-        <translation type="unfinished"></translation>
+        <translation>Verzija GL</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1069"/>
         <source>GPU type</source>
-        <translation type="unfinished"></translation>
+        <translation>Vrsta GPU</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1070"/>
         <source>GPU vendor</source>
-        <translation type="unfinished"></translation>
+        <translation>Prodavač GPU</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1071"/>
         <source>Graphics Memory</source>
-        <translation type="unfinished"></translation>
+        <translation>Grafička memorija</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1072"/>
         <source>guid</source>
-        <translation type="unfinished"></translation>
+        <translation>ID</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1073"/>
         <source>Handlers</source>
-        <translation type="unfinished"></translation>
+        <translation>Obradači</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1074"/>
         <source>Hardware Class</source>
-        <translation type="unfinished"></translation>
+        <translation>Klasa hardvera</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1075"/>
         <source>has history</source>
-        <translation type="unfinished"></translation>
+        <translation>Ima povijest</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1076"/>
         <source>has statistics</source>
-        <translation type="unfinished"></translation>
+        <translation>Ima statistiku</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1077"/>
         <source>HCI Version</source>
-        <translation type="unfinished"></translation>
+        <translation>Verzija HCI</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1078"/>
         <source>HDMI</source>
-        <translation type="unfinished"></translation>
+        <translation>HDMI</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1079"/>
         <source>Height</source>
-        <translation type="unfinished"></translation>
+        <translation>Visina</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1080"/>
         <source>icon-name</source>
-        <translation type="unfinished"></translation>
+        <translation>ime ikone</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1081"/>
         <source>Input/Output</source>
-        <translation type="unfinished"></translation>
+        <translation>Ulaz/Izlaz</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1082"/>
         <source>Installable Languages</source>
-        <translation type="unfinished"></translation>
+        <translation>Instalirani jezici</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1083"/>
         <source>Interface</source>
-        <translation type="unfinished"></translation>
+        <translation>Sustav</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1084"/>
         <source>Interface Type</source>
-        <translation type="unfinished"></translation>
+        <translation>Tip sučelja</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1085"/>
         <source>ioport</source>
-        <translation type="unfinished"></translation>
+        <translation>IOPORT</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1086"/>
         <source>IO Port</source>
-        <translation type="unfinished"></translation>
+        <translation>IO port</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1087"/>
         <source>IP</source>
-        <translation type="unfinished"></translation>
+        <translation>IP</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1088"/>
         <source>IRQ</source>
-        <translation type="unfinished"></translation>
+        <translation>IRQ</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1089"/>
         <source>job-cancel-after</source>
-        <translation type="unfinished"></translation>
+        <translation>odustajanje posla nakon</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1090"/>
         <source>job-hold-until</source>
-        <translation type="unfinished"></translation>
+        <translation>zadržavanje posla do</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1091"/>
         <source>job-priority</source>
-        <translation type="unfinished"></translation>
+        <translation>prioritet posla</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1092"/>
         <source>KernelModeDriver</source>
-        <translation type="unfinished"></translation>
+        <translation>KernelModeDriver</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1093"/>
         <source>KEY</source>
-        <translation type="unfinished"></translation>
+        <translation>KEY</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1094"/>
         <source>L1d Cache</source>
-        <translation type="unfinished"></translation>
+        <translation>L1d predmemorija</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1095"/>
         <source>L1i Cache</source>
-        <translation type="unfinished"></translation>
+        <translation>L1i predmemorija</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1096"/>
         <source>L2 Cache</source>
-        <translation type="unfinished"></translation>
+        <translation>L2 predmemorija</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1097"/>
         <source>L3 Cache</source>
-        <translation type="unfinished"></translation>
+        <translation>L3 predmemorija</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1098"/>
         <source>L4 Cache</source>
-        <translation type="unfinished"></translation>
+        <translation>L4 predmemorija</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1099"/>
         <source>Language Description Format</source>
-        <translation type="unfinished"></translation>
+        <translation>Format opisa jezika</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1100"/>
         <source>latency</source>
-        <translation type="unfinished"></translation>
+        <translation>Latencija</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1101"/>
         <source>Latency</source>
-        <translation type="unfinished"></translation>
+        <translation>Latencija</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1102"/>
         <source>lid-is-closed</source>
-        <translation type="unfinished"></translation>
+        <translation>ključ je zatvoren</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1103"/>
         <source>lid-is-present</source>
-        <translation type="unfinished"></translation>
+        <translation>ključ je prisutan</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1104"/>
         <source>Link</source>
-        <translation type="unfinished"></translation>
+        <translation>Link</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1105"/>
         <source>Link mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Način veze</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1106"/>
         <source>Link policy</source>
-        <translation type="unfinished"></translation>
+        <translation>Politika veze</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1107"/>
         <source>LMP Version</source>
-        <translation type="unfinished"></translation>
+        <translation>Verzija LMP</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1108"/>
         <source>Location</source>
-        <translation type="unfinished"></translation>
+        <translation>Lokacija</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1109"/>
         <source>Location In Chassis</source>
-        <translation type="unfinished"></translation>
+        <translation>Lokacija u korpi</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1110"/>
         <source>Locator</source>
-        <translation type="unfinished"></translation>
+        <translation>Lokator</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1111"/>
         <source>Lock</source>
-        <translation type="unfinished"></translation>
+        <translation>Zaključi</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1112"/>
         <source>logical name</source>
-        <translation type="unfinished"></translation>
+        <translation>logičko ime</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1113"/>
         <source>Logical Name</source>
-        <translation type="unfinished"></translation>
+        <translation>Logičko ime</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1114"/>
         <source>logicalsectorsize</source>
-        <translation type="unfinished"></translation>
+        <translation>veličina logičkog sektora</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1115"/>
         <source>Logical Size</source>
-        <translation type="unfinished"></translation>
+        <translation>Logička veličina</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1116"/>
         <source>MAC Address</source>
-        <translation type="unfinished"></translation>
+        <translation>MAC adresa</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1117"/>
         <source>marker-change-time</source>
-        <translation type="unfinished"></translation>
+        <translation>vrijeme promjene označenja</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1118"/>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1244"/>
         <source>Max Frequency</source>
-        <translation type="unfinished"></translation>
+        <translation>Maksimalna frekvencija</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1119"/>
         <source>Maximum Capacity</source>
-        <translation type="unfinished"></translation>
+        <translation>Maksimalna kapacitet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1120"/>
         <source>Maximum Current</source>
-        <translation type="unfinished"></translation>
+        <translation>Maksimalni strujni protok</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1121"/>
         <source>Maximum Power</source>
-        <translation type="unfinished"></translation>
+        <translation>Maksimalna snaga</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1122"/>
         <source>Maximum Rate</source>
-        <translation type="unfinished"></translation>
+        <translation>Maksimalna brzina</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1123"/>
         <source>Maximum Resolution</source>
-        <translation type="unfinished"></translation>
+        <translation>Maksimalna rezolucija</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1124"/>
         <source>Maximum Voltage</source>
-        <translation type="unfinished"></translation>
+        <translation>Maksimalna napetost</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1125"/>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1245"/>
         <source>Media Type</source>
-        <translation type="unfinished"></translation>
+        <translation>Vrsta medija</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1126"/>
         <source>Memory</source>
-        <translation type="unfinished"></translation>
+        <translation>Pamet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1127"/>
         <source>Memory Address</source>
-        <translation type="unfinished"></translation>
+        <translation>Adresa memorije</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1128"/>
         <source>Memory Operating Mode Capability</source>
-        <translation type="unfinished"></translation>
+        <translation>Kapacitet operativnog načina rada memorije</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1129"/>
         <source>Memory Subsystem Controller Manufacturer ID</source>
-        <translation type="unfinished"></translation>
+        <translation>ID proizvođača kontrolera memorije</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1130"/>
         <source>Memory Subsystem Controller Product ID</source>
-        <translation type="unfinished"></translation>
+        <translation>ID proizvoda kontrolera memorije</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1131"/>
         <source>Memory Technology</source>
-        <translation type="unfinished"></translation>
+        <translation>Teknologija memorije</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1132"/>
         <source>Minimum Resolution</source>
-        <translation type="unfinished"></translation>
+        <translation>Minimalna rezolucija</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1133"/>
         <source>Minimum Voltage</source>
-        <translation type="unfinished"></translation>
+        <translation>Minimalna napetost</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1134"/>
         <source>Modalias</source>
-        <translation type="unfinished"></translation>
+        <translation>Modalias</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1136"/>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1137"/>
         <source>Module Alias</source>
-        <translation type="unfinished"></translation>
+        <translation>Pseudonim modula</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1138"/>
         <source>Module Manufacturer ID</source>
-        <translation type="unfinished"></translation>
+        <translation>ID proizvođača modula</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1139"/>
         <source>Module Product ID</source>
-        <translation type="unfinished"></translation>
+        <translation>ID proizvoda modula</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1140"/>
         <source>MSC</source>
-        <translation type="unfinished"></translation>
+        <translation>MSC</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1141"/>
         <source>Multicast</source>
-        <translation type="unfinished"></translation>
+        <translation>Multicast</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1142"/>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1246"/>
         <source>Name</source>
-        <translation type="unfinished"></translation>
+        <translation>Naziv</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1143"/>
         <source>native-path</source>
-        <translation type="unfinished"></translation>
+        <translation>Nativni put</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1144"/>
         <source>Negotiation Rate</source>
-        <translation type="unfinished"></translation>
+        <translation>Ugovorna brzina</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1145"/>
         <source>network</source>
-        <translation type="unfinished"></translation>
+        <translation>Mreža</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1146"/>
         <source>Non-Volatile Size</source>
-        <translation type="unfinished"></translation>
+        <translation>Veličina nevolatile memorije</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1147"/>
         <source>Number Of Devices</source>
-        <translation type="unfinished"></translation>
+        <translation>Broj uređaja</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1148"/>
         <source>Number Of Power Cords</source>
-        <translation type="unfinished"></translation>
+        <translation>Broj kabela za napajanje</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1149"/>
         <source>number-up</source>
-        <translation type="unfinished"></translation>
+        <translation>broj na stranici</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1150"/>
         <source>OEM Information</source>
-        <translation type="unfinished"></translation>
+        <translation>Informacije o OEM-u</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1151"/>
         <source>on-battery</source>
-        <translation type="unfinished"></translation>
+        <translation>na bateriji</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1152"/>
         <source>online</source>
-        <translation type="unfinished"></translation>
+        <translation>online</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1153"/>
         <source>orientation-requested</source>
-        <translation type="unfinished"></translation>
+        <translation>orijentacija zahtjevana</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1154"/>
         <source>Packet type</source>
-        <translation type="unfinished"></translation>
+        <translation>Vrsta paketa</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1155"/>
         <source>Pairable</source>
-        <translation type="unfinished"></translation>
+        <translation>Poveziv</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1156"/>
         <source>Part Number</source>
-        <translation type="unfinished"></translation>
+        <translation>Broj komponente</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1157"/>
         <source>percentage</source>
-        <translation type="unfinished"></translation>
+        <translation>Procenat</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1158"/>
         <source>Phys</source>
-        <translation type="unfinished"></translation>
+        <translation>Fizički</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1159"/>
         <source>physical id</source>
-        <translation type="unfinished"></translation>
+        <translation>fizički id</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1160"/>
         <source>Physical ID</source>
-        <translation type="unfinished"></translation>
+        <translation>Fizički ID</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1161"/>
         <source>Physical Memory Array</source>
-        <translation type="unfinished"></translation>
+        <translation>Fizički niz memorije</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1162"/>
         <source>Port</source>
-        <translation type="unfinished"></translation>
+        <translation>Port</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1163"/>
         <source>Powered</source>
-        <translation type="unfinished"></translation>
+        <translation>Uključen</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1164"/>
         <source>power supply</source>
-        <translation type="unfinished"></translation>
+        <translation>Izvor napajanja</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1165"/>
         <source>Power Supply State</source>
-        <translation type="unfinished"></translation>
+        <translation>Stanje napajanja</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1166"/>
         <source>Primary Monitor</source>
-        <translation type="unfinished"></translation>
+        <translation>Glavni monitor</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1167"/>
         <source>print-color-mode</source>
-        <translation type="unfinished"></translation>
+        <translation>rezim boja tiskanja</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1168"/>
         <source>printer-is-accepting-jobs</source>
-        <translation type="unfinished"></translation>
+        <translation>tiskalo prihvaća poslove</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1169"/>
         <source>printer-is-shared</source>
-        <translation type="unfinished"></translation>
+        <translation>tiskalo je podijeljeno</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1170"/>
         <source>printer-is-temporary</source>
-        <translation type="unfinished"></translation>
+        <translation>tiskalo je privremeno</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1171"/>
         <source>printer-make-and-model</source>
-        <translation type="unfinished"></translation>
+        <translation>proizvođač i model tiskala</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1172"/>
         <source>printer-state-change-time</source>
-        <translation type="unfinished"></translation>
+        <translation>vrijeme promjene stanja tiskala</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1173"/>
         <source>printer-state-reasons</source>
-        <translation type="unfinished"></translation>
+        <translation>razlozi stanja tiskala</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1174"/>
         <source>printer-type</source>
-        <translation type="unfinished"></translation>
+        <translation>tip tiskala</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1175"/>
         <source>printer-uri-supported</source>
-        <translation type="unfinished"></translation>
+        <translation>URI tiskala podržan</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1176"/>
         <source>product</source>
-        <translation type="unfinished"></translation>
+        <translation>proizvod</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1177"/>
         <source>Product Date</source>
-        <translation type="unfinished"></translation>
+        <translation>Datum proizvoda</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1178"/>
         <source>Product Name</source>
-        <translation type="unfinished"></translation>
+        <translation>Naziv proizvoda</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1179"/>
         <source>PROP</source>
-        <translation type="unfinished"></translation>
+        <translation>PROP</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1180"/>
         <source>Rank</source>
-        <translation type="unfinished"></translation>
+        <translation>Rang</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1181"/>
         <source>rechargeable</source>
-        <translation type="unfinished"></translation>
+        <translation>Ponovno punjivo</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1182"/>
         <source>Refresh Rate</source>
-        <translation type="unfinished"></translation>
+        <translation>Brzina osvježavanja</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1183"/>
         <source>Release date</source>
-        <translation type="unfinished"></translation>
+        <translation>Datum izdavanja</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1184"/>
         <source>Release Date</source>
-        <translation type="unfinished"></translation>
+        <translation>Datum izdavanja</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1185"/>
         <source>Revision</source>
-        <translation type="unfinished"></translation>
+        <translation>Revizija</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1186"/>
         <source>ROM Size</source>
-        <translation type="unfinished"></translation>
+        <translation>Veličina ROM-a</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1187"/>
         <source>Rotation Rate</source>
-        <translation type="unfinished"></translation>
+        <translation>Brzina rotacije</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1188"/>
         <source>Runtime Size</source>
-        <translation type="unfinished"></translation>
+        <translation>Veličina u toku izvršavanja</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1189"/>
         <source>SBDS Chemistry</source>
-        <translation type="unfinished"></translation>
+        <translation>SBDS kemija</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1190"/>
         <source>SBDS Manufacture Date</source>
-        <translation type="unfinished"></translation>
+        <translation>SBDS Datum proizvodnje</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1191"/>
         <source>SBDS Serial Number</source>
-        <translation type="unfinished"></translation>
+        <translation>SBDS serijski broj</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1192"/>
         <source>SBDS Version</source>
-        <translation type="unfinished"></translation>
+        <translation>SBDS verzija</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1193"/>
         <source>SCO MTU</source>
-        <translation type="unfinished"></translation>
+        <translation>SCO MTU</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1194"/>
         <source>sectorsize</source>
-        <translation type="unfinished"></translation>
+        <translation>veličina sektora</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1195"/>
         <source>Security Status</source>
-        <translation type="unfinished"></translation>
+        <translation>Sigurnosno stanje</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1196"/>
         <source>Serial ID</source>
-        <translation type="unfinished"></translation>
+        <translation>Serijalni ID</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1197"/>
         <source>Serial Number</source>
-        <translation type="unfinished"></translation>
+        <translation>Broj serijske karte</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1198"/>
         <source>Service Classes</source>
-        <translation type="unfinished"></translation>
+        <translation>Klase usluga</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1199"/>
         <source>Set</source>
-        <translation type="unfinished"></translation>
+        <translation>Skup</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1200"/>
         <source>Shared</source>
-        <translation type="unfinished"></translation>
+        <translation>Podijeljeno</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1201"/>
         <source>sides</source>
-        <translation type="unfinished"></translation>
+        <translation>strane</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1202"/>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1247"/>
         <source>Size</source>
-        <translation type="unfinished"></translation>
+        <translation>Veličina</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1203"/>
         <source>SKU Number</source>
-        <translation type="unfinished"></translation>
+        <translation>Broj SKU</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1204"/>
         <source>Slot</source>
-        <translation type="unfinished"></translation>
+        <translation>utor</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1205"/>
         <source>SMBIOS Version</source>
-        <translation type="unfinished"></translation>
+        <translation>Verzija SMBIOS</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1206"/>
         <source>state</source>
-        <translation type="unfinished"></translation>
+        <translation>Stanje</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1207"/>
         <source>status</source>
-        <translation type="unfinished"></translation>
+        <translation>status</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1208"/>
         <source>Status</source>
-        <translation type="unfinished"></translation>
+        <translation>Status</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1209"/>
         <source>Stepping</source>
-        <translation type="unfinished"></translation>
+        <translation>Step</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1210"/>
         <source>SubDevice</source>
-        <translation type="unfinished"></translation>
+        <translation>Poduređaj</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1211"/>
         <source>SubVendor</source>
-        <translation type="unfinished"></translation>
+        <translation>Podprodavač</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1212"/>
         <source>Subversion</source>
-        <translation type="unfinished"></translation>
+        <translation>Podverzija</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1213"/>
         <source>Support Resolution</source>
-        <translation type="unfinished"></translation>
+        <translation>Podržana rezolucija</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1214"/>
         <source>Sysfs</source>
-        <translation type="unfinished"></translation>
+        <translation>Sysfs</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1215"/>
         <source>SysFS_Path</source>
-        <translation type="unfinished"></translation>
+        <translation>Put do SysFS</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1216"/>
         <source>System Information</source>
-        <translation type="unfinished"></translation>
+        <translation>Informacije o sistemu</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1217"/>
         <source>technology</source>
-        <translation type="unfinished"></translation>
+        <translation>tehnologija</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1218"/>
         <source>temperature</source>
-        <translation type="unfinished"></translation>
+        <translation>temperatura</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1219"/>
         <source>Temperature</source>
-        <translation type="unfinished"></translation>
+        <translation>Temperatura</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1220"/>
         <source>Thermal State</source>
-        <translation type="unfinished"></translation>
+        <translation>Termičko stanje</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1221"/>
         <source>Threads</source>
-        <translation type="unfinished"></translation>
+        <translation>Nitovi</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1222"/>
         <source>Total Width</source>
-        <translation type="unfinished"></translation>
+        <translation>Ukupna širina</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1223"/>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1249"/>
         <source>Type</source>
-        <translation type="unfinished"></translation>
+        <translation>Tip</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1224"/>
         <source>Type Detail</source>
-        <translation type="unfinished"></translation>
+        <translation>Detalji tipa</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1225"/>
         <source>Unavailable</source>
-        <translation type="unfinished"></translation>
+        <translation>Nedostupno</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1226"/>
         <source>Uniq</source>
-        <translation type="unfinished"></translation>
+        <translation>Unik</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1227"/>
         <source>updated</source>
-        <translation type="unfinished"></translation>
+        <translation>Ažurirano</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1228"/>
         <source>URI</source>
-        <translation type="unfinished"></translation>
+        <translation>URI</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1229"/>
         <source>UUID</source>
-        <translation type="unfinished"></translation>
+        <translation>UUID</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1230"/>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1250"/>
         <source>Vendor</source>
-        <translation type="unfinished"></translation>
+        <translation>Proizvođač</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1231"/>
         <source>Version</source>
-        <translation type="unfinished"></translation>
+        <translation>Verzija</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1232"/>
         <source>VGA</source>
-        <translation type="unfinished"></translation>
+        <translation>VGA</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1233"/>
         <source>Virtualization</source>
-        <translation type="unfinished"></translation>
+        <translation>Virtualizacija</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1234"/>
         <source>Volatile Size</source>
-        <translation type="unfinished"></translation>
+        <translation>Veličina volatile memorije</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1235"/>
         <source>voltage</source>
-        <translation type="unfinished"></translation>
+        <translation>Napon</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1236"/>
         <source>Voltage</source>
-        <translation type="unfinished"></translation>
+        <translation>Napon</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1237"/>
         <source>Wake-up Type</source>
-        <translation type="unfinished"></translation>
+        <translation>Tip budućnosti</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1238"/>
         <source>warning-level</source>
-        <translation type="unfinished"></translation>
+        <translation>Nivo upozorenja</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1239"/>
         <source>Width</source>
-        <translation type="unfinished"></translation>
+        <translation>Širina</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1240"/>
         <source>battery</source>
-        <translation type="unfinished"></translation>
+        <translation>Baterija</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1241"/>
         <source>inch</source>
-        <translation type="unfinished"></translation>
+        <translation>inč</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1243"/>
         <source>Frequency</source>
-        <translation type="unfinished"></translation>
+        <translation>Frekvencija</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1248"/>
         <source>Speed</source>
-        <translation type="unfinished"></translation>
+        <translation>Brzina</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1252"/>
         <source>Max Boost Clock</source>
-        <translation type="unfinished"></translation>
+        <translation>Max Boost sat</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1253"/>
         <source>Unknown</source>
-        <translation type="unfinished"></translation>
+        <translation>Nepoznat</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1254"/>
         <source>SSD</source>
-        <translation type="unfinished"></translation>
+        <translation>SSD</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1255"/>
         <source>HDD</source>
-        <translation type="unfinished"></translation>
+        <translation>HDD</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1135"/>
         <source>Model</source>
-        <translation type="unfinished"></translation>
+        <translation>Model</translation>
     </message>
 </context>
 <context>
@@ -1507,662 +1507,662 @@
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="296"/>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="307"/>
         <source>Processor</source>
-        <translation type="unfinished"></translation>
+        <translation>Procesor</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="305"/>
         <source>Core(s)</source>
-        <translation type="unfinished"></translation>
+        <translation>Jezgra(š)</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="11"/>
         <source>One</source>
-        <translation type="unfinished"></translation>
+        <translation>Jedan</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="12"/>
         <source>Two</source>
-        <translation type="unfinished"></translation>
+        <translation>Dva</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="13"/>
         <source>Three</source>
-        <translation type="unfinished"></translation>
+        <translation>Tri</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="14"/>
         <source>Four</source>
-        <translation type="unfinished"></translation>
+        <translation>Četiri</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="15"/>
         <source>Five</source>
-        <translation type="unfinished"></translation>
+        <translation>Pet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="16"/>
         <source>Six</source>
-        <translation type="unfinished"></translation>
+        <translation>Šest</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="17"/>
         <source>Seven</source>
-        <translation type="unfinished"></translation>
+        <translation>sedam</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="18"/>
         <source>Eight</source>
-        <translation type="unfinished"></translation>
+        <translation>Osam</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="19"/>
         <source>Nine</source>
-        <translation type="unfinished"></translation>
+        <translation>Devet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="20"/>
         <source>Ten</source>
-        <translation type="unfinished"></translation>
+        <translation>Deset</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="21"/>
         <source>Eleven</source>
-        <translation type="unfinished"></translation>
+        <translation>Jedanaest</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="22"/>
         <source>Twelve</source>
-        <translation type="unfinished"></translation>
+        <translation>Dvanaest</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="23"/>
         <source>Thirteen</source>
-        <translation type="unfinished"></translation>
+        <translation>Trinaest</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="24"/>
         <source>Fourteen</source>
-        <translation type="unfinished"></translation>
+        <translation>Sedamnaest</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="25"/>
         <source>Fifteen</source>
-        <translation type="unfinished"></translation>
+        <translation>Petnaest</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="26"/>
         <source>Sixteen</source>
-        <translation type="unfinished"></translation>
+        <translation>Sedamdeset</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="27"/>
         <source>Seventeen</source>
-        <translation type="unfinished"></translation>
+        <translation>Sedamnaest</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="28"/>
         <source>Eighteen</source>
-        <translation type="unfinished"></translation>
+        <translation>Osamnaest</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="29"/>
         <source>Nineteen</source>
-        <translation type="unfinished"></translation>
+        <translation>Devetnaest</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="30"/>
         <source>Twenty</source>
-        <translation type="unfinished"></translation>
+        <translation>Dvadeset</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="31"/>
         <source>Twenty-one</source>
-        <translation type="unfinished"></translation>
+        <translation>Dvadeset jedan</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="32"/>
         <source>Twenty-two</source>
-        <translation type="unfinished"></translation>
+        <translation>Dvadeset dva</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="33"/>
         <source>Twenty-three</source>
-        <translation type="unfinished"></translation>
+        <translation>Dvadeset i tri</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="34"/>
         <source>Twenty-four</source>
-        <translation type="unfinished"></translation>
+        <translation>Dvadeset četiri</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="35"/>
         <source>Twenty-five</source>
-        <translation type="unfinished"></translation>
+        <translation>Dvadeset i pet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="36"/>
         <source>Twenty-six</source>
-        <translation type="unfinished"></translation>
+        <translation>Dvadeset šest</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="37"/>
         <source>Twenty-seven</source>
-        <translation type="unfinished"></translation>
+        <translation>Dvadeset i sedam</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="38"/>
         <source>Twenty-eight</source>
-        <translation type="unfinished"></translation>
+        <translation>Dvadeset osam</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="39"/>
         <source>Twenty-nine</source>
-        <translation type="unfinished"></translation>
+        <translation>Dvadeset i devet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="40"/>
         <source>Thirty</source>
-        <translation type="unfinished"></translation>
+        <translation>Trijest</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="41"/>
         <source>Thirty-one</source>
-        <translation type="unfinished"></translation>
+        <translation>Trideset jedan</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="42"/>
         <source>Thirty-two</source>
-        <translation type="unfinished"></translation>
+        <translation>Trijest dva</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="43"/>
         <source>Thirty-three</source>
-        <translation type="unfinished"></translation>
+        <translation>Trideset i tri</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="44"/>
         <source>Thirty-four</source>
-        <translation type="unfinished"></translation>
+        <translation>Trijest četiri</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="45"/>
         <source>Thirty-five</source>
-        <translation type="unfinished"></translation>
+        <translation>Trideset i pet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="46"/>
         <source>Thirty-six</source>
-        <translation type="unfinished"></translation>
+        <translation>Trijest šest</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="47"/>
         <source>Thirty-seven</source>
-        <translation type="unfinished"></translation>
+        <translation>Trideset i sedam</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="48"/>
         <source>Thirty-eight</source>
-        <translation type="unfinished"></translation>
+        <translation>Trijest osam</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="49"/>
         <source>Thirty-nine</source>
-        <translation type="unfinished"></translation>
+        <translation>Trideset i devet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="50"/>
         <source>Forty</source>
-        <translation type="unfinished"></translation>
+        <translation>Četrdeset</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="51"/>
         <source>Forty-one</source>
-        <translation type="unfinished"></translation>
+        <translation>Četrdeset jedan</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="52"/>
         <source>Forty-two</source>
-        <translation type="unfinished"></translation>
+        <translation>Četrdeset dva</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="53"/>
         <source>Forty-three</source>
-        <translation type="unfinished"></translation>
+        <translation>Četrdeset i tri</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="54"/>
         <source>Forty-four</source>
-        <translation type="unfinished"></translation>
+        <translation>Četrdeset četiri</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="55"/>
         <source>Forty-five</source>
-        <translation type="unfinished"></translation>
+        <translation>Četrdeset pet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="56"/>
         <source>Forty-six</source>
-        <translation type="unfinished"></translation>
+        <translation>Četrdeset šest</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="57"/>
         <source>Forty-seven</source>
-        <translation type="unfinished"></translation>
+        <translation>Četrdeset sedam</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="58"/>
         <source>Forty-eight</source>
-        <translation type="unfinished"></translation>
+        <translation>Četrdeset osam</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="59"/>
         <source>Forty-nine</source>
-        <translation type="unfinished"></translation>
+        <translation>Četrdeset i devet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="60"/>
         <source>Fifty</source>
-        <translation type="unfinished"></translation>
+        <translation>Petdeset</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="61"/>
         <source>Fifty-one</source>
-        <translation type="unfinished"></translation>
+        <translation>Pedeset jedan</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="62"/>
         <source>Fifty-two</source>
-        <translation type="unfinished"></translation>
+        <translation>Petdeset dva</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="63"/>
         <source>Fifty-three</source>
-        <translation type="unfinished"></translation>
+        <translation>Pedeset i tri</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="64"/>
         <source>Fifty-four</source>
-        <translation type="unfinished"></translation>
+        <translation>Petdeset četiri</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="65"/>
         <source>Fifty-five</source>
-        <translation type="unfinished"></translation>
+        <translation>Pedeset i pet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="66"/>
         <source>Fifty-six</source>
-        <translation type="unfinished"></translation>
+        <translation>Petdeset šest</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="67"/>
         <source>Fifty-seven</source>
-        <translation type="unfinished"></translation>
+        <translation>Pedeset i sedam</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="68"/>
         <source>Fifty-eight</source>
-        <translation type="unfinished"></translation>
+        <translation>Petdeset osam</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="69"/>
         <source>Fifty-nine</source>
-        <translation type="unfinished"></translation>
+        <translation>Pedeset i devet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="70"/>
         <source>Sixty</source>
-        <translation type="unfinished"></translation>
+        <translation>Sedamdeset</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="71"/>
         <source>Sixty-one</source>
-        <translation type="unfinished"></translation>
+        <translation>Šezdeset jedan</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="72"/>
         <source>Sixty-two</source>
-        <translation type="unfinished"></translation>
+        <translation>Sedamdeset dva</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="73"/>
         <source>Sixty-three</source>
-        <translation type="unfinished"></translation>
+        <translation>Šezdeset i tri</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="74"/>
         <source>Sixty-four</source>
-        <translation type="unfinished"></translation>
+        <translation>Sedamdeset četiri</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="75"/>
         <source>Sixty-five</source>
-        <translation type="unfinished"></translation>
+        <translation>Šezdeset pet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="76"/>
         <source>Sixty-six</source>
-        <translation type="unfinished"></translation>
+        <translation>Šezdeset šest</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="77"/>
         <source>Sixty-seven</source>
-        <translation type="unfinished"></translation>
+        <translation>Šezdeset i sedam</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="78"/>
         <source>Sixty-eight</source>
-        <translation type="unfinished"></translation>
+        <translation>Šezdeset osam</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="79"/>
         <source>Sixty-nine</source>
-        <translation type="unfinished"></translation>
+        <translation>Šezdeset i devet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="80"/>
         <source>Seventy</source>
-        <translation type="unfinished"></translation>
+        <translation>Sedamdeset</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="81"/>
         <source>Seventy-one</source>
-        <translation type="unfinished"></translation>
+        <translation>Sedamdeset jedan</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="82"/>
         <source>Seventy-two</source>
-        <translation type="unfinished"></translation>
+        <translation>Sedamdeset dva</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="83"/>
         <source>Seventy-three</source>
-        <translation type="unfinished"></translation>
+        <translation>Sedamdeset i tri</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="84"/>
         <source>Seventy-four</source>
-        <translation type="unfinished"></translation>
+        <translation>Sedamdeset četiri</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="85"/>
         <source>Seventy-five</source>
-        <translation type="unfinished"></translation>
+        <translation>Sedamdeset i pet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="86"/>
         <source>Seventy-six</source>
-        <translation type="unfinished"></translation>
+        <translation>Sedamdeset šest</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="87"/>
         <source>Seventy-seven</source>
-        <translation type="unfinished"></translation>
+        <translation>Sedamdeset i sedam</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="88"/>
         <source>Seventy-eight</source>
-        <translation type="unfinished"></translation>
+        <translation>Sedamdeset osam</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="89"/>
         <source>Seventy-nine</source>
-        <translation type="unfinished"></translation>
+        <translation>Sedamdeset i devet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="90"/>
         <source>Eighty</source>
-        <translation type="unfinished"></translation>
+        <translation>Osamdeset</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="91"/>
         <source>Eighty-one</source>
-        <translation type="unfinished"></translation>
+        <translation>Osamdeset jedan</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="92"/>
         <source>Eighty-two</source>
-        <translation type="unfinished"></translation>
+        <translation>Osamdeset dva</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="93"/>
         <source>Eighty-three</source>
-        <translation type="unfinished"></translation>
+        <translation>Osamdeset i tri</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="94"/>
         <source>Eighty-four</source>
-        <translation type="unfinished"></translation>
+        <translation>Osamdeset četiri</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="95"/>
         <source>Eighty-five</source>
-        <translation type="unfinished"></translation>
+        <translation>Osamdeset pet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="96"/>
         <source>Eighty-six</source>
-        <translation type="unfinished"></translation>
+        <translation>Osamdeset šest</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="97"/>
         <source>Eighty-seven</source>
-        <translation type="unfinished"></translation>
+        <translation>Osamdeset sedam</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="98"/>
         <source>Eighty-eight</source>
-        <translation type="unfinished"></translation>
+        <translation>Osamdeset osam</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="99"/>
         <source>Eighty-nine</source>
-        <translation type="unfinished"></translation>
+        <translation>Osamdeset i devet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="100"/>
         <source>Ninety</source>
-        <translation type="unfinished"></translation>
+        <translation>Dva stotina</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="101"/>
         <source>Ninety-one</source>
-        <translation type="unfinished"></translation>
+        <translation>devedeset jedan</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="102"/>
         <source>Ninety-two</source>
-        <translation type="unfinished"></translation>
+        <translation>Dva stotina dva</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="103"/>
         <source>Ninety-three</source>
-        <translation type="unfinished"></translation>
+        <translation>Devedeset i tri</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="104"/>
         <source>Ninety-four</source>
-        <translation type="unfinished"></translation>
+        <translation>Dva stotina četiri</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="105"/>
         <source>Ninety-five</source>
-        <translation type="unfinished"></translation>
+        <translation>Devedeset pet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="106"/>
         <source>Ninety-six</source>
-        <translation type="unfinished"></translation>
+        <translation>Dva stotina šest</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="107"/>
         <source>Ninety-seven</source>
-        <translation type="unfinished"></translation>
+        <translation>Devedeset sedam</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="108"/>
         <source>Ninety-eight</source>
-        <translation type="unfinished"></translation>
+        <translation>Dva stotina osam</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="109"/>
         <source>Ninety-nine</source>
-        <translation type="unfinished"></translation>
+        <translation>Devedeset i devet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="110"/>
         <source>One hundred</source>
-        <translation type="unfinished"></translation>
+        <translation>Jedan stotina</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="111"/>
         <source>One hundred and one</source>
-        <translation type="unfinished"></translation>
+        <translation>Sto jedan</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="112"/>
         <source>One hundred and Two</source>
-        <translation type="unfinished"></translation>
+        <translation>Jedan stotina i dva</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="113"/>
         <source>One hundred and three</source>
-        <translation type="unfinished"></translation>
+        <translation>Sto tri</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="114"/>
         <source>One hundred and four</source>
-        <translation type="unfinished"></translation>
+        <translation>Jedan stotina i četiri</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="115"/>
         <source>One hundred and five</source>
-        <translation type="unfinished"></translation>
+        <translation>Sto pet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="116"/>
         <source>One hundred and Six</source>
-        <translation type="unfinished"></translation>
+        <translation>Jedan stotina i šest</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="117"/>
         <source>One hundred and seven</source>
-        <translation type="unfinished"></translation>
+        <translation>Sto sedam</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="118"/>
         <source>One hundred and Eight</source>
-        <translation type="unfinished"></translation>
+        <translation>Jedan stotina i osam</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="119"/>
         <source>One hundred and nine</source>
-        <translation type="unfinished"></translation>
+        <translation>Sto devet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="120"/>
         <source>One hundred and Ten</source>
-        <translation type="unfinished"></translation>
+        <translation>Jedan stotina i deset</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="121"/>
         <source>One hundred and eleven</source>
-        <translation type="unfinished"></translation>
+        <translation>Sto jedanaest</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="122"/>
         <source>One hundred and Twelve</source>
-        <translation type="unfinished"></translation>
+        <translation>Jedan stotina i dvanaest</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="123"/>
         <source>One hundred and thirteen</source>
-        <translation type="unfinished"></translation>
+        <translation>Sto trinaest</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="124"/>
         <source>One hundred and Fourteen</source>
-        <translation type="unfinished"></translation>
+        <translation>Jedan stotina i četrnaest</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="125"/>
         <source>One hundred and fifteen</source>
-        <translation type="unfinished"></translation>
+        <translation>Sto petnaest</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="126"/>
         <source>One hundred and Sixteen</source>
-        <translation type="unfinished"></translation>
+        <translation>Jedan stotina i sedamnaest</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="127"/>
         <source>One hundred and seventeen</source>
-        <translation type="unfinished"></translation>
+        <translation>Stotinu sedamnaest</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="128"/>
         <source>One hundred and Eighteen</source>
-        <translation type="unfinished"></translation>
+        <translation>Jedan stotina i osamnaest</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="129"/>
         <source>One hundred and nineteen</source>
-        <translation type="unfinished"></translation>
+        <translation>Sto devetnaest</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="130"/>
         <source>One hundred and Twenty</source>
-        <translation type="unfinished"></translation>
+        <translation>Jedan stotina i dvadeset</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="131"/>
         <source>One hundred and twenty-one</source>
-        <translation type="unfinished"></translation>
+        <translation>Stotinu dvadeset jedan</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="132"/>
         <source>One hundred and Twenty-two</source>
-        <translation type="unfinished"></translation>
+        <translation>Jedan stotina i dvadeset dva</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="133"/>
         <source>One hundred and twenty-three</source>
-        <translation type="unfinished"></translation>
+        <translation>Sto dvadeset i tri</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="134"/>
         <source>One hundred and Twenty-four</source>
-        <translation type="unfinished"></translation>
+        <translation>Jedan stotina i dvadeset četiri</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="135"/>
         <source>One hundred and twenty-five</source>
-        <translation type="unfinished"></translation>
+        <translation>Sto dvadeset pet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="136"/>
         <source>One hundred and Twenty-six</source>
-        <translation type="unfinished"></translation>
+        <translation>Sto dvadeset šest</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="137"/>
         <source>One hundred and twenty-seven</source>
-        <translation type="unfinished"></translation>
+        <translation>Stotinu dvadeset i sedam</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="138"/>
         <source>One hundred and Twenty-eight</source>
-        <translation type="unfinished"></translation>
+        <translation>Sto dvadeset osam</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="139"/>
         <source>One hundred and Ninety-two</source>
-        <translation type="unfinished"></translation>
+        <translation>Sto devetdeset dva</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="140"/>
         <source>Two hundred and fifty-six</source>
-        <translation type="unfinished"></translation>
+        <translation>Dva stotina i pedeset šest</translation>
     </message>
 </context>
 <context>
@@ -2170,47 +2170,47 @@
     <message>
         <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1492"/>
         <source>Model Name</source>
-        <translation type="unfinished"></translation>
+        <translation>Naziv modela</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1496"/>
         <source>Vendor ID</source>
-        <translation type="unfinished"></translation>
+        <translation>ID dobavljača</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1500"/>
         <source>Architecture</source>
-        <translation type="unfinished"></translation>
+        <translation>Arhitektura</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1504"/>
         <source>CPU(s)</source>
-        <translation type="unfinished"></translation>
+        <translation>procesor(i)</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1506"/>
         <source>Thread(s)</source>
-        <translation type="unfinished"></translation>
+        <translation>Nit(i)</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1515"/>
         <source>L1d cache</source>
-        <translation type="unfinished"></translation>
+        <translation>L1d predmemorija</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1525"/>
         <source>L1i cache</source>
-        <translation type="unfinished"></translation>
+        <translation>L1i predmemorija</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1535"/>
         <source>L2 cache</source>
-        <translation type="unfinished"></translation>
+        <translation>L2 predmemorija</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1545"/>
         <source>L3 cache</source>
-        <translation type="unfinished"></translation>
+        <translation>L3 predmemorija</translation>
     </message>
 </context>
 <context>
@@ -2227,131 +2227,131 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1779"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1795"/>
         <source>Overview</source>
-        <translation type="unfinished"></translation>
+        <translation>Pregled</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="148"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="261"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1881"/>
         <source>CPU</source>
-        <translation type="unfinished"></translation>
+        <translation>CPU</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="153"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1884"/>
         <source>CPU quantity</source>
-        <translation type="unfinished"></translation>
+        <translation>Broj procesora</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="164"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="262"/>
         <source>Motherboard</source>
-        <translation type="unfinished"></translation>
+        <translation>Maternička ploča</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="169"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="263"/>
         <source>Memory</source>
-        <translation type="unfinished"></translation>
+        <translation>Pamet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="174"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="264"/>
         <source>Display Adapter</source>
-        <translation type="unfinished"></translation>
+        <translation>Adapter zaslona</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="179"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="265"/>
         <source>Sound Adapter</source>
-        <translation type="unfinished"></translation>
+        <translation>Adapter za zvuk</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="184"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="266"/>
         <source>Storage</source>
-        <translation type="unfinished"></translation>
+        <translation>Spremnik</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="189"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="267"/>
         <source>Other PCI Devices</source>
-        <translation type="unfinished"></translation>
+        <translation>Drugi PCI uređaji</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="194"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="268"/>
         <source>Battery</source>
-        <translation type="unfinished"></translation>
+        <translation>Baterija</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="205"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="269"/>
         <source>Bluetooth</source>
-        <translation type="unfinished"></translation>
+        <translation>Bluetooth</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="210"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="270"/>
         <source>Network Adapter</source>
-        <translation type="unfinished"></translation>
+        <translation>Mrežni adapter</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="221"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="271"/>
         <source>Mouse</source>
-        <translation type="unfinished"></translation>
+        <translation>Miš</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="226"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="272"/>
         <source>Keyboard</source>
-        <translation type="unfinished"></translation>
+        <translation>Tastatura</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="236"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="273"/>
         <source>Monitor</source>
-        <translation type="unfinished"></translation>
+        <translation>Monitor</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="240"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="274"/>
         <source>CD-ROM</source>
-        <translation type="unfinished"></translation>
+        <translation>CD-ROM</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="244"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="275"/>
         <source>Printer</source>
-        <translation type="unfinished"></translation>
+        <translation>Štampala</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="248"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="276"/>
         <source>Camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Kamera</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="252"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="277"/>
         <source>Other Devices</source>
         <comment>Other Input Devices</comment>
-        <translation type="unfinished"></translation>
+        <translation>Drugi uređaji</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1691"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1755"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1786"/>
         <source>Device</source>
-        <translation type="unfinished"></translation>
+        <translation>Uređaj</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1699"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1759"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1790"/>
         <source>OS</source>
-        <translation type="unfinished"></translation>
+        <translation>Sustav</translation>
     </message>
 </context>
 <context>
@@ -2360,7 +2360,7 @@
         <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="644"/>
         <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="647"/>
         <source>%1@%2Hz</source>
-        <translation type="unfinished"></translation>
+        <translation>%1@%2Hz</translation>
     </message>
 </context>
 <context>
@@ -2369,12 +2369,12 @@
         <location filename="../src/Widget/GetDriverNameWidget.cpp" line="52"/>
         <location filename="../src/Widget/GetDriverNameWidget.cpp" line="129"/>
         <source>Select a driver for update</source>
-        <translation type="unfinished"></translation>
+        <translation>Odaberite vodič za ažuriranje</translation>
     </message>
     <message>
         <location filename="../src/Widget/GetDriverNameWidget.cpp" line="123"/>
         <source>No drivers found in this folder</source>
-        <translation type="unfinished"></translation>
+        <translation>Nema vodiča u ovom folderu</translation>
     </message>
 </context>
 <context>
@@ -2382,52 +2382,52 @@
     <message>
         <location filename="../src/GenerateDevice/GetInfoPool.cpp" line="75"/>
         <source>Loading Audio Device Info...</source>
-        <translation type="unfinished"></translation>
+        <translation>Učitavanje informacija o audio uređaju...</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/GetInfoPool.cpp" line="78"/>
         <source>Loading BIOS Info...</source>
-        <translation type="unfinished"></translation>
+        <translation>Učitavanje informacija o BIOS-u...</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/GetInfoPool.cpp" line="88"/>
         <source>Loading CD-ROM Info...</source>
-        <translation type="unfinished"></translation>
+        <translation>Učitavanje informacija o CD-ROM-u...</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/GetInfoPool.cpp" line="93"/>
         <source>Loading Operating System Info...</source>
-        <translation type="unfinished"></translation>
+        <translation>Učitavanje informacija o operativnom sistemu...</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/GetInfoPool.cpp" line="96"/>
         <source>Loading CPU Info...</source>
-        <translation type="unfinished"></translation>
+        <translation>Učitavanje informacija o procesoru...</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/GetInfoPool.cpp" line="97"/>
         <source>Loading Other Devices Info...</source>
-        <translation type="unfinished"></translation>
+        <translation>Učitavanje informacija o drugim uređajima...</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/GetInfoPool.cpp" line="98"/>
         <source>Loading Power Info...</source>
-        <translation type="unfinished"></translation>
+        <translation>Učitavanje informacija o napajanju...</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/GetInfoPool.cpp" line="99"/>
         <source>Loading Printer Info...</source>
-        <translation type="unfinished"></translation>
+        <translation>Učitavanje informacija o štampaci...</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/GetInfoPool.cpp" line="102"/>
         <source>Loading Mouse Info...</source>
-        <translation type="unfinished"></translation>
+        <translation>Učitavanje informacija o mišu...</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/GetInfoPool.cpp" line="103"/>
         <source>Loading Network Adapter Info...</source>
-        <translation type="unfinished"></translation>
+        <translation>Učitavanje informacija o mrežnom adapteru...</translation>
     </message>
 </context>
 <context>
@@ -2437,12 +2437,12 @@
         <location filename="../src/Widget/logtreeview.cpp" line="119"/>
         <location filename="../src/Widget/logtreeview.cpp" line="121"/>
         <source>Disable</source>
-        <translation type="unfinished"></translation>
+        <translation>Onemogućite</translation>
     </message>
     <message>
         <location filename="../src/Widget/logtreeview.cpp" line="100"/>
         <source>Unavailable</source>
-        <translation type="unfinished"></translation>
+        <translation>Nedostupno</translation>
     </message>
 </context>
 <context>
@@ -2450,12 +2450,12 @@
     <message>
         <location filename="../src/Widget/logviewitemdelegate.cpp" line="108"/>
         <source>Disable</source>
-        <translation type="unfinished"></translation>
+        <translation>Onemogućite</translation>
     </message>
     <message>
         <location filename="../src/Widget/logviewitemdelegate.cpp" line="110"/>
         <source>Unavailable</source>
-        <translation type="unfinished"></translation>
+        <translation>Nedostupno</translation>
     </message>
 </context>
 <context>
@@ -2464,87 +2464,87 @@
         <location filename="../src/Page/MainWindow.cpp" line="256"/>
         <source>Device Info</source>
         <comment>export file&apos;s name</comment>
-        <translation type="unfinished"></translation>
+        <translation>Informacije o uređaju</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="327"/>
         <source>Display shortcuts</source>
-        <translation type="unfinished"></translation>
+        <translation>Prikaz prečaca</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="328"/>
         <source>Close</source>
-        <translation type="unfinished"></translation>
+        <translation>Zatvoriti</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="329"/>
         <source>Help</source>
-        <translation type="unfinished"></translation>
+        <translation>Pomoć</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="330"/>
         <source>Copy</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopiraj</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="334"/>
         <source>System</source>
-        <translation type="unfinished"></translation>
+        <translation>sustav</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="341"/>
         <source>Export</source>
-        <translation type="unfinished"></translation>
+        <translation>Izvoz</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="342"/>
         <source>Refresh</source>
-        <translation type="unfinished"></translation>
+        <translation>Osvježiti</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="346"/>
         <source>Device Manager</source>
-        <translation type="unfinished"></translation>
+        <translation>Upravitelj uređaja</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="415"/>
         <source>Hardware</source>
-        <translation type="unfinished"></translation>
+        <translation>Hardver</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="415"/>
         <source>Drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>Vozači</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="574"/>
         <source>Monitor</source>
-        <translation type="unfinished"></translation>
+        <translation>Monitor</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="574"/>
         <source>Overview</source>
-        <translation type="unfinished"></translation>
+        <translation>Pregled</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="578"/>
         <source>Display Adapter</source>
-        <translation type="unfinished"></translation>
+        <translation>Adapter zaslona</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="582"/>
         <source>CPU</source>
-        <translation type="unfinished"></translation>
+        <translation>CPU</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="586"/>
         <source>Network Adapter</source>
-        <translation type="unfinished"></translation>
+        <translation>Mrežni adapter</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="592"/>
         <source>Battery</source>
-        <translation type="unfinished"></translation>
+        <translation>Baterija</translation>
     </message>
 </context>
 <context>
@@ -2552,7 +2552,7 @@
     <message>
         <location filename="../src/Page/PageDetail.cpp" line="321"/>
         <source>More</source>
-        <translation type="unfinished"></translation>
+        <translation>Više</translation>
     </message>
 </context>
 <context>
@@ -2561,39 +2561,39 @@
         <location filename="../src/Page/PageDriverBackupInfo.cpp" line="92"/>
         <location filename="../src/Page/PageDriverBackupInfo.cpp" line="104"/>
         <source>Name</source>
-        <translation type="unfinished"></translation>
+        <translation>Naziv</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverBackupInfo.cpp" line="93"/>
         <location filename="../src/Page/PageDriverBackupInfo.cpp" line="104"/>
         <source>Current Version</source>
-        <translation type="unfinished"></translation>
+        <translation>Trenutna verzija</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverBackupInfo.cpp" line="93"/>
         <location filename="../src/Page/PageDriverBackupInfo.cpp" line="104"/>
         <source>Driver Platform Version</source>
-        <translation type="unfinished"></translation>
+        <translation>Verzija platforme upravljačkog programa</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverBackupInfo.cpp" line="94"/>
         <source>Status</source>
-        <translation type="unfinished"></translation>
+        <translation>Status</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverBackupInfo.cpp" line="94"/>
         <source>Action</source>
-        <translation type="unfinished"></translation>
+        <translation>Radnja</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverBackupInfo.cpp" line="179"/>
         <source>Backupable Drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>Upravljački programi koji se mogu sigurnosno kopirati</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverBackupInfo.cpp" line="180"/>
         <source>Backed up Drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>Sigurnosno kopirani upravljački programi</translation>
     </message>
 </context>
 <context>
@@ -2602,7 +2602,7 @@
         <location filename="../src/Page/PageDriverControl.cpp" line="98"/>
         <location filename="../src/Page/PageDriverControl.cpp" line="232"/>
         <source>Updating</source>
-        <translation type="unfinished"></translation>
+        <translation>Ažuriranje</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="103"/>
@@ -2610,128 +2610,128 @@
         <location filename="../src/Page/PageDriverControl.cpp" line="184"/>
         <source>Cancel</source>
         <comment>button</comment>
-        <translation type="unfinished"></translation>
+        <translation>Otkazati</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="104"/>
         <source>Next</source>
-        <translation type="unfinished"></translation>
+        <translation>Sljedeći</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="122"/>
         <source>Warning</source>
-        <translation type="unfinished"></translation>
+        <translation>Upozorenje</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="122"/>
         <source>The device will be unavailable after the driver uninstallation</source>
-        <translation type="unfinished"></translation>
+        <translation>Uređaj neće biti dostupan nakon deinstalacije upravljačkog programa</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="126"/>
         <source>Uninstall</source>
         <comment>button</comment>
-        <translation type="unfinished"></translation>
+        <translation>Deinstaliraj</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="130"/>
         <source>Uninstalling</source>
-        <translation type="unfinished"></translation>
+        <translation>Deinstaliranje</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="156"/>
         <source>Update successful</source>
-        <translation type="unfinished"></translation>
+        <translation>Ažuriranje uspješno</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="156"/>
         <source>Uninstallation successful</source>
-        <translation type="unfinished"></translation>
+        <translation>Deinstalacija uspjela</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="157"/>
         <source>Update failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Ažuriranje je neuspiješno</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="157"/>
         <source>Uninstallation failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Deinstalacija je neuspiješna</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="164"/>
         <source>OK</source>
         <comment>button</comment>
-        <translation type="unfinished"></translation>
+        <translation>U redu</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="183"/>
         <source>Next</source>
         <comment>button</comment>
-        <translation type="unfinished"></translation>
+        <translation>Sljedeći</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="204"/>
         <source>The selected folder does not exist, please select again</source>
-        <translation type="unfinished"></translation>
+        <translation>Odabrana mapa ne postoji, odaberite ponovno</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="209"/>
         <source>Update</source>
         <comment>button</comment>
-        <translation type="unfinished"></translation>
+        <translation>Ažuriraj</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="210"/>
         <source>Previous</source>
         <comment>button</comment>
-        <translation type="unfinished"></translation>
+        <translation>Prije</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="244"/>
         <source>Broken package</source>
-        <translation type="unfinished"></translation>
+        <translation>Oštećen paket</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="248"/>
         <source>Unmatched package architecture</source>
-        <translation type="unfinished"></translation>
+        <translation>Paket ne pristupa arhitekturi</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="253"/>
         <location filename="../src/Page/PageDriverControl.cpp" line="336"/>
         <source>The selected file does not exist, please select again</source>
-        <translation type="unfinished"></translation>
+        <translation>Odabrani fajl ne postoji, odaberite ponovno</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="337"/>
         <source>It is not a driver</source>
-        <translation type="unfinished"></translation>
+        <translation>To nije voznja</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="338"/>
         <source>Unable to install - no digital signature</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije moguće instalirati - nema digitalne potpise</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="332"/>
         <source>Unknown error</source>
-        <translation type="unfinished"></translation>
+        <translation>Nepoznata greška</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="333"/>
         <source>The driver module was not found</source>
-        <translation type="unfinished"></translation>
+        <translation>Modul voznja nije pronađen</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="334"/>
         <source>Invalid module format</source>
-        <translation type="unfinished"></translation>
+        <translation>Neispravni format modula</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="335"/>
         <source>The driver module has dependencies</source>
-        <translation type="unfinished"></translation>
+        <translation>Modul voznja ima ovisnosti</translation>
     </message>
 </context>
 <context>
@@ -2741,55 +2741,55 @@
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="126"/>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="139"/>
         <source>Device Name</source>
-        <translation type="unfinished"></translation>
+        <translation>Naziv uređaja</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="114"/>
         <source>Version Available</source>
-        <translation type="unfinished"></translation>
+        <translation>Verzija dostupna</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="115"/>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="128"/>
         <source>Size</source>
-        <translation type="unfinished"></translation>
+        <translation>Veličina</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="116"/>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="129"/>
         <source>Status</source>
-        <translation type="unfinished"></translation>
+        <translation>Status</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="117"/>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="130"/>
         <source>Action</source>
-        <translation type="unfinished"></translation>
+        <translation>Radnja</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="127"/>
         <source>New Version</source>
-        <translation type="unfinished"></translation>
+        <translation>Nova verzija</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="139"/>
         <source>Current Version</source>
-        <translation type="unfinished"></translation>
+        <translation>Trenutna verzija</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="223"/>
         <source>Missing drivers (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Nedostaju vozači (%1)</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="224"/>
         <source>Outdated drivers (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Zastarjeli upravljački programi (%1)</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="225"/>
         <source>Up-to-date drivers (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ažurirani upravljački programi (%1)</translation>
     </message>
 </context>
 <context>
@@ -2799,7 +2799,7 @@
         <location filename="../src/Page/PageDriverManager.cpp" line="111"/>
         <location filename="../src/Page/PageDriverManager.cpp" line="483"/>
         <source>Driver Install</source>
-        <translation type="unfinished"></translation>
+        <translation>Instalacija voznja</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverManager.cpp" line="95"/>
@@ -2807,23 +2807,23 @@
         <location filename="../src/Page/PageDriverManager.cpp" line="112"/>
         <location filename="../src/Page/PageDriverManager.cpp" line="485"/>
         <source>Driver Backup</source>
-        <translation type="unfinished"></translation>
+        <translation>Nadogradnja voznja</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverManager.cpp" line="113"/>
         <location filename="../src/Page/PageDriverManager.cpp" line="487"/>
         <source>Driver Restore</source>
-        <translation type="unfinished"></translation>
+        <translation>Ponovna instalacija voznja</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverManager.cpp" line="629"/>
         <source>OK</source>
-        <translation type="unfinished"></translation>
+        <translation>U redu</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverManager.cpp" line="630"/>
         <source>Feedback</source>
-        <translation type="unfinished"></translation>
+        <translation>Povratne informacije</translation>
     </message>
 </context>
 <context>
@@ -2831,37 +2831,37 @@
     <message>
         <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="93"/>
         <source>You do not have any drivers to restore, please backup first</source>
-        <translation type="unfinished"></translation>
+        <translation>Nemate voznja za ponovnu instalaciju, prvo nadogradite</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="96"/>
         <source>Go to Backup Driver</source>
-        <translation type="unfinished"></translation>
+        <translation>Idite na Nadogradnju voznja</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="122"/>
         <source>Name</source>
-        <translation type="unfinished"></translation>
+        <translation>Naziv</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="123"/>
         <source>Current Version</source>
-        <translation type="unfinished"></translation>
+        <translation>Trenutna verzija</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="124"/>
         <source>Backup Version</source>
-        <translation type="unfinished"></translation>
+        <translation>Verzija sa rezervom</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="125"/>
         <source>Action</source>
-        <translation type="unfinished"></translation>
+        <translation>Radnja</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="167"/>
         <source>Restorable Drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>Voznja za ponovnu instalaciju</translation>
     </message>
 </context>
 <context>
@@ -2869,32 +2869,32 @@
     <message>
         <location filename="../src/Page/PageListView.cpp" line="20"/>
         <source>Refresh</source>
-        <translation type="unfinished"></translation>
+        <translation>Osvježiti</translation>
     </message>
     <message>
         <location filename="../src/Page/PageListView.cpp" line="21"/>
         <source>Export</source>
-        <translation type="unfinished"></translation>
+        <translation>Izvoz</translation>
     </message>
     <message>
         <location filename="../src/Page/PageListView.cpp" line="23"/>
         <source>Overview</source>
-        <translation type="unfinished"></translation>
+        <translation>Pregled</translation>
     </message>
     <message>
         <location filename="../src/Page/PageListView.cpp" line="111"/>
         <source>Driver Install</source>
-        <translation type="unfinished"></translation>
+        <translation>Instalacija voznja</translation>
     </message>
     <message>
         <location filename="../src/Page/PageListView.cpp" line="111"/>
         <source>Driver Backup</source>
-        <translation type="unfinished"></translation>
+        <translation>Nadogradnja voznja</translation>
     </message>
     <message>
         <location filename="../src/Page/PageListView.cpp" line="111"/>
         <source>Driver Restore</source>
-        <translation type="unfinished"></translation>
+        <translation>Ponovna instalacija voznja</translation>
     </message>
 </context>
 <context>
@@ -2904,46 +2904,46 @@
         <location filename="../src/Page/PageMultiInfo.cpp" line="169"/>
         <location filename="../src/Page/PageMultiInfo.cpp" line="177"/>
         <source>Storage</source>
-        <translation type="unfinished"></translation>
+        <translation>Spremnik</translation>
     </message>
     <message>
         <location filename="../src/Page/PageMultiInfo.cpp" line="130"/>
         <location filename="../src/Page/PageMultiInfo.cpp" line="169"/>
         <location filename="../src/Page/PageMultiInfo.cpp" line="177"/>
         <source>Memory</source>
-        <translation type="unfinished"></translation>
+        <translation>Pamet</translation>
     </message>
     <message>
         <location filename="../src/Page/PageMultiInfo.cpp" line="130"/>
         <location filename="../src/Page/PageMultiInfo.cpp" line="169"/>
         <location filename="../src/Page/PageMultiInfo.cpp" line="177"/>
         <source>Monitor</source>
-        <translation type="unfinished"></translation>
+        <translation>Monitor</translation>
     </message>
     <message>
         <location filename="../src/Page/PageMultiInfo.cpp" line="211"/>
         <source>Failed to enable the device</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije moguće uključiti uređaj</translation>
     </message>
     <message>
         <location filename="../src/Page/PageMultiInfo.cpp" line="214"/>
         <source>Failed to disable the device</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije moguće isključiti uređaj</translation>
     </message>
     <message>
         <location filename="../src/Page/PageMultiInfo.cpp" line="219"/>
         <source>Failed to disable it: unable to get the device SN</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije moguće isključiti: ne moguće je dobiti serijski broj uređaja</translation>
     </message>
     <message>
         <location filename="../src/Page/PageMultiInfo.cpp" line="241"/>
         <source>Update Drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>Ažurirajte vođere</translation>
     </message>
     <message>
         <location filename="../src/Page/PageMultiInfo.cpp" line="259"/>
         <source>Uninstall Drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>Uklonite vođere</translation>
     </message>
 </context>
 <context>
@@ -2951,22 +2951,22 @@
     <message>
         <location filename="../src/Page/PageOverview.cpp" line="39"/>
         <source>Refresh</source>
-        <translation type="unfinished"></translation>
+        <translation>Osvježiti</translation>
     </message>
     <message>
         <location filename="../src/Page/PageOverview.cpp" line="40"/>
         <source>Export</source>
-        <translation type="unfinished"></translation>
+        <translation>Izvoz</translation>
     </message>
     <message>
         <location filename="../src/Page/PageOverview.cpp" line="41"/>
         <source>Copy</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopiraj</translation>
     </message>
     <message>
         <location filename="../src/Page/PageOverview.cpp" line="84"/>
         <source>Overview</source>
-        <translation type="unfinished"></translation>
+        <translation>Pregled</translation>
     </message>
 </context>
 <context>
@@ -2974,69 +2974,69 @@
     <message>
         <location filename="../src/Page/PageSingleInfo.cpp" line="42"/>
         <source>Refresh</source>
-        <translation type="unfinished"></translation>
+        <translation>Osvježiti</translation>
     </message>
     <message>
         <location filename="../src/Page/PageSingleInfo.cpp" line="43"/>
         <source>Export</source>
-        <translation type="unfinished"></translation>
+        <translation>Izvoz</translation>
     </message>
     <message>
         <location filename="../src/Page/PageSingleInfo.cpp" line="44"/>
         <source>Copy</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopiraj</translation>
     </message>
     <message>
         <location filename="../src/Page/PageSingleInfo.cpp" line="45"/>
         <location filename="../src/Page/PageSingleInfo.cpp" line="204"/>
         <source>Enable</source>
-        <translation type="unfinished"></translation>
+        <translation>Uključiti</translation>
     </message>
     <message>
         <location filename="../src/Page/PageSingleInfo.cpp" line="46"/>
         <source>Update drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>Ažurirajte vođere</translation>
     </message>
     <message>
         <location filename="../src/Page/PageSingleInfo.cpp" line="47"/>
         <source>Uninstall drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>Uklonite vođere</translation>
     </message>
     <message>
         <location filename="../src/Page/PageSingleInfo.cpp" line="48"/>
         <source>Allow it to wake the computer</source>
-        <translation type="unfinished"></translation>
+        <translation>Omogućite da probuđe računalo</translation>
     </message>
     <message>
         <location filename="../src/Page/PageSingleInfo.cpp" line="206"/>
         <source>Disable</source>
-        <translation type="unfinished"></translation>
+        <translation>Onemogućite</translation>
     </message>
     <message>
         <location filename="../src/Page/PageSingleInfo.cpp" line="292"/>
         <location filename="../src/Page/PageSingleInfo.cpp" line="309"/>
         <source>Failed to disable it: unable to get the device SN</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije moguće isključiti: ne moguće je dobiti serijski broj uređaja</translation>
     </message>
     <message>
         <location filename="../src/Page/PageSingleInfo.cpp" line="296"/>
         <source>Failed to disable the device</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije moguće isključiti uređaj</translation>
     </message>
     <message>
         <location filename="../src/Page/PageSingleInfo.cpp" line="313"/>
         <source>Failed to enable the device</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije moguće uključiti uređaj</translation>
     </message>
     <message>
         <location filename="../src/Page/PageSingleInfo.cpp" line="328"/>
         <source>Update Drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>Ažurirajte vođere</translation>
     </message>
     <message>
         <location filename="../src/Page/PageSingleInfo.cpp" line="345"/>
         <source>Uninstall Drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>Uklonite vođere</translation>
     </message>
 </context>
 <context>
@@ -3047,7 +3047,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1615"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1651"/>
         <source>CPU</source>
-        <translation type="unfinished"></translation>
+        <translation>CPU</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1559"/>
@@ -3055,7 +3055,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1615"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1651"/>
         <source>No CPU found</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije pronađen CPU</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1560"/>
@@ -3063,7 +3063,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1616"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1652"/>
         <source>Motherboard</source>
-        <translation type="unfinished"></translation>
+        <translation>Maternička ploča</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1560"/>
@@ -3071,7 +3071,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1616"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1652"/>
         <source>No motherboard found</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije pronađena maternička ploča</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1561"/>
@@ -3079,7 +3079,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1617"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1653"/>
         <source>Memory</source>
-        <translation type="unfinished"></translation>
+        <translation>Pamet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1561"/>
@@ -3087,7 +3087,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1617"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1653"/>
         <source>No memory found</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije pronađena pamet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1562"/>
@@ -3095,7 +3095,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1618"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1654"/>
         <source>Storage</source>
-        <translation type="unfinished"></translation>
+        <translation>Spremnik</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1562"/>
@@ -3103,23 +3103,23 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1618"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1654"/>
         <source>No disk found</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije pronađen disk</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverManager.cpp" line="627"/>
         <source>Driver restore failed!</source>
-        <translation type="unfinished"></translation>
+        <translation>Povratak drivera nije uspješan!</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverManager.cpp" line="623"/>
         <location filename="../src/Widget/BtnLabel.cpp" line="35"/>
         <source>Please try again or give us feedback</source>
-        <translation type="unfinished"></translation>
+        <translation>Molimo pokušajte ponovno ili nam pošaljite povratne informacije</translation>
     </message>
     <message>
         <location filename="../src/Widget/BtnLabel.cpp" line="41"/>
         <source>Driver backup failed!</source>
-        <translation type="unfinished"></translation>
+        <translation>Spremanje drivera nije uspješno!</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1563"/>
@@ -3128,7 +3128,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1655"/>
         <location filename="../src/Page/PageDriverManager.cpp" line="674"/>
         <source>Display Adapter</source>
-        <translation type="unfinished"></translation>
+        <translation>Adapter zaslona</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1563"/>
@@ -3136,7 +3136,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1619"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1655"/>
         <source>No GPU found</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije pronađen GPU</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1564"/>
@@ -3145,7 +3145,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1656"/>
         <location filename="../src/Page/MainWindow.cpp" line="535"/>
         <source>Monitor</source>
-        <translation type="unfinished"></translation>
+        <translation>Monitor</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1564"/>
@@ -3153,7 +3153,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1620"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1656"/>
         <source>No monitor found</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije pronađen monitor</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1565"/>
@@ -3162,7 +3162,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1657"/>
         <location filename="../src/Page/PageDriverManager.cpp" line="683"/>
         <source>Network Adapter</source>
-        <translation type="unfinished"></translation>
+        <translation>Mrežni adapter</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1565"/>
@@ -3170,7 +3170,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1621"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1657"/>
         <source>No network adapter found</source>
-        <translation type="unfinished"></translation>
+        <translation>Nema pronađenog mrežnog adaptera</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1566"/>
@@ -3179,7 +3179,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1658"/>
         <location filename="../src/Page/PageDriverManager.cpp" line="677"/>
         <source>Sound Adapter</source>
-        <translation type="unfinished"></translation>
+        <translation>Adapter za zvuk</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1566"/>
@@ -3187,7 +3187,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1622"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1658"/>
         <source>No audio device found</source>
-        <translation type="unfinished"></translation>
+        <translation>Nema pronađenog audio uređaja</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1567"/>
@@ -3196,7 +3196,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1659"/>
         <location filename="../src/Page/PageDriverManager.cpp" line="680"/>
         <source>Bluetooth</source>
-        <translation type="unfinished"></translation>
+        <translation>Bluetooth</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1567"/>
@@ -3204,7 +3204,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1623"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1659"/>
         <source>No Bluetooth device found</source>
-        <translation type="unfinished"></translation>
+        <translation>Nema pronađenog Bluetooth uređaja</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1568"/>
@@ -3212,7 +3212,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1624"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1660"/>
         <source>Other PCI Devices</source>
-        <translation type="unfinished"></translation>
+        <translation>Drugi PCI uređaji</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1568"/>
@@ -3220,7 +3220,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1624"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1660"/>
         <source>No other PCI devices found</source>
-        <translation type="unfinished"></translation>
+        <translation>Nema pronađenih drugih PCI uređaja</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1569"/>
@@ -3228,7 +3228,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1625"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1661"/>
         <source>Power</source>
-        <translation type="unfinished"></translation>
+        <translation>Snaga</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1569"/>
@@ -3236,7 +3236,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1625"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1661"/>
         <source>No battery found</source>
-        <translation type="unfinished"></translation>
+        <translation>Nema pronađenog baterije</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1570"/>
@@ -3245,7 +3245,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1662"/>
         <location filename="../src/Tool/commontools.cpp" line="61"/>
         <source>Keyboard</source>
-        <translation type="unfinished"></translation>
+        <translation>Tastatura</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1570"/>
@@ -3253,7 +3253,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1626"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1662"/>
         <source>No keyboard found</source>
-        <translation type="unfinished"></translation>
+        <translation>Nema pronaĎene tipkovnice</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1571"/>
@@ -3262,7 +3262,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1663"/>
         <location filename="../src/Tool/commontools.cpp" line="63"/>
         <source>Mouse</source>
-        <translation type="unfinished"></translation>
+        <translation>Miš</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1571"/>
@@ -3270,7 +3270,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1627"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1663"/>
         <source>No mouse found</source>
-        <translation type="unfinished"></translation>
+        <translation>Nema pronađenog miša</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1572"/>
@@ -3279,7 +3279,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1664"/>
         <location filename="../src/Tool/commontools.cpp" line="65"/>
         <source>Printer</source>
-        <translation type="unfinished"></translation>
+        <translation>Štampala</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1572"/>
@@ -3287,7 +3287,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1628"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1664"/>
         <source>No printer found</source>
-        <translation type="unfinished"></translation>
+        <translation>Nema pronađenog štampala</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1573"/>
@@ -3295,7 +3295,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1629"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1665"/>
         <source>Camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Kamera</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1573"/>
@@ -3303,7 +3303,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1629"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1665"/>
         <source>No camera found</source>
-        <translation type="unfinished"></translation>
+        <translation>Nema pronađene kamere</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1574"/>
@@ -3311,7 +3311,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1630"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1666"/>
         <source>CD-ROM</source>
-        <translation type="unfinished"></translation>
+        <translation>CD-ROM</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1574"/>
@@ -3319,7 +3319,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1630"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1666"/>
         <source>No CD-ROM found</source>
-        <translation type="unfinished"></translation>
+        <translation>Nema pronađenog CD-ROM-a</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1575"/>
@@ -3329,7 +3329,7 @@
         <location filename="../src/Tool/commontools.cpp" line="67"/>
         <location filename="../src/Tool/commontools.cpp" line="69"/>
         <source>Other Devices</source>
-        <translation type="unfinished"></translation>
+        <translation>Drugi uređaji</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1575"/>
@@ -3337,255 +3337,255 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1631"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1667"/>
         <source>No other devices found</source>
-        <translation type="unfinished"></translation>
+        <translation>Nema pronađenih drugih uređaja</translation>
     </message>
     <message>
         <location filename="../src/Tool/EDIDParser.cpp" line="218"/>
         <source>inch</source>
-        <translation type="unfinished"></translation>
+        <translation>inč</translation>
     </message>
     <message>
         <location filename="../src/main.cpp" line="85"/>
         <location filename="../src/main.cpp" line="87"/>
         <source>Device Manager</source>
-        <translation type="unfinished"></translation>
+        <translation>Upravitelj uređaja</translation>
     </message>
     <message>
         <location filename="../src/main.cpp" line="88"/>
         <source>Device Manager is a handy tool for viewing hardware information and managing the devices.</source>
-        <translation type="unfinished"></translation>
+        <translation>Upravljač uređaja je korisna alatka za pregled informacija o hardveru i upravljanje uređajima.</translation>
     </message>
     <message>
         <location filename="../src/main.cpp" line="177"/>
         <source>New drivers available! Install or update them now.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nove uređajne vježbe dostupne! Instalirajte ih ili ažurirajte ih sada.</translation>
     </message>
     <message>
         <location filename="../src/main.cpp" line="178"/>
         <source>View</source>
-        <translation type="unfinished"></translation>
+        <translation>Pregled</translation>
     </message>
     <message>
         <location filename="../src/Widget/GetDriverPathWidget.cpp" line="14"/>
         <source>Include subfolders</source>
-        <translation type="unfinished"></translation>
+        <translation>Uključi potpovršine</translation>
     </message>
     <message>
         <location filename="../src/Widget/GetDriverPathWidget.cpp" line="55"/>
         <source>Search for drivers in this path</source>
-        <translation type="unfinished"></translation>
+        <translation>Traži uređajne vježbe u ovom putu</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="97"/>
         <source>%1 driver updates available</source>
-        <translation type="unfinished"></translation>
+        <translation>'%1 ažuriranje uređajne vježbe dostupno'</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="103"/>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="373"/>
         <source>Time checked: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>'Vrijeme provjerenog: %1'</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="153"/>
         <source>Downloading drivers for %1...</source>
-        <translation type="unfinished"></translation>
+        <translation>Preuzimanje uređajnih vježbi za %1...</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="155"/>
         <source>Download speed: %1 Downloaded %2/%3</source>
-        <translation type="unfinished"></translation>
+        <translation>'Brzina preuzimanja: %1 Preuzeto %2/%3'</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="201"/>
         <source>Installing drivers for %1...</source>
-        <translation type="unfinished"></translation>
+        <translation>Instalacija uređajnih vježbi za %1...</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="243"/>
         <source>%1 drivers installed, %2 drivers failed</source>
-        <translation type="unfinished"></translation>
+        <translation>'%1 uređajnih vježbi instalirano, %2 uređajnih vježbi neuspješno'</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="245"/>
         <source>%1 drivers installed</source>
-        <translation type="unfinished"></translation>
+        <translation>'%1 uređajnih vježbi instalirano'</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="285"/>
         <source>Failed to install drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije uspješno instalirano uređajnih vježbi</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="327"/>
         <source>Network error. Reconnecting...</source>
-        <translation type="unfinished"></translation>
+        <translation>Mrežna greška. Povezivanje ponovno...</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="329"/>
         <source>Download speed: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>'Brzina preuzimanja: %1'</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="370"/>
         <source>Your drivers are up to date</source>
-        <translation type="unfinished"></translation>
+        <translation>Vaše uređajne vježbe su ažurirane</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="460"/>
         <source>All drivers have been backed up</source>
-        <translation type="unfinished"></translation>
+        <translation>Sve uređajne vježbe su sigurno kopirane</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="462"/>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="504"/>
         <source>A total of %1 drivers, of which %2 have been backed up</source>
-        <translation type="unfinished"></translation>
+        <translation>Ukupno %1 uređajnih vježbi, od kojih je %2 sigurno kopirano</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="500"/>
         <source>You have %1 drivers that can be backed up, it is recommended to do so immediately</source>
-        <translation type="unfinished"></translation>
+        <translation>Imate %1 uređajnih vježbi koje mogu biti sigurno kopirane, preporučuje se da to učinite odmah</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="503"/>
         <source>You have %1 drivers that can be backed up</source>
-        <translation type="unfinished"></translation>
+        <translation>Imate %1 uređajnih vježbi koje mogu biti sigurno kopirane</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="548"/>
         <source>Backing up the %1 driver, a total of %2 drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>Sigurno kopiranje %1 uređajne vježbe, ukupno %2 uređajnih vježbi</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="549"/>
         <source>Backing up: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>'Sigurno kopiranje: %1'</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="587"/>
         <source>%1 drivers backed up, %2 drivers failed</source>
-        <translation type="unfinished"></translation>
+        <translation>'%1 uređajnih vježbi sigurno kopirano, %2 uređajnih vježbi neuspješno'</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="589"/>
         <source>Failed to backup drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije uspješno kopirano uređajnih vježbi</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="591"/>
         <source>%1 drivers backed up</source>
-        <translation type="unfinished"></translation>
+        <translation>'%1 uređajnih vježbi sigurno kopirano'</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="630"/>
         <source>You have %1 drivers that can be restored</source>
-        <translation type="unfinished"></translation>
+        <translation>Imate %1 uređajnih vježbi koje možete vratiti</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="631"/>
         <source>Please select a driver to restore</source>
-        <translation type="unfinished"></translation>
+        <translation>Molimo vas odaberite uređajnu vježbu za vraćanje</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="661"/>
         <source>Driver is restoring...</source>
-        <translation type="unfinished"></translation>
+        <translation>Vodič se vraća...</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="662"/>
         <source>Restoring: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Vraćanje: %1</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="805"/>
         <source>reboot</source>
-        <translation type="unfinished"></translation>
+        <translation>ponovno pokretanje</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="806"/>
         <source>Please %1 for the installed drivers to take effect</source>
-        <translation type="unfinished"></translation>
+        <translation>Molimo vas %1 da bi se promjene ugrađenih vodiča pojavile</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="814"/>
         <source>View backup path</source>
-        <translation type="unfinished"></translation>
+        <translation>Pogledajte put do sigurnosne kopije</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="827"/>
         <source>Backup All</source>
-        <translation type="unfinished"></translation>
+        <translation>Sigurnosna kopija svih</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="809"/>
         <location filename="../src/Widget/DriverScanWidget.cpp" line="283"/>
         <source>submit feedback</source>
-        <translation type="unfinished"></translation>
+        <translation>pošaljite povratne informacije</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="810"/>
         <source>Please try again or %1 to us</source>
-        <translation type="unfinished"></translation>
+        <translation>Molimo vas pokušajte ponovno ili %1 nam</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="817"/>
         <source>Install All</source>
-        <translation type="unfinished"></translation>
+        <translation>Instaliraj sve</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="822"/>
         <location filename="../src/Widget/DriverScanWidget.cpp" line="287"/>
         <source>Scan Again</source>
-        <translation type="unfinished"></translation>
+        <translation>Ponovno skeniranje</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="832"/>
         <source>Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>Otkazati</translation>
     </message>
     <message>
         <location filename="../src/Widget/DriverScanWidget.cpp" line="66"/>
         <source>Scanning hardware device drivers, please wait...</source>
-        <translation type="unfinished"></translation>
+        <translation>Pregled vodiča hardverskih uređaja, molimo pričekajte...</translation>
     </message>
     <message>
         <location filename="../src/Widget/DriverScanWidget.cpp" line="74"/>
         <location filename="../src/Widget/DriverScanWidget.cpp" line="354"/>
         <source>Scanning %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Skeniranje %1</translation>
     </message>
     <message>
         <location filename="../src/Widget/DriverScanWidget.cpp" line="130"/>
         <source>Scan failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Skeniranje je neuspješno</translation>
     </message>
     <message>
         <location filename="../src/Widget/DriverScanWidget.cpp" line="188"/>
         <source>Network unavailable</source>
-        <translation type="unfinished"></translation>
+        <translation>Mreža nije dostupna</translation>
     </message>
     <message>
         <location filename="../src/Widget/DriverScanWidget.cpp" line="192"/>
         <source>Please check your network connection</source>
-        <translation type="unfinished"></translation>
+        <translation>Molimo vas provjerite vašu mrežnu vežu</translation>
     </message>
     <message>
         <location filename="../src/Widget/DriverScanWidget.cpp" line="284"/>
         <source>Please scan again or %1 to us</source>
-        <translation type="unfinished"></translation>
+        <translation>Molimo vas pokušajte ponovno skeniranje ili %1 nam</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="696"/>
         <source>You are installing a driver, which will be interrupted if you exit.</source>
-        <translation type="unfinished"></translation>
+        <translation>Instalirate vodič, koji će biti prekinut ako izađete.</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="697"/>
         <location filename="../src/Page/MainWindow.cpp" line="710"/>
         <location filename="../src/Page/MainWindow.cpp" line="723"/>
         <source>Are you sure you want to exit?</source>
-        <translation type="unfinished"></translation>
+        <translation>Zaista želite izći?</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="700"/>
@@ -3593,7 +3593,7 @@
         <location filename="../src/Page/MainWindow.cpp" line="726"/>
         <source>Exit</source>
         <comment>button</comment>
-        <translation type="unfinished"></translation>
+        <translation>Izlaz</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="701"/>
@@ -3601,148 +3601,148 @@
         <location filename="../src/Page/MainWindow.cpp" line="727"/>
         <source>Cancel</source>
         <comment>button</comment>
-        <translation type="unfinished"></translation>
+        <translation>Otkazati</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="709"/>
         <source>You are backing up drivers, which will be interrupted if you exit.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopirate vodiče, koji će biti prekinuti ako izađete.</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="722"/>
         <source>You are restoring drivers, which will be interrupted if you exit.</source>
-        <translation type="unfinished"></translation>
+        <translation>Vraćate vodiče, koji će biti prekinuti ako izađete.</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="58"/>
         <source>Bluetooth adapter</source>
-        <translation type="unfinished"></translation>
+        <translation>Bluetooth adapter</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="59"/>
         <location filename="../src/Tool/commontools.cpp" line="66"/>
         <source>Imaging device</source>
-        <translation type="unfinished"></translation>
+        <translation>Uređaj za slikanje</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="60"/>
         <source>Display adapter</source>
-        <translation type="unfinished"></translation>
+        <translation>Adapter za prikaz</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="62"/>
         <source>Sound card</source>
-        <translation type="unfinished"></translation>
+        <translation>Zvučna kartica</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="64"/>
         <source>Network adapter</source>
-        <translation type="unfinished"></translation>
+        <translation>Mrežni adapter</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="68"/>
         <source>Wireless network adapter</source>
-        <translation type="unfinished"></translation>
+        <translation>Bežični mrežni adapter</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="88"/>
         <source>Installation successful</source>
-        <translation type="unfinished"></translation>
+        <translation>Instalacija je uspješna</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="89"/>
         <source>Installation failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Instalacija je neuspješna</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="90"/>
         <source>Downloading</source>
-        <translation type="unfinished"></translation>
+        <translation>Preuzimanje</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="91"/>
         <source>Installing</source>
-        <translation type="unfinished"></translation>
+        <translation>Instalacija</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="92"/>
         <source>Not installed</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije instalirano</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="93"/>
         <source>Out-of-date</source>
-        <translation type="unfinished"></translation>
+        <translation>Zastarjelo</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="94"/>
         <source>Waiting</source>
-        <translation type="unfinished"></translation>
+        <translation>Čekanje</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="95"/>
         <source>Not backed up</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije sigurno kopirano</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="96"/>
         <source>Backing up</source>
-        <translation type="unfinished"></translation>
+        <translation>Sigurno kopiranje</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="97"/>
         <source>Backup failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Sigurno kopiranje je neuspješno</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="98"/>
         <source>Backup successful</source>
-        <translation type="unfinished"></translation>
+        <translation>Sigurno kopiranje je uspješno</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="99"/>
         <source>Restoring</source>
-        <translation type="unfinished"></translation>
+        <translation>Vraćanje</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="103"/>
         <source>Unknown error</source>
-        <translation type="unfinished"></translation>
+        <translation>Nepoznata greška</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="104"/>
         <source>Network error</source>
-        <translation type="unfinished"></translation>
+        <translation>Mrežna pogreška</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="105"/>
         <source>Canceled</source>
-        <translation type="unfinished"></translation>
+        <translation>Odustano</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="106"/>
         <source>Failed to get driver files</source>
-        <translation type="unfinished"></translation>
+        <translation>Nije moguće dobiti datoteke za uređaj</translation>
     </message>
     <message>
         <location filename="../src/Widget/driveritem.cpp" line="235"/>
         <source>Update</source>
-        <translation type="unfinished"></translation>
+        <translation>Ažuriraj</translation>
     </message>
     <message>
         <location filename="../src/Widget/driveritem.cpp" line="240"/>
         <source>Backup</source>
-        <translation type="unfinished"></translation>
+        <translation>Sigurno kopiranje</translation>
     </message>
     <message>
         <location filename="../src/Widget/driveritem.cpp" line="245"/>
         <source>Restore</source>
-        <translation type="unfinished"></translation>
+        <translation>Vraćanje</translation>
     </message>
     <message>
         <location filename="../src/Widget/driveritem.cpp" line="231"/>
         <source>Install</source>
-        <translation type="unfinished"></translation>
+        <translation>Instaliraj</translation>
     </message>
 </context>
 <context>
@@ -3751,38 +3751,38 @@
         <location filename="../src/Widget/TableWidget.cpp" line="34"/>
         <location filename="../src/Widget/TableWidget.cpp" line="209"/>
         <source>Disable</source>
-        <translation type="unfinished"></translation>
+        <translation>Onemogućite</translation>
     </message>
     <message>
         <location filename="../src/Widget/TableWidget.cpp" line="35"/>
         <source>Refresh</source>
-        <translation type="unfinished"></translation>
+        <translation>Osvježiti</translation>
     </message>
     <message>
         <location filename="../src/Widget/TableWidget.cpp" line="36"/>
         <source>Export</source>
-        <translation type="unfinished"></translation>
+        <translation>Izvoz</translation>
     </message>
     <message>
         <location filename="../src/Widget/TableWidget.cpp" line="37"/>
         <source>Update drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>Ažurirajte vođere</translation>
     </message>
     <message>
         <location filename="../src/Widget/TableWidget.cpp" line="38"/>
         <source>Uninstall drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>Uklonite vođere</translation>
     </message>
     <message>
         <location filename="../src/Widget/TableWidget.cpp" line="39"/>
         <source>Allow it to wake the computer</source>
-        <translation type="unfinished"></translation>
+        <translation>Omogućite da probuđe računalo</translation>
     </message>
     <message>
         <location filename="../src/Widget/TableWidget.cpp" line="214"/>
         <location filename="../src/Widget/TableWidget.cpp" line="339"/>
         <source>Enable</source>
-        <translation type="unfinished"></translation>
+        <translation>Uključiti</translation>
     </message>
 </context>
 <context>
@@ -3790,27 +3790,27 @@
     <message>
         <location filename="../src/Widget/TextBrowser.cpp" line="29"/>
         <source>Refresh</source>
-        <translation type="unfinished"></translation>
+        <translation>Osvježiti</translation>
     </message>
     <message>
         <location filename="../src/Widget/TextBrowser.cpp" line="30"/>
         <source>Export</source>
-        <translation type="unfinished"></translation>
+        <translation>Izvoz</translation>
     </message>
     <message>
         <location filename="../src/Widget/TextBrowser.cpp" line="31"/>
         <source>Copy</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopiraj</translation>
     </message>
     <message>
         <location filename="../src/Widget/TextBrowser.cpp" line="235"/>
         <source>Disable</source>
-        <translation type="unfinished"></translation>
+        <translation>Onemogućite</translation>
     </message>
     <message>
         <location filename="../src/Widget/TextBrowser.cpp" line="243"/>
         <source>Unavailable</source>
-        <translation type="unfinished"></translation>
+        <translation>Nedostupno</translation>
     </message>
 </context>
 <context>
@@ -3818,7 +3818,7 @@
     <message>
         <location filename="../src/Widget/UrlChooserEdit.cpp" line="89"/>
         <source>Select a local folder please</source>
-        <translation type="unfinished"></translation>
+        <translation>Odaberite lokalnu mapu, molim</translation>
     </message>
 </context>
 <context>
@@ -3826,7 +3826,7 @@
     <message>
         <location filename="../src/Page/WaitingWidget.cpp" line="20"/>
         <source>Loading...</source>
-        <translation type="unfinished"></translation>
+        <translation>Učitavanje...</translation>
     </message>
 </context>
 </TS>

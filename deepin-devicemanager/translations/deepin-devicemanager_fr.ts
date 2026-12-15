@@ -6,12 +6,12 @@
     <message>
         <location filename="../src/Widget/BtnLabel.cpp" line="43"/>
         <source>OK</source>
-        <translation type="unfinished">OK</translation>
+        <translation>OK</translation>
     </message>
     <message>
         <location filename="../src/Widget/BtnLabel.cpp" line="44"/>
         <source>Feedback</source>
-        <translation type="unfinished"></translation>
+        <translation>Commentaire en retour</translation>
     </message>
     <message>
         <location filename="../src/Widget/BtnLabel.cpp" line="56"/>
@@ -94,872 +94,872 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="967"/>
         <source>Core(s)</source>
-        <translation type="unfinished">Noyau(x)</translation>
+        <translation>Noyau(x)</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="968"/>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1251"/>
         <source>Processor</source>
-        <translation type="unfinished">Processeur</translation>
+        <translation>Processeur</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="969"/>
         <source>ACL MTU</source>
-        <translation type="unfinished">ACL MTU</translation>
+        <translation>MTU de la liste de contrôle d'accès</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="970"/>
         <source>Address</source>
-        <translation type="unfinished">Adresse</translation>
+        <translation>Adresse</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="971"/>
         <source>Alias</source>
-        <translation type="unfinished"></translation>
+        <translation>Alias ​​</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="972"/>
         <source>ansiversion</source>
-        <translation type="unfinished">version ansi</translation>
+        <translation>version ansi</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="973"/>
         <source>Application</source>
-        <translation type="unfinished">Application</translation>
+        <translation>Application</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="974"/>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1242"/>
         <source>Architecture</source>
-        <translation type="unfinished">Architecture</translation>
+        <translation>Architecture</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="975"/>
         <source>Array Handle</source>
-        <translation type="unfinished">Poignée du tableau</translation>
+        <translation>Poignée du tableau</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="976"/>
         <source>Asset Tag</source>
-        <translation type="unfinished">Numéro d&apos;inventaire</translation>
+        <translation>Numéro d'inventaire</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="977"/>
         <source>Auto Negotiation</source>
-        <translation type="unfinished">Négociation automatique</translation>
+        <translation>Négociation automatique</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="978"/>
         <source>Bank Locator</source>
-        <translation type="unfinished">Localisateur de banque</translation>
+        <translation>Localisateur de banque</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="979"/>
         <source>Base Board Information</source>
-        <translation type="unfinished">Informations sur la carte de base</translation>
+        <translation>Informations sur la carte de base</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="980"/>
         <source>BD Address</source>
-        <translation type="unfinished">Adresse BD</translation>
+        <translation>Adresse BD</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="981"/>
         <source>BIOS Information</source>
-        <translation type="unfinished">Informations du BIOS</translation>
+        <translation>Informations du BIOS</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="982"/>
         <source>BIOS Revision</source>
-        <translation type="unfinished">Révision du BIOS</translation>
+        <translation>Révision du BIOS</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="983"/>
         <source>BIOS ROMSIZE</source>
-        <translation type="unfinished">Taille de la ROM du BIOS</translation>
+        <translation>Taille de la ROM du BIOS</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="984"/>
         <source>Board name</source>
-        <translation type="unfinished">Nom de la carte</translation>
+        <translation>Nom de la carte</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="985"/>
         <source>BogoMIPS</source>
-        <translation type="unfinished">BogoMIPS</translation>
+        <translation>BogoMIPS</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="986"/>
         <source>Boot-up State</source>
-        <translation type="unfinished">État d&apos;amorçage</translation>
+        <translation>État d'amorçage</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="987"/>
         <source>Broadcast</source>
-        <translation type="unfinished">Diffusion</translation>
+        <translation>Diffusion</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="988"/>
         <source>Bus</source>
-        <translation type="unfinished">Bus</translation>
+        <translation>Bus</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="989"/>
         <source>bus info</source>
-        <translation type="unfinished">infos du bus</translation>
+        <translation>infos du bus</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="990"/>
         <source>Bus Info</source>
-        <translation type="unfinished">Infos du bus</translation>
+        <translation>Infos du bus</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="991"/>
         <source>Cache Size</source>
-        <translation type="unfinished">Taille du cache</translation>
+        <translation>Taille du cache</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="992"/>
         <source>Capabilities</source>
-        <translation type="unfinished">Capacités</translation>
+        <translation>Capacités</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="993"/>
         <source>Capacity</source>
-        <translation type="unfinished">Capacité</translation>
+        <translation>Capacité</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="994"/>
         <source>Characteristics</source>
-        <translation type="unfinished">Caractéristiques</translation>
+        <translation>Caractéristiques</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="995"/>
         <source>Chassis Handle</source>
-        <translation type="unfinished">Poignée du châssis</translation>
+        <translation>Poignée du châssis</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="996"/>
         <source>Chassis Information</source>
-        <translation type="unfinished">Informations sur le châssis</translation>
+        <translation>Informations sur le châssis</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="997"/>
         <source>Chip</source>
-        <translation type="unfinished">Puce</translation>
+        <translation>Puce</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="998"/>
         <source>Chipset</source>
-        <translation type="unfinished">Chipset</translation>
+        <translation>Chipset</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="999"/>
         <source>Class</source>
-        <translation type="unfinished">Classe</translation>
+        <translation>Classe</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1000"/>
         <source>Clock</source>
-        <translation type="unfinished"></translation>
+        <translation>Horloge</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1001"/>
         <source>Config Status</source>
-        <translation type="unfinished">Statut de la configuration</translation>
+        <translation>Statut de la configuration</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1002"/>
         <source>Configured Speed</source>
-        <translation type="unfinished">Vitesse configurée</translation>
+        <translation>Vitesse configurée</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1003"/>
         <source>Configured Voltage</source>
-        <translation type="unfinished">Tension configurée</translation>
+        <translation>Tension configurée</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1004"/>
         <source>Contained Elements</source>
-        <translation type="unfinished">Éléments contenus</translation>
+        <translation>Éléments contenus</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1005"/>
         <source>Contained Object Handles</source>
-        <translation type="unfinished">Gestionnaires d&apos;objet contenus</translation>
+        <translation>Gestionnaires d'objet contenus</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1006"/>
         <source>copies</source>
-        <translation type="unfinished">copies</translation>
+        <translation>copies</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1007"/>
         <source>Core ID</source>
-        <translation type="unfinished">Core ID</translation>
+        <translation>ID de base</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1008"/>
         <source>CPU architecture</source>
-        <translation type="unfinished">Architecture du CPU</translation>
+        <translation>Architecture du CPU</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1009"/>
         <source>CPU Family</source>
-        <translation type="unfinished">Famille de CPU</translation>
+        <translation>Famille de CPU</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1010"/>
         <source>CPU ID</source>
-        <translation type="unfinished">ID CPU</translation>
+        <translation>ID CPU</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1011"/>
         <source>CPU implementer</source>
-        <translation type="unfinished">Implementeur du CPU</translation>
+        <translation>Implementeur du CPU</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1012"/>
         <source>CPU part</source>
-        <translation type="unfinished">Partie du CPU</translation>
+        <translation>Partie du CPU</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1013"/>
         <source>CPU revision</source>
-        <translation type="unfinished">Révision du CPU</translation>
+        <translation>Révision du CPU</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1014"/>
         <source>CPU variant</source>
-        <translation type="unfinished">Variante du CPU</translation>
+        <translation>Variante du CPU</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1015"/>
         <source>critical-action</source>
-        <translation type="unfinished">action critique</translation>
+        <translation>action critique</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1016"/>
         <source>Currently Installed Language</source>
-        <translation type="unfinished">Langue actuellement installée</translation>
+        <translation>Langue actuellement installée</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1017"/>
         <source>Current Resolution</source>
-        <translation type="unfinished">Résolution actuelle</translation>
+        <translation>Résolution actuelle</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1018"/>
         <source>daemon-version</source>
-        <translation type="unfinished">version du daemon</translation>
+        <translation>version du daemon</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1019"/>
         <source>Data Width</source>
-        <translation type="unfinished">Largeur des données</translation>
+        <translation>Largeur des données</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1020"/>
         <source>Date</source>
-        <translation type="unfinished">Date</translation>
+        <translation>Date</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1021"/>
         <source>description</source>
-        <translation type="unfinished">description</translation>
+        <translation>description</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1022"/>
         <source>Description</source>
-        <translation type="unfinished">Description</translation>
+        <translation>Description</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1023"/>
         <source>Design Capacity</source>
-        <translation type="unfinished">Capacité de conception</translation>
+        <translation>Capacité de conception</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1024"/>
         <source>Design Voltage</source>
-        <translation type="unfinished">Tension de conception</translation>
+        <translation>Tension de conception</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1025"/>
         <source>Device</source>
-        <translation type="unfinished">Appareil</translation>
+        <translation>Appareil</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1026"/>
         <source>Device Class</source>
-        <translation type="unfinished">Classe du périphérique</translation>
+        <translation>Classe du périphérique</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1027"/>
         <source>Device File</source>
-        <translation type="unfinished">Fichier du périphérique</translation>
+        <translation>Fichier du périphérique</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1028"/>
         <source>Device Files</source>
-        <translation type="unfinished">Fichiers du périphérique</translation>
+        <translation>Fichiers du périphérique</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1029"/>
         <source>Device Name</source>
-        <translation type="unfinished">Nom du périphérique</translation>
+        <translation>Nom du périphérique</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1030"/>
         <source>Device Number</source>
-        <translation type="unfinished">Numéro du périphérique</translation>
+        <translation>Numéro du périphérique</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1031"/>
         <source>DigitalOutput</source>
-        <translation type="unfinished">Sortie numérique</translation>
+        <translation>Sortie numérique</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1032"/>
         <source>Disable</source>
-        <translation type="unfinished">Désactiver</translation>
+        <translation>Désactiver</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1033"/>
         <source>Discoverable</source>
-        <translation type="unfinished">Visible</translation>
+        <translation>Visible</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1034"/>
         <source>Discovering</source>
-        <translation type="unfinished">Découvrir</translation>
+        <translation>Découvrir</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1035"/>
         <source>Display Input</source>
-        <translation type="unfinished">Entrée écran</translation>
+        <translation>Entrée écran</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1036"/>
         <source>Display Output</source>
-        <translation type="unfinished">Sortie écran</translation>
+        <translation>Sortie écran</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1037"/>
         <source>Display Ratio</source>
-        <translation type="unfinished">Ratio d&apos;affichage</translation>
+        <translation>Ratio d'affichage</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1038"/>
         <source>DP</source>
-        <translation type="unfinished">DP</translation>
+        <translation>DP</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1039"/>
         <source>Driver</source>
-        <translation type="unfinished">Pilote</translation>
+        <translation>Pilote</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1040"/>
         <source>Driver Activation Cmd</source>
-        <translation type="unfinished">Commande d&apos;activation du pilote</translation>
+        <translation>Commande d'activation du pilote</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1041"/>
         <source>Driver Modules</source>
-        <translation type="unfinished">Modules pilotes</translation>
+        <translation>Modules pilotes</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1042"/>
         <source>Driver Status</source>
-        <translation type="unfinished">Statut du pilote</translation>
+        <translation>Statut du pilote</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1043"/>
         <source>Driver Version</source>
-        <translation type="unfinished">Version du pilote</translation>
+        <translation>Version du pilote</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1044"/>
         <source>Duplex</source>
-        <translation type="unfinished">Duplex</translation>
+        <translation>Duplex</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1045"/>
         <source>DVI</source>
-        <translation type="unfinished">DVI</translation>
+        <translation>DVI</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1046"/>
         <source>eDP</source>
-        <translation type="unfinished">eDP</translation>
+        <translation>eDP</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1047"/>
         <source>EGL client APIs</source>
-        <translation type="unfinished">APIs pour les clients EGL</translation>
+        <translation>APIs pour les clients EGL</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1048"/>
         <source>EGL version</source>
-        <translation type="unfinished">Version EGL</translation>
+        <translation>Version EGL</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1049"/>
         <source>energy</source>
-        <translation type="unfinished">énergie</translation>
+        <translation>énergie</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1050"/>
         <source>energy-empty</source>
-        <translation type="unfinished">énergie vide</translation>
+        <translation>vide</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1051"/>
         <source>energy-full</source>
-        <translation type="unfinished">pleine énergie</translation>
+        <translation>chargé</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1052"/>
         <source>energy-full-design</source>
-        <translation type="unfinished">pleine énergie en conception</translation>
+        <translation>pleine énergie en conception</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1053"/>
         <source>energy-rate</source>
-        <translation type="unfinished">taux d&apos;énergie</translation>
+        <translation>taux d'énergie</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1054"/>
         <source>Error Correction Type</source>
-        <translation type="unfinished">Type de correction d&apos;erreur</translation>
+        <translation>Type de correction d'erreur</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1055"/>
         <source>Error Information Handle</source>
-        <translation type="unfinished">Traitement des informations d&apos;erreur</translation>
+        <translation>Traitement des informations d'erreur</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1056"/>
         <source>EV</source>
-        <translation type="unfinished">EV</translation>
+        <translation>EV</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1057"/>
         <source>Extensions</source>
-        <translation type="unfinished">Extensions</translation>
+        <translation>Extensions</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1058"/>
         <source>Family</source>
-        <translation type="unfinished">Famille</translation>
+        <translation>Famille</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1059"/>
         <source>Features</source>
-        <translation type="unfinished">Fonctionnalités</translation>
+        <translation>Fonctionnalités</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1060"/>
         <source>Firmware</source>
-        <translation type="unfinished">Firmware</translation>
+        <translation>Firmware</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1061"/>
         <source>Firmware Revision</source>
-        <translation type="unfinished">Révision du micrologiciel</translation>
+        <translation>Révision du micrologiciel</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1062"/>
         <source>Firmware Version</source>
-        <translation type="unfinished">Version du micrologiciel</translation>
+        <translation>Version du micrologiciel</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1063"/>
         <source>Flags</source>
-        <translation type="unfinished">Indicateurs</translation>
+        <translation>Indicateurs</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1064"/>
         <source>Form Factor</source>
-        <translation type="unfinished">Facteur de forme</translation>
+        <translation>Facteur de forme</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1065"/>
         <source>GDDR capacity</source>
-        <translation type="unfinished">Capacité GDDR</translation>
+        <translation>Capacité GDDR</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1066"/>
         <source>Geometry (Logical)</source>
-        <translation type="unfinished">Géométrie (Logique)</translation>
+        <translation>Géométrie (Logique)</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1067"/>
         <source>GLSL version</source>
-        <translation type="unfinished">Version de GLSL</translation>
+        <translation>Version de GLSL</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1068"/>
         <source>GL version</source>
-        <translation type="unfinished">Version de GL</translation>
+        <translation>Version de GL</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1069"/>
         <source>GPU type</source>
-        <translation type="unfinished">Type de GPU</translation>
+        <translation>Type de GPU</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1070"/>
         <source>GPU vendor</source>
-        <translation type="unfinished">Vendeur du GPU</translation>
+        <translation>Vendeur du GPU</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1071"/>
         <source>Graphics Memory</source>
-        <translation type="unfinished">Mémoire graphique</translation>
+        <translation>Mémoire graphique</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1072"/>
         <source>guid</source>
-        <translation type="unfinished">guid</translation>
+        <translation>guid</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1073"/>
         <source>Handlers</source>
-        <translation type="unfinished">Sous-routines</translation>
+        <translation>Sous-routines</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1074"/>
         <source>Hardware Class</source>
-        <translation type="unfinished">Classe de matériel</translation>
+        <translation>Classe de matériel</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1075"/>
         <source>has history</source>
-        <translation type="unfinished">a un historique</translation>
+        <translation>a un historique</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1076"/>
         <source>has statistics</source>
-        <translation type="unfinished">a des statistiques</translation>
+        <translation>a des statistiques</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1077"/>
         <source>HCI Version</source>
-        <translation type="unfinished">Version HCI</translation>
+        <translation>Version HCI</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1078"/>
         <source>HDMI</source>
-        <translation type="unfinished">HDMI</translation>
+        <translation>HDMI</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1079"/>
         <source>Height</source>
-        <translation type="unfinished">Hauteur</translation>
+        <translation>Hauteur</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1080"/>
         <source>icon-name</source>
-        <translation type="unfinished">nom d&apos;icône</translation>
+        <translation>nom d'icône</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1081"/>
         <source>Input/Output</source>
-        <translation type="unfinished">Entrée/Sortie</translation>
+        <translation>Entrée/Sortie</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1082"/>
         <source>Installable Languages</source>
-        <translation type="unfinished">Langues disponibles</translation>
+        <translation>Langues disponibles</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1083"/>
         <source>Interface</source>
-        <translation type="unfinished">Interface</translation>
+        <translation>Interface</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1084"/>
         <source>Interface Type</source>
-        <translation type="unfinished">Type d&apos;interface</translation>
+        <translation>Type d'interface</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1085"/>
         <source>ioport</source>
-        <translation type="unfinished">port es</translation>
+        <translation>port es</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1086"/>
         <source>IO Port</source>
-        <translation type="unfinished">Port E/S</translation>
+        <translation>Port E/S</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1087"/>
         <source>IP</source>
-        <translation type="unfinished">IP</translation>
+        <translation>IP</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1088"/>
         <source>IRQ</source>
-        <translation type="unfinished">IRQ</translation>
+        <translation>IRQ</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1089"/>
         <source>job-cancel-after</source>
-        <translation type="unfinished">arrêt de la tâche après</translation>
+        <translation>arrêt de la tâche après</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1090"/>
         <source>job-hold-until</source>
-        <translation type="unfinished">prend en charge la tâche jusqu&apos;à</translation>
+        <translation>prend en charge la tâche jusqu'à</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1091"/>
         <source>job-priority</source>
-        <translation type="unfinished">priorité de la tâche</translation>
+        <translation>priorité de la tâche</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1092"/>
         <source>KernelModeDriver</source>
-        <translation type="unfinished"></translation>
+        <translation>Pilote de noyau</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1093"/>
         <source>KEY</source>
-        <translation type="unfinished">CLÉ</translation>
+        <translation>CLÉ</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1094"/>
         <source>L1d Cache</source>
-        <translation type="unfinished">Cache L1d</translation>
+        <translation>Cache L1d</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1095"/>
         <source>L1i Cache</source>
-        <translation type="unfinished">Cache L1i</translation>
+        <translation>Cache L1i</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1096"/>
         <source>L2 Cache</source>
-        <translation type="unfinished">Cache L2</translation>
+        <translation>Cache L2</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1097"/>
         <source>L3 Cache</source>
-        <translation type="unfinished">Cache L3</translation>
+        <translation>Cache L3</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1098"/>
         <source>L4 Cache</source>
-        <translation type="unfinished">Cache L2 {4 ?}</translation>
+        <translation>Cache L4</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1099"/>
         <source>Language Description Format</source>
-        <translation type="unfinished">Format de description de la langue</translation>
+        <translation>Format de description de la langue</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1100"/>
         <source>latency</source>
-        <translation type="unfinished">latence</translation>
+        <translation>latence</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1101"/>
         <source>Latency</source>
-        <translation type="unfinished">Latence</translation>
+        <translation>Latence</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1102"/>
         <source>lid-is-closed</source>
-        <translation type="unfinished">la LID est fermée</translation>
+        <translation>la LID est fermée</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1103"/>
         <source>lid-is-present</source>
-        <translation type="unfinished">la LID est présente</translation>
+        <translation>la LID est présente</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1104"/>
         <source>Link</source>
-        <translation type="unfinished">Lien</translation>
+        <translation>Lien</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1105"/>
         <source>Link mode</source>
-        <translation type="unfinished">Mode de liage</translation>
+        <translation>Mode de liage</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1106"/>
         <source>Link policy</source>
-        <translation type="unfinished">Politique de liage</translation>
+        <translation>Politique de liage</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1107"/>
         <source>LMP Version</source>
-        <translation type="unfinished">Version LMP</translation>
+        <translation>Version LMP</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1108"/>
         <source>Location</source>
-        <translation type="unfinished">Emplacement</translation>
+        <translation>Emplacement</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1109"/>
         <source>Location In Chassis</source>
-        <translation type="unfinished">Emplacement dans le châssis</translation>
+        <translation>Emplacement dans le châssis</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1110"/>
         <source>Locator</source>
-        <translation type="unfinished">Localisateur</translation>
+        <translation>Localisateur</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1111"/>
         <source>Lock</source>
-        <translation type="unfinished">Verrouiller</translation>
+        <translation>Verrouiller</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1112"/>
         <source>logical name</source>
-        <translation type="unfinished">nom logique</translation>
+        <translation>nom logique</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1113"/>
         <source>Logical Name</source>
-        <translation type="unfinished">Nom logique</translation>
+        <translation>Nom logique</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1114"/>
         <source>logicalsectorsize</source>
-        <translation type="unfinished">taille du secteur logique</translation>
+        <translation>taille du secteur logique</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1115"/>
         <source>Logical Size</source>
-        <translation type="unfinished">Taille logique</translation>
+        <translation>Taille logique</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1116"/>
         <source>MAC Address</source>
-        <translation type="unfinished">Adresse MAC</translation>
+        <translation>Adresse MAC</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1117"/>
         <source>marker-change-time</source>
-        <translation type="unfinished">marqueur de changement de temps</translation>
+        <translation>marqueur de changement de temps</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1118"/>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1244"/>
         <source>Max Frequency</source>
-        <translation type="unfinished"></translation>
+        <translation>Fréquence maximale</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1119"/>
         <source>Maximum Capacity</source>
-        <translation type="unfinished">Capacité maximale</translation>
+        <translation>Capacité maximale</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1120"/>
         <source>Maximum Current</source>
-        <translation type="unfinished">Courant maximal</translation>
+        <translation>Courant maximal</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1121"/>
         <source>Maximum Power</source>
-        <translation type="unfinished">Charge maximum</translation>
+        <translation>Charge maximum</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1122"/>
         <source>Maximum Rate</source>
-        <translation type="unfinished">Taux maximal</translation>
+        <translation>Taux maximal</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1123"/>
         <source>Maximum Resolution</source>
-        <translation type="unfinished">Résolution maximale</translation>
+        <translation>Résolution maximale</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1124"/>
         <source>Maximum Voltage</source>
-        <translation type="unfinished">Tension maximale</translation>
+        <translation>Tension maximale</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1125"/>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1245"/>
         <source>Media Type</source>
-        <translation type="unfinished">Type de support</translation>
+        <translation>Type de support</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1126"/>
         <source>Memory</source>
-        <translation type="unfinished">Mémoire</translation>
+        <translation>Mémoire</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1127"/>
         <source>Memory Address</source>
-        <translation type="unfinished">Adresse mémoire</translation>
+        <translation>Adresse mémoire</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1128"/>
         <source>Memory Operating Mode Capability</source>
-        <translation type="unfinished">Capacité du mode d&apos;opération mémoire</translation>
+        <translation>Capacité du mode d'opération mémoire</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1129"/>
         <source>Memory Subsystem Controller Manufacturer ID</source>
-        <translation type="unfinished">ID du manufacturier du système de sous contrôle de la mémoire</translation>
+        <translation>ID du manufacturier du système de sous contrôle de la mémoire</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1130"/>
         <source>Memory Subsystem Controller Product ID</source>
-        <translation type="unfinished">ID de production du sous système de contrôle de la mémoire</translation>
+        <translation>ID de production du sous système de contrôle de la mémoire</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1131"/>
         <source>Memory Technology</source>
-        <translation type="unfinished">Technologie de la mémoire</translation>
+        <translation>Technologie de la mémoire</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1132"/>
         <source>Minimum Resolution</source>
-        <translation type="unfinished">Résolution minimale</translation>
+        <translation>Résolution minimale</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1133"/>
         <source>Minimum Voltage</source>
-        <translation type="unfinished">Tension minimale</translation>
+        <translation>Tension minimale</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1134"/>
         <source>Modalias</source>
-        <translation type="unfinished">Modalias</translation>
+        <translation>Modalias</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1136"/>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1137"/>
         <source>Module Alias</source>
-        <translation type="unfinished">Alias du module</translation>
+        <translation>Alias du module</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1138"/>
         <source>Module Manufacturer ID</source>
-        <translation type="unfinished">ID du manufacturier de module</translation>
+        <translation>ID du manufacturier de module</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1139"/>
         <source>Module Product ID</source>
-        <translation type="unfinished">ID de produit du module</translation>
+        <translation>ID de produit du module</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1140"/>
         <source>MSC</source>
-        <translation type="unfinished">MSC</translation>
+        <translation>MSC</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1141"/>
         <source>Multicast</source>
-        <translation type="unfinished">Multidiffusion</translation>
+        <translation>Multidiffusion</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1142"/>
@@ -970,439 +970,439 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1143"/>
         <source>native-path</source>
-        <translation type="unfinished">chemin natif</translation>
+        <translation>chemin natif</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1144"/>
         <source>Negotiation Rate</source>
-        <translation type="unfinished">Taux de négociation</translation>
+        <translation>Taux de négociation</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1145"/>
         <source>network</source>
-        <translation type="unfinished">réseau</translation>
+        <translation>réseau</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1146"/>
         <source>Non-Volatile Size</source>
-        <translation type="unfinished">Taille non volatile</translation>
+        <translation>Taille non volatile</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1147"/>
         <source>Number Of Devices</source>
-        <translation type="unfinished">Nombre de périphériques</translation>
+        <translation>Nombre de périphériques</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1148"/>
         <source>Number Of Power Cords</source>
-        <translation type="unfinished">Nombre de cordons d&apos;alimentation</translation>
+        <translation>Nombre de cordons d'alimentation</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1149"/>
         <source>number-up</source>
-        <translation type="unfinished">numéroter</translation>
+        <translation>numéroter</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1150"/>
         <source>OEM Information</source>
-        <translation type="unfinished">Informations OEM</translation>
+        <translation>Informations OEM</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1151"/>
         <source>on-battery</source>
-        <translation type="unfinished">sur batterie</translation>
+        <translation>sur batterie</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1152"/>
         <source>online</source>
-        <translation type="unfinished">en ligne</translation>
+        <translation>en ligne</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1153"/>
         <source>orientation-requested</source>
-        <translation type="unfinished">demande d&apos;orientation</translation>
+        <translation>demande d'orientation</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1154"/>
         <source>Packet type</source>
-        <translation type="unfinished">Type de paquet</translation>
+        <translation>Type de paquet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1155"/>
         <source>Pairable</source>
-        <translation type="unfinished">Jumelable</translation>
+        <translation>Jumelable</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1156"/>
         <source>Part Number</source>
-        <translation type="unfinished">Numéro de pièce</translation>
+        <translation>Numéro de pièce</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1157"/>
         <source>percentage</source>
-        <translation type="unfinished">pourcentage</translation>
+        <translation>pourcentage</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1158"/>
         <source>Phys</source>
-        <translation type="unfinished">Phys</translation>
+        <translation>Phys</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1159"/>
         <source>physical id</source>
-        <translation type="unfinished"></translation>
+        <translation>identifiant physique</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1160"/>
         <source>Physical ID</source>
-        <translation type="unfinished">ID physique</translation>
+        <translation>ID physique</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1161"/>
         <source>Physical Memory Array</source>
-        <translation type="unfinished">Tableau de mémoire physique</translation>
+        <translation>Tableau de mémoire physique</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1162"/>
         <source>Port</source>
-        <translation type="unfinished">Port</translation>
+        <translation>Port</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1163"/>
         <source>Powered</source>
-        <translation type="unfinished">Alimenté</translation>
+        <translation>Alimenté</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1164"/>
         <source>power supply</source>
-        <translation type="unfinished">Alimentation</translation>
+        <translation>Alimentation</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1165"/>
         <source>Power Supply State</source>
-        <translation type="unfinished">État de l&apos;alimentation électrique</translation>
+        <translation>État de l'alimentation électrique</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1166"/>
         <source>Primary Monitor</source>
-        <translation type="unfinished">Écran principal</translation>
+        <translation>Écran principal</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1167"/>
         <source>print-color-mode</source>
-        <translation type="unfinished">mode d&apos;impression en couleur</translation>
+        <translation>mode d'impression en couleur</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1168"/>
         <source>printer-is-accepting-jobs</source>
-        <translation type="unfinished">l&apos;imprimante accepte les impressions</translation>
+        <translation>l'imprimante accepte les impressions</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1169"/>
         <source>printer-is-shared</source>
-        <translation type="unfinished">l&apos;imprimante est partagée</translation>
+        <translation>l'imprimante est partagée</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1170"/>
         <source>printer-is-temporary</source>
-        <translation type="unfinished">l&apos;imprimante est temporaire</translation>
+        <translation>l'imprimante est temporaire</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1171"/>
         <source>printer-make-and-model</source>
-        <translation type="unfinished">marque et modèle de l&apos;imprimante</translation>
+        <translation>marque et modèle de l'imprimante</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1172"/>
         <source>printer-state-change-time</source>
-        <translation type="unfinished">Heure de changement d&apos;état de l&apos;imprimante</translation>
+        <translation>Heure de changement d'état de l'imprimante</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1173"/>
         <source>printer-state-reasons</source>
-        <translation type="unfinished">état de l&apos;imprimante</translation>
+        <translation>état de l'imprimante</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1174"/>
         <source>printer-type</source>
-        <translation type="unfinished">type d&apos;imprimante</translation>
+        <translation>type d'imprimante</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1175"/>
         <source>printer-uri-supported</source>
-        <translation type="unfinished">l&apos;imprimante supporte les URis</translation>
+        <translation>l'imprimante supporte les URis</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1176"/>
         <source>product</source>
-        <translation type="unfinished">produit</translation>
+        <translation>produit</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1177"/>
         <source>Product Date</source>
-        <translation type="unfinished"></translation>
+        <translation>Date du produit</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1178"/>
         <source>Product Name</source>
-        <translation type="unfinished">Nom du produit</translation>
+        <translation>Nom du produit</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1179"/>
         <source>PROP</source>
-        <translation type="unfinished">PROP</translation>
+        <translation>PROP</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1180"/>
         <source>Rank</source>
-        <translation type="unfinished">Rang</translation>
+        <translation>Rang</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1181"/>
         <source>rechargeable</source>
-        <translation type="unfinished">rechargeable</translation>
+        <translation>rechargeable</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1182"/>
         <source>Refresh Rate</source>
-        <translation type="unfinished"></translation>
+        <translation>Taux de rafraîchissement</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1183"/>
         <source>Release date</source>
-        <translation type="unfinished">Date de sortie</translation>
+        <translation>Date de sortie</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1184"/>
         <source>Release Date</source>
-        <translation type="unfinished">Date de sortie</translation>
+        <translation>Date de sortie</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1185"/>
         <source>Revision</source>
-        <translation type="unfinished"></translation>
+        <translation>Révision</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1186"/>
         <source>ROM Size</source>
-        <translation type="unfinished">Taille de la ROM</translation>
+        <translation>Taille de la ROM</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1187"/>
         <source>Rotation Rate</source>
-        <translation type="unfinished">Taux de rotation</translation>
+        <translation>Taux de rotation</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1188"/>
         <source>Runtime Size</source>
-        <translation type="unfinished">Taille d&apos;exécution</translation>
+        <translation>Taille d'exécution</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1189"/>
         <source>SBDS Chemistry</source>
-        <translation type="unfinished">SBDS Chemistry</translation>
+        <translation>Chimie SBDS</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1190"/>
         <source>SBDS Manufacture Date</source>
-        <translation type="unfinished">Date de fabrication SBDS</translation>
+        <translation>Date de fabrication SBDS</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1191"/>
         <source>SBDS Serial Number</source>
-        <translation type="unfinished">Numéro de série SBDS</translation>
+        <translation>Numéro de série SBDS</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1192"/>
         <source>SBDS Version</source>
-        <translation type="unfinished">Version SBDS</translation>
+        <translation>Version SBDS</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1193"/>
         <source>SCO MTU</source>
-        <translation type="unfinished">SCO MTU</translation>
+        <translation>SCO MTU</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1194"/>
         <source>sectorsize</source>
-        <translation type="unfinished">taille du secteur</translation>
+        <translation>taille du secteur</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1195"/>
         <source>Security Status</source>
-        <translation type="unfinished">État de sécurité</translation>
+        <translation>État de sécurité</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1196"/>
         <source>Serial ID</source>
-        <translation type="unfinished">ID de série</translation>
+        <translation>ID de série</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1197"/>
         <source>Serial Number</source>
-        <translation type="unfinished">Numéro de série</translation>
+        <translation>Numéro de série</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1198"/>
         <source>Service Classes</source>
-        <translation type="unfinished">Classes du service</translation>
+        <translation>Classes du service</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1199"/>
         <source>Set</source>
-        <translation type="unfinished">Définir</translation>
+        <translation>Définir</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1200"/>
         <source>Shared</source>
-        <translation type="unfinished">Partagé</translation>
+        <translation>Partagé</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1201"/>
         <source>sides</source>
-        <translation type="unfinished">côtés</translation>
+        <translation>côtés</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1202"/>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1247"/>
         <source>Size</source>
-        <translation type="unfinished">Taille</translation>
+        <translation>Taille</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1203"/>
         <source>SKU Number</source>
-        <translation type="unfinished">Numéro SKU</translation>
+        <translation>Numéro SKU</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1204"/>
         <source>Slot</source>
-        <translation type="unfinished">Emplacement</translation>
+        <translation>Emplacement</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1205"/>
         <source>SMBIOS Version</source>
-        <translation type="unfinished">Version SMBIOS</translation>
+        <translation>Version SMBIOS</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1206"/>
         <source>state</source>
-        <translation type="unfinished">état</translation>
+        <translation>état</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1207"/>
         <source>status</source>
-        <translation type="unfinished">statut</translation>
+        <translation>statut</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1208"/>
         <source>Status</source>
-        <translation type="unfinished">Statut</translation>
+        <translation>Statut</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1209"/>
         <source>Stepping</source>
-        <translation type="unfinished">Étape</translation>
+        <translation>Étape</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1210"/>
         <source>SubDevice</source>
-        <translation type="unfinished">Appareil secondaire</translation>
+        <translation>Appareil secondaire</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1211"/>
         <source>SubVendor</source>
-        <translation type="unfinished">Revendeur</translation>
+        <translation>Revendeur</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1212"/>
         <source>Subversion</source>
-        <translation type="unfinished">Sous version</translation>
+        <translation>Sous version</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1213"/>
         <source>Support Resolution</source>
-        <translation type="unfinished">Résolution de prise en charge</translation>
+        <translation>Résolution de prise en charge</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1214"/>
         <source>Sysfs</source>
-        <translation type="unfinished">Sysfs</translation>
+        <translation>Sysfs</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1215"/>
         <source>SysFS_Path</source>
-        <translation type="unfinished"></translation>
+        <translation>SysFS_Path</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1216"/>
         <source>System Information</source>
-        <translation type="unfinished">Informations système</translation>
+        <translation>Informations système</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1217"/>
         <source>technology</source>
-        <translation type="unfinished">technologie</translation>
+        <translation>technologie</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1218"/>
         <source>temperature</source>
-        <translation type="unfinished"></translation>
+        <translation>température</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1219"/>
         <source>Temperature</source>
-        <translation type="unfinished">Température</translation>
+        <translation>Température</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1220"/>
         <source>Thermal State</source>
-        <translation type="unfinished">État thermique</translation>
+        <translation>État thermique</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1221"/>
         <source>Threads</source>
-        <translation type="unfinished">Tâches</translation>
+        <translation>Tâches</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1222"/>
         <source>Total Width</source>
-        <translation type="unfinished">Largeur totale</translation>
+        <translation>Largeur totale</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1223"/>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1249"/>
         <source>Type</source>
-        <translation type="unfinished">Type</translation>
+        <translation>Type</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1224"/>
         <source>Type Detail</source>
-        <translation type="unfinished">Détails du type</translation>
+        <translation>Détails du type</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1225"/>
         <source>Unavailable</source>
-        <translation type="unfinished">Indisponible</translation>
+        <translation>Indisponible</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1226"/>
         <source>Uniq</source>
-        <translation type="unfinished">Uniq</translation>
+        <translation>Uniq</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1227"/>
         <source>updated</source>
-        <translation type="unfinished">mis à jour</translation>
+        <translation>mis à jour</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1228"/>
         <source>URI</source>
-        <translation type="unfinished">URI</translation>
+        <translation>URI</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1229"/>
         <source>UUID</source>
-        <translation type="unfinished">UUID</translation>
+        <translation>UUID</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1230"/>
@@ -1413,87 +1413,87 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1231"/>
         <source>Version</source>
-        <translation type="unfinished">Version</translation>
+        <translation>Version</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1232"/>
         <source>VGA</source>
-        <translation type="unfinished">VGA</translation>
+        <translation>VGA</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1233"/>
         <source>Virtualization</source>
-        <translation type="unfinished">Virtualisation</translation>
+        <translation>Virtualisation</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1234"/>
         <source>Volatile Size</source>
-        <translation type="unfinished">Taille volatile</translation>
+        <translation>Taille volatile</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1235"/>
         <source>voltage</source>
-        <translation type="unfinished">tension</translation>
+        <translation>tension</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1236"/>
         <source>Voltage</source>
-        <translation type="unfinished">Tension</translation>
+        <translation>Tension</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1237"/>
         <source>Wake-up Type</source>
-        <translation type="unfinished">Type de réveil</translation>
+        <translation>Type de réveil</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1238"/>
         <source>warning-level</source>
-        <translation type="unfinished">niveau d&apos;avertissement</translation>
+        <translation>niveau d'avertissement</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1239"/>
         <source>Width</source>
-        <translation type="unfinished"></translation>
+        <translation>Largeur</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1240"/>
         <source>battery</source>
-        <translation type="unfinished">Batterie</translation>
+        <translation>Batterie</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1241"/>
         <source>inch</source>
-        <translation type="unfinished">pouce</translation>
+        <translation>pouce</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1243"/>
         <source>Frequency</source>
-        <translation type="unfinished"></translation>
+        <translation>Fréquence</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1248"/>
         <source>Speed</source>
-        <translation type="unfinished">Vitesse</translation>
+        <translation>Vitesse</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1252"/>
         <source>Max Boost Clock</source>
-        <translation type="unfinished"></translation>
+        <translation>Horloge de boost maximale</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1253"/>
         <source>Unknown</source>
-        <translation type="unfinished">Inconnu</translation>
+        <translation>Inconnu</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1254"/>
         <source>SSD</source>
-        <translation type="unfinished">SSD</translation>
+        <translation>SSD</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1255"/>
         <source>HDD</source>
-        <translation type="unfinished">Disque dur</translation>
+        <translation>Disque dur</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1135"/>
@@ -1506,652 +1506,652 @@
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="11"/>
         <source>One</source>
-        <translation type="unfinished">Un</translation>
+        <translation>Un</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="12"/>
         <source>Two</source>
-        <translation type="unfinished">Deux</translation>
+        <translation>Deux</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="13"/>
         <source>Three</source>
-        <translation type="unfinished"></translation>
+        <translation>Trois</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="14"/>
         <source>Four</source>
-        <translation type="unfinished">Quatre</translation>
+        <translation>Quatre</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="15"/>
         <source>Five</source>
-        <translation type="unfinished"></translation>
+        <translation>Cinq</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="16"/>
         <source>Six</source>
-        <translation type="unfinished">Six</translation>
+        <translation>Six</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="17"/>
         <source>Seven</source>
-        <translation type="unfinished"></translation>
+        <translation>Sept</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="18"/>
         <source>Eight</source>
-        <translation type="unfinished">Huit</translation>
+        <translation>Huit</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="19"/>
         <source>Nine</source>
-        <translation type="unfinished"></translation>
+        <translation>Neuf</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="20"/>
         <source>Ten</source>
-        <translation type="unfinished">Dix</translation>
+        <translation>Dix</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="21"/>
         <source>Eleven</source>
-        <translation type="unfinished"></translation>
+        <translation>Onze</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="22"/>
         <source>Twelve</source>
-        <translation type="unfinished">Douze</translation>
+        <translation>Douze</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="23"/>
         <source>Thirteen</source>
-        <translation type="unfinished"></translation>
+        <translation>Treize</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="24"/>
         <source>Fourteen</source>
-        <translation type="unfinished">Quatorze</translation>
+        <translation>Quatorze</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="25"/>
         <source>Fifteen</source>
-        <translation type="unfinished"></translation>
+        <translation>Quinze</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="26"/>
         <source>Sixteen</source>
-        <translation type="unfinished">Seize</translation>
+        <translation>Seize</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="27"/>
         <source>Seventeen</source>
-        <translation type="unfinished"></translation>
+        <translation>Dix-sept</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="28"/>
         <source>Eighteen</source>
-        <translation type="unfinished">Dix-huit</translation>
+        <translation>Dix-huit</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="29"/>
         <source>Nineteen</source>
-        <translation type="unfinished"></translation>
+        <translation>Dix-neuf</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="30"/>
         <source>Twenty</source>
-        <translation type="unfinished">Vingt</translation>
+        <translation>Vingt</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="31"/>
         <source>Twenty-one</source>
-        <translation type="unfinished"></translation>
+        <translation>Vingt-et-un</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="32"/>
         <source>Twenty-two</source>
-        <translation type="unfinished">Vingt-deux</translation>
+        <translation>Vingt-deux</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="33"/>
         <source>Twenty-three</source>
-        <translation type="unfinished"></translation>
+        <translation>Vingt-trois</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="34"/>
         <source>Twenty-four</source>
-        <translation type="unfinished">Vingt-quatre</translation>
+        <translation>Vingt-quatre</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="35"/>
         <source>Twenty-five</source>
-        <translation type="unfinished"></translation>
+        <translation>Vingt cinq</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="36"/>
         <source>Twenty-six</source>
-        <translation type="unfinished">Vingt-six</translation>
+        <translation>Vingt-six</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="37"/>
         <source>Twenty-seven</source>
-        <translation type="unfinished"></translation>
+        <translation>Vingt-sept</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="38"/>
         <source>Twenty-eight</source>
-        <translation type="unfinished">Vingt-huit</translation>
+        <translation>Vingt-huit</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="39"/>
         <source>Twenty-nine</source>
-        <translation type="unfinished"></translation>
+        <translation>Vingt-neuf</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="40"/>
         <source>Thirty</source>
-        <translation type="unfinished">Trente</translation>
+        <translation>Trente</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="41"/>
         <source>Thirty-one</source>
-        <translation type="unfinished"></translation>
+        <translation>trente et un</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="42"/>
         <source>Thirty-two</source>
-        <translation type="unfinished">Trente-deux</translation>
+        <translation>Trente-deux</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="43"/>
         <source>Thirty-three</source>
-        <translation type="unfinished"></translation>
+        <translation>Trente-trois</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="44"/>
         <source>Thirty-four</source>
-        <translation type="unfinished">Trente-quatre</translation>
+        <translation>Trente-quatre</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="45"/>
         <source>Thirty-five</source>
-        <translation type="unfinished"></translation>
+        <translation>Trente-cinq</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="46"/>
         <source>Thirty-six</source>
-        <translation type="unfinished">Trente-six</translation>
+        <translation>Trente-six</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="47"/>
         <source>Thirty-seven</source>
-        <translation type="unfinished"></translation>
+        <translation>Trente-sept</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="48"/>
         <source>Thirty-eight</source>
-        <translation type="unfinished">Trente-huit</translation>
+        <translation>Trente-huit</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="49"/>
         <source>Thirty-nine</source>
-        <translation type="unfinished"></translation>
+        <translation>Trente-neuf</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="50"/>
         <source>Forty</source>
-        <translation type="unfinished">Quarante</translation>
+        <translation>Quarante</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="51"/>
         <source>Forty-one</source>
-        <translation type="unfinished"></translation>
+        <translation>Quarante et un</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="52"/>
         <source>Forty-two</source>
-        <translation type="unfinished">Quarante-deux</translation>
+        <translation>Quarante-deux</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="53"/>
         <source>Forty-three</source>
-        <translation type="unfinished"></translation>
+        <translation>Quarante-trois</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="54"/>
         <source>Forty-four</source>
-        <translation type="unfinished">Quarante-quatre</translation>
+        <translation>Quarante-quatre</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="55"/>
         <source>Forty-five</source>
-        <translation type="unfinished"></translation>
+        <translation>Quarante-cinq</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="56"/>
         <source>Forty-six</source>
-        <translation type="unfinished">Quarante-six</translation>
+        <translation>Quarante-six</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="57"/>
         <source>Forty-seven</source>
-        <translation type="unfinished"></translation>
+        <translation>Quarante-sept</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="58"/>
         <source>Forty-eight</source>
-        <translation type="unfinished">Quarante-huit</translation>
+        <translation>Quarante-huit</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="59"/>
         <source>Forty-nine</source>
-        <translation type="unfinished"></translation>
+        <translation>Quarante-neuf</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="60"/>
         <source>Fifty</source>
-        <translation type="unfinished">Cinquante</translation>
+        <translation>Cinquante</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="61"/>
         <source>Fifty-one</source>
-        <translation type="unfinished"></translation>
+        <translation>Cinquante et un</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="62"/>
         <source>Fifty-two</source>
-        <translation type="unfinished">Cinquante-deux</translation>
+        <translation>Cinquante-deux</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="63"/>
         <source>Fifty-three</source>
-        <translation type="unfinished"></translation>
+        <translation>Cinquante-trois</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="64"/>
         <source>Fifty-four</source>
-        <translation type="unfinished">Cinquante-quatre</translation>
+        <translation>Cinquante-quatre</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="65"/>
         <source>Fifty-five</source>
-        <translation type="unfinished"></translation>
+        <translation>Cinquante-cinq</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="66"/>
         <source>Fifty-six</source>
-        <translation type="unfinished">Cinquante-six</translation>
+        <translation>Cinquante-six</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="67"/>
         <source>Fifty-seven</source>
-        <translation type="unfinished"></translation>
+        <translation>Cinquante-sept</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="68"/>
         <source>Fifty-eight</source>
-        <translation type="unfinished">Cinquante-huit</translation>
+        <translation>Cinquante-huit</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="69"/>
         <source>Fifty-nine</source>
-        <translation type="unfinished"></translation>
+        <translation>Cinquante-neuf</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="70"/>
         <source>Sixty</source>
-        <translation type="unfinished">Soixante</translation>
+        <translation>Soixante</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="71"/>
         <source>Sixty-one</source>
-        <translation type="unfinished"></translation>
+        <translation>soixante et un</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="72"/>
         <source>Sixty-two</source>
-        <translation type="unfinished">Soixante-deux</translation>
+        <translation>Soixante-deux</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="73"/>
         <source>Sixty-three</source>
-        <translation type="unfinished"></translation>
+        <translation>soixante-trois</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="74"/>
         <source>Sixty-four</source>
-        <translation type="unfinished">Soixante-quatre</translation>
+        <translation>Soixante-quatre</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="75"/>
         <source>Sixty-five</source>
-        <translation type="unfinished"></translation>
+        <translation>Soixante-cinq</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="76"/>
         <source>Sixty-six</source>
-        <translation type="unfinished">Soixante-six</translation>
+        <translation>Soixante-six</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="77"/>
         <source>Sixty-seven</source>
-        <translation type="unfinished"></translation>
+        <translation>soixante-sept</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="78"/>
         <source>Sixty-eight</source>
-        <translation type="unfinished">Soixante-huit</translation>
+        <translation>Soixante-huit</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="79"/>
         <source>Sixty-nine</source>
-        <translation type="unfinished"></translation>
+        <translation>soixante-neuf</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="80"/>
         <source>Seventy</source>
-        <translation type="unfinished">Soixante-dix</translation>
+        <translation>Soixante-dix</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="81"/>
         <source>Seventy-one</source>
-        <translation type="unfinished"></translation>
+        <translation>soixante et onze</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="82"/>
         <source>Seventy-two</source>
-        <translation type="unfinished">Soixante-douze</translation>
+        <translation>Soixante-douze</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="83"/>
         <source>Seventy-three</source>
-        <translation type="unfinished"></translation>
+        <translation>soixante-treize</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="84"/>
         <source>Seventy-four</source>
-        <translation type="unfinished">Soixante-quatorze</translation>
+        <translation>Soixante-quatorze</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="85"/>
         <source>Seventy-five</source>
-        <translation type="unfinished"></translation>
+        <translation>soixante-quinze</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="86"/>
         <source>Seventy-six</source>
-        <translation type="unfinished">Soixante-seize</translation>
+        <translation>Soixante-seize</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="87"/>
         <source>Seventy-seven</source>
-        <translation type="unfinished"></translation>
+        <translation>soixante-dix-sept</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="88"/>
         <source>Seventy-eight</source>
-        <translation type="unfinished">Soixante-dix-huit</translation>
+        <translation>Soixante-dix-huit</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="89"/>
         <source>Seventy-nine</source>
-        <translation type="unfinished"></translation>
+        <translation>soixante-dix-neuf</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="90"/>
         <source>Eighty</source>
-        <translation type="unfinished">Quatre-vingts</translation>
+        <translation>Quatre-vingts</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="91"/>
         <source>Eighty-one</source>
-        <translation type="unfinished"></translation>
+        <translation>Quatre-vingt-un</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="92"/>
         <source>Eighty-two</source>
-        <translation type="unfinished">Quatre-vingt-deux</translation>
+        <translation>Quatre-vingt-deux</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="93"/>
         <source>Eighty-three</source>
-        <translation type="unfinished"></translation>
+        <translation>Quatre-vingt-trois</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="94"/>
         <source>Eighty-four</source>
-        <translation type="unfinished">Quatre-vingt-quatre</translation>
+        <translation>Quatre-vingt-quatre</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="95"/>
         <source>Eighty-five</source>
-        <translation type="unfinished"></translation>
+        <translation>Quatre-vingt-cinq</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="96"/>
         <source>Eighty-six</source>
-        <translation type="unfinished">Quatre-vingt-six</translation>
+        <translation>Quatre-vingt-six</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="97"/>
         <source>Eighty-seven</source>
-        <translation type="unfinished"></translation>
+        <translation>Quatre-vingt-sept</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="98"/>
         <source>Eighty-eight</source>
-        <translation type="unfinished">Quatre-vingt-huit</translation>
+        <translation>Quatre-vingt-huit</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="99"/>
         <source>Eighty-nine</source>
-        <translation type="unfinished"></translation>
+        <translation>Quatre-vingt-neuf</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="100"/>
         <source>Ninety</source>
-        <translation type="unfinished">Quatre-vingt-dix</translation>
+        <translation>Quatre-vingt-dix</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="101"/>
         <source>Ninety-one</source>
-        <translation type="unfinished"></translation>
+        <translation>quatre-vingt-onze</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="102"/>
         <source>Ninety-two</source>
-        <translation type="unfinished">Quatre-vingt-douze</translation>
+        <translation>Quatre-vingt-douze</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="103"/>
         <source>Ninety-three</source>
-        <translation type="unfinished"></translation>
+        <translation>Quatre-vingt-treize</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="104"/>
         <source>Ninety-four</source>
-        <translation type="unfinished">Quatre-vingt-quatorze</translation>
+        <translation>Quatre-vingt-quatorze</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="105"/>
         <source>Ninety-five</source>
-        <translation type="unfinished"></translation>
+        <translation>Quatre-vingt-quinze</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="106"/>
         <source>Ninety-six</source>
-        <translation type="unfinished">Quatre-vingt-seize</translation>
+        <translation>Quatre-vingt-seize</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="107"/>
         <source>Ninety-seven</source>
-        <translation type="unfinished"></translation>
+        <translation>Quatre-vingt-dix-sept</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="108"/>
         <source>Ninety-eight</source>
-        <translation type="unfinished">Quatre-vingt-dix-huit</translation>
+        <translation>Quatre-vingt-dix-huit</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="109"/>
         <source>Ninety-nine</source>
-        <translation type="unfinished"></translation>
+        <translation>Quatre-vingt-dix-neuf</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="110"/>
         <source>One hundred</source>
-        <translation type="unfinished">Cent</translation>
+        <translation>Cent</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="111"/>
         <source>One hundred and one</source>
-        <translation type="unfinished"></translation>
+        <translation>Cent un</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="112"/>
         <source>One hundred and Two</source>
-        <translation type="unfinished">Cent deux</translation>
+        <translation>Cent deux</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="113"/>
         <source>One hundred and three</source>
-        <translation type="unfinished"></translation>
+        <translation>Cent trois</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="114"/>
         <source>One hundred and four</source>
-        <translation type="unfinished">Cent quatre</translation>
+        <translation>Cent quatre</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="115"/>
         <source>One hundred and five</source>
-        <translation type="unfinished"></translation>
+        <translation>Cent cinq</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="116"/>
         <source>One hundred and Six</source>
-        <translation type="unfinished">Cent six</translation>
+        <translation>Cent six</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="117"/>
         <source>One hundred and seven</source>
-        <translation type="unfinished"></translation>
+        <translation>Cent sept</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="118"/>
         <source>One hundred and Eight</source>
-        <translation type="unfinished">Cent huit</translation>
+        <translation>Cent huit</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="119"/>
         <source>One hundred and nine</source>
-        <translation type="unfinished"></translation>
+        <translation>Cent neuf</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="120"/>
         <source>One hundred and Ten</source>
-        <translation type="unfinished">Cent dix</translation>
+        <translation>Cent dix</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="121"/>
         <source>One hundred and eleven</source>
-        <translation type="unfinished"></translation>
+        <translation>Cent onze</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="122"/>
         <source>One hundred and Twelve</source>
-        <translation type="unfinished">Cent douze</translation>
+        <translation>Cent douze</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="123"/>
         <source>One hundred and thirteen</source>
-        <translation type="unfinished"></translation>
+        <translation>Cent treize</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="124"/>
         <source>One hundred and Fourteen</source>
-        <translation type="unfinished">Cent quatorze</translation>
+        <translation>Cent quatorze</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="125"/>
         <source>One hundred and fifteen</source>
-        <translation type="unfinished"></translation>
+        <translation>Cent quinze</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="126"/>
         <source>One hundred and Sixteen</source>
-        <translation type="unfinished">Cent seize</translation>
+        <translation>Cent seize</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="127"/>
         <source>One hundred and seventeen</source>
-        <translation type="unfinished"></translation>
+        <translation>Cent dix-sept</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="128"/>
         <source>One hundred and Eighteen</source>
-        <translation type="unfinished">Cent dix-huit</translation>
+        <translation>Cent dix-huit</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="129"/>
         <source>One hundred and nineteen</source>
-        <translation type="unfinished"></translation>
+        <translation>Cent dix-neuf</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="130"/>
         <source>One hundred and Twenty</source>
-        <translation type="unfinished">Cent vingt</translation>
+        <translation>Cent vingt</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="131"/>
         <source>One hundred and twenty-one</source>
-        <translation type="unfinished"></translation>
+        <translation>Cent vingt et un</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="132"/>
         <source>One hundred and Twenty-two</source>
-        <translation type="unfinished">Cent vingt-deux</translation>
+        <translation>Cent vingt-deux</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="133"/>
         <source>One hundred and twenty-three</source>
-        <translation type="unfinished"></translation>
+        <translation>Cent vingt-trois</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="134"/>
         <source>One hundred and Twenty-four</source>
-        <translation type="unfinished">Cent vingt-quatre</translation>
+        <translation>Cent vingt-quatre</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="135"/>
         <source>One hundred and twenty-five</source>
-        <translation type="unfinished"></translation>
+        <translation>Cent vingt-cinq</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="136"/>
         <source>One hundred and Twenty-six</source>
-        <translation type="unfinished">Cent vingt-six</translation>
+        <translation>Cent vingt-six</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="137"/>
         <source>One hundred and twenty-seven</source>
-        <translation type="unfinished"></translation>
+        <translation>Cent vingt-sept</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="138"/>
         <source>One hundred and Twenty-eight</source>
-        <translation type="unfinished">Cent vingt-huit</translation>
+        <translation>Cent vingt-huit</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="139"/>
         <source>One hundred and Ninety-two</source>
-        <translation type="unfinished">Cent quatre-vingt-douze</translation>
+        <translation>Cent quatre-vingt-douze</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="140"/>
         <source>Two hundred and fifty-six</source>
-        <translation type="unfinished">Deux cent cinquante-six</translation>
+        <translation>Deux cent cinquante-six</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="296"/>
@@ -2170,47 +2170,47 @@
     <message>
         <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1492"/>
         <source>Model Name</source>
-        <translation type="unfinished"></translation>
+        <translation>Nom du modèle</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1496"/>
         <source>Vendor ID</source>
-        <translation type="unfinished"></translation>
+        <translation>Identifiant du fournisseur</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1500"/>
         <source>Architecture</source>
-        <translation type="unfinished">Architecture</translation>
+        <translation>Architecture</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1504"/>
         <source>CPU(s)</source>
-        <translation type="unfinished"></translation>
+        <translation>Processeurs</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1506"/>
         <source>Thread(s)</source>
-        <translation type="unfinished"></translation>
+        <translation>Sujet(s)</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1515"/>
         <source>L1d cache</source>
-        <translation type="unfinished"></translation>
+        <translation>Cache L1d</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1525"/>
         <source>L1i cache</source>
-        <translation type="unfinished"></translation>
+        <translation>Cache L1i</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1535"/>
         <source>L2 cache</source>
-        <translation type="unfinished"></translation>
+        <translation>Cache L2</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1545"/>
         <source>L3 cache</source>
-        <translation type="unfinished"></translation>
+        <translation>Cache L3</translation>
     </message>
 </context>
 <context>
@@ -2360,7 +2360,7 @@
         <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="644"/>
         <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="647"/>
         <source>%1@%2Hz</source>
-        <translation type="unfinished"></translation>
+        <translation>%1@%2Hz</translation>
     </message>
 </context>
 <context>
@@ -2561,39 +2561,39 @@
         <location filename="../src/Page/PageDriverBackupInfo.cpp" line="92"/>
         <location filename="../src/Page/PageDriverBackupInfo.cpp" line="104"/>
         <source>Name</source>
-        <translation type="unfinished">Nom</translation>
+        <translation>Nom</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverBackupInfo.cpp" line="93"/>
         <location filename="../src/Page/PageDriverBackupInfo.cpp" line="104"/>
         <source>Current Version</source>
-        <translation type="unfinished">Version actuelle</translation>
+        <translation>Version actuelle</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverBackupInfo.cpp" line="93"/>
         <location filename="../src/Page/PageDriverBackupInfo.cpp" line="104"/>
         <source>Driver Platform Version</source>
-        <translation type="unfinished"></translation>
+        <translation>Version de la plateforme du pilote</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverBackupInfo.cpp" line="94"/>
         <source>Status</source>
-        <translation type="unfinished">Statut</translation>
+        <translation>Statut</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverBackupInfo.cpp" line="94"/>
         <source>Action</source>
-        <translation type="unfinished">Action</translation>
+        <translation>Action</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverBackupInfo.cpp" line="179"/>
         <source>Backupable Drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>Pilotes que vous pouvez sauvegarder</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverBackupInfo.cpp" line="180"/>
         <source>Backed up Drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>Pilotes sauvegardés</translation>
     </message>
 </context>
 <context>
@@ -2741,55 +2741,55 @@
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="126"/>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="139"/>
         <source>Device Name</source>
-        <translation type="unfinished">Nom du périphérique</translation>
+        <translation>Nom du périphérique</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="114"/>
         <source>Version Available</source>
-        <translation type="unfinished">Version disponible</translation>
+        <translation>Version disponible</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="115"/>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="128"/>
         <source>Size</source>
-        <translation type="unfinished">Taille</translation>
+        <translation>Taille</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="116"/>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="129"/>
         <source>Status</source>
-        <translation type="unfinished">Statut</translation>
+        <translation>Statut</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="117"/>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="130"/>
         <source>Action</source>
-        <translation type="unfinished">Action</translation>
+        <translation>Action</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="127"/>
         <source>New Version</source>
-        <translation type="unfinished">Nouvelle version</translation>
+        <translation>Nouvelle version</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="139"/>
         <source>Current Version</source>
-        <translation type="unfinished">Version actuelle</translation>
+        <translation>Version actuelle</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="223"/>
         <source>Missing drivers (%1)</source>
-        <translation type="unfinished">Pilotes manquants (%1)</translation>
+        <translation>Pilotes manquants (%1)</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="224"/>
         <source>Outdated drivers (%1)</source>
-        <translation type="unfinished">Pilotes obsolètes (%1)</translation>
+        <translation>Pilotes obsolètes (%1)</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="225"/>
         <source>Up-to-date drivers (%1)</source>
-        <translation type="unfinished">Pilotes à jour (%1)</translation>
+        <translation>Pilotes à jour (%1)</translation>
     </message>
 </context>
 <context>
@@ -2799,7 +2799,7 @@
         <location filename="../src/Page/PageDriverManager.cpp" line="111"/>
         <location filename="../src/Page/PageDriverManager.cpp" line="483"/>
         <source>Driver Install</source>
-        <translation type="unfinished"></translation>
+        <translation>Installation de pilotes</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverManager.cpp" line="95"/>
@@ -2807,23 +2807,23 @@
         <location filename="../src/Page/PageDriverManager.cpp" line="112"/>
         <location filename="../src/Page/PageDriverManager.cpp" line="485"/>
         <source>Driver Backup</source>
-        <translation type="unfinished"></translation>
+        <translation>Sauvegarde de pilotes</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverManager.cpp" line="113"/>
         <location filename="../src/Page/PageDriverManager.cpp" line="487"/>
         <source>Driver Restore</source>
-        <translation type="unfinished"></translation>
+        <translation>Restauration de pilotes</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverManager.cpp" line="629"/>
         <source>OK</source>
-        <translation type="unfinished">OK</translation>
+        <translation>OK</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverManager.cpp" line="630"/>
         <source>Feedback</source>
-        <translation type="unfinished"></translation>
+        <translation>Commentaire en retour</translation>
     </message>
 </context>
 <context>
@@ -2831,37 +2831,37 @@
     <message>
         <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="93"/>
         <source>You do not have any drivers to restore, please backup first</source>
-        <translation type="unfinished"></translation>
+        <translation>Vous n'avez pas de pilote à restaurer, veuillez faire une sauvegarde au préalable</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="96"/>
         <source>Go to Backup Driver</source>
-        <translation type="unfinished"></translation>
+        <translation>Aller à la sauvegarde de pilote</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="122"/>
         <source>Name</source>
-        <translation type="unfinished">Nom</translation>
+        <translation>Nom</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="123"/>
         <source>Current Version</source>
-        <translation type="unfinished">Version actuelle</translation>
+        <translation>Version actuelle</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="124"/>
         <source>Backup Version</source>
-        <translation type="unfinished"></translation>
+        <translation>Sauvegarder la version</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="125"/>
         <source>Action</source>
-        <translation type="unfinished">Action</translation>
+        <translation>Action</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="167"/>
         <source>Restorable Drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>Pilotes pouvant être restaurés</translation>
     </message>
 </context>
 <context>
@@ -2884,17 +2884,17 @@
     <message>
         <location filename="../src/Page/PageListView.cpp" line="111"/>
         <source>Driver Install</source>
-        <translation type="unfinished"></translation>
+        <translation>Installation de pilotes</translation>
     </message>
     <message>
         <location filename="../src/Page/PageListView.cpp" line="111"/>
         <source>Driver Backup</source>
-        <translation type="unfinished"></translation>
+        <translation>Sauvegarde de pilotes</translation>
     </message>
     <message>
         <location filename="../src/Page/PageListView.cpp" line="111"/>
         <source>Driver Restore</source>
-        <translation type="unfinished"></translation>
+        <translation>Restauration de pilotes</translation>
     </message>
 </context>
 <context>
@@ -2904,21 +2904,21 @@
         <location filename="../src/Page/PageMultiInfo.cpp" line="169"/>
         <location filename="../src/Page/PageMultiInfo.cpp" line="177"/>
         <source>Storage</source>
-        <translation type="unfinished">Stockage</translation>
+        <translation>Stockage</translation>
     </message>
     <message>
         <location filename="../src/Page/PageMultiInfo.cpp" line="130"/>
         <location filename="../src/Page/PageMultiInfo.cpp" line="169"/>
         <location filename="../src/Page/PageMultiInfo.cpp" line="177"/>
         <source>Memory</source>
-        <translation type="unfinished">Mémoire</translation>
+        <translation>Mémoire</translation>
     </message>
     <message>
         <location filename="../src/Page/PageMultiInfo.cpp" line="130"/>
         <location filename="../src/Page/PageMultiInfo.cpp" line="169"/>
         <location filename="../src/Page/PageMultiInfo.cpp" line="177"/>
         <source>Monitor</source>
-        <translation type="unfinished">Écran</translation>
+        <translation>Écran</translation>
     </message>
     <message>
         <location filename="../src/Page/PageMultiInfo.cpp" line="211"/>
@@ -3108,18 +3108,18 @@
     <message>
         <location filename="../src/Page/PageDriverManager.cpp" line="627"/>
         <source>Driver restore failed!</source>
-        <translation type="unfinished"></translation>
+        <translation>La restauration du pilote a échoué</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverManager.cpp" line="623"/>
         <location filename="../src/Widget/BtnLabel.cpp" line="35"/>
         <source>Please try again or give us feedback</source>
-        <translation type="unfinished"></translation>
+        <translation>Essayez à nouveau ou envoyez un commentaire</translation>
     </message>
     <message>
         <location filename="../src/Widget/BtnLabel.cpp" line="41"/>
         <source>Driver backup failed!</source>
-        <translation type="unfinished"></translation>
+        <translation>Sauvegarde de pilote échouée</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1563"/>
@@ -3363,7 +3363,7 @@
     <message>
         <location filename="../src/main.cpp" line="178"/>
         <source>View</source>
-        <translation type="unfinished"></translation>
+        <translation>Vue</translation>
     </message>
     <message>
         <location filename="../src/Widget/GetDriverPathWidget.cpp" line="14"/>
@@ -3434,68 +3434,68 @@
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="460"/>
         <source>All drivers have been backed up</source>
-        <translation type="unfinished"></translation>
+        <translation>Tous les pilotes ont été sauvegardés</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="462"/>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="504"/>
         <source>A total of %1 drivers, of which %2 have been backed up</source>
-        <translation type="unfinished"></translation>
+        <translation>Un total de %1 pilotes sur %2 ont été sauvegardés</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="500"/>
         <source>You have %1 drivers that can be backed up, it is recommended to do so immediately</source>
-        <translation type="unfinished"></translation>
+        <translation>Vous avez %1 pilotes pouvant être sauvegardés, il est recommandé de le faire immédiatement</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="503"/>
         <source>You have %1 drivers that can be backed up</source>
-        <translation type="unfinished"></translation>
+        <translation>Vous avez %1 pilotes pouvant êtres sauvegardés</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="548"/>
         <source>Backing up the %1 driver, a total of %2 drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>Sauvegarde de %1 pilotes sur un total de %2 pilotes</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="549"/>
         <source>Backing up: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Sauvegarde: %1</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="587"/>
         <source>%1 drivers backed up, %2 drivers failed</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 pilotes sauvegardés, %2 pilotes échoués</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="589"/>
         <source>Failed to backup drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>Sauvegarde de pilotes échouée</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="591"/>
         <source>%1 drivers backed up</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 pilotes sauvegardés</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="630"/>
         <source>You have %1 drivers that can be restored</source>
-        <translation type="unfinished"></translation>
+        <translation>Vous avez %1 pilotes pouvant être restaurés</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="631"/>
         <source>Please select a driver to restore</source>
-        <translation type="unfinished"></translation>
+        <translation>Veuillez sélectionner un pilote à restaurer</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="661"/>
         <source>Driver is restoring...</source>
-        <translation type="unfinished"></translation>
+        <translation>Pilote en cours de restauration...</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="662"/>
         <source>Restoring: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Restauration: %1</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="805"/>
@@ -3510,12 +3510,12 @@
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="814"/>
         <source>View backup path</source>
-        <translation type="unfinished"></translation>
+        <translation>Voir le chemin de la sauvegarde</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="827"/>
         <source>Backup All</source>
-        <translation type="unfinished"></translation>
+        <translation>Sauvegarder tout</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="809"/>
@@ -3606,12 +3606,12 @@
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="709"/>
         <source>You are backing up drivers, which will be interrupted if you exit.</source>
-        <translation type="unfinished"></translation>
+        <translation>Sauvegarde de pilotes, cela sera interrompu si vous quittez</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="722"/>
         <source>You are restoring drivers, which will be interrupted if you exit.</source>
-        <translation type="unfinished"></translation>
+        <translation>Restauration de pilotes, cela sera interrompu si vous quittez</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="58"/>
@@ -3682,27 +3682,27 @@
     <message>
         <location filename="../src/Tool/commontools.cpp" line="95"/>
         <source>Not backed up</source>
-        <translation type="unfinished"></translation>
+        <translation>Non sauvegardé</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="96"/>
         <source>Backing up</source>
-        <translation type="unfinished"></translation>
+        <translation>Sauvegardé</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="97"/>
         <source>Backup failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Sauvegarde échouée</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="98"/>
         <source>Backup successful</source>
-        <translation type="unfinished"></translation>
+        <translation>Sauvegarde effectuée avec succès</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="99"/>
         <source>Restoring</source>
-        <translation type="unfinished"></translation>
+        <translation>En cours de restauration</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="103"/>
@@ -3732,12 +3732,12 @@
     <message>
         <location filename="../src/Widget/driveritem.cpp" line="240"/>
         <source>Backup</source>
-        <translation type="unfinished"></translation>
+        <translation>Sauvegarde</translation>
     </message>
     <message>
         <location filename="../src/Widget/driveritem.cpp" line="245"/>
         <source>Restore</source>
-        <translation type="unfinished"></translation>
+        <translation>Restauration</translation>
     </message>
     <message>
         <location filename="../src/Widget/driveritem.cpp" line="231"/>
