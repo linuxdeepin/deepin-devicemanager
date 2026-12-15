@@ -6,18 +6,18 @@
     <message>
         <location filename="../src/Widget/BtnLabel.cpp" line="43"/>
         <source>OK</source>
-        <translation type="unfinished"></translation>
+        <translation>OK</translation>
     </message>
     <message>
         <location filename="../src/Widget/BtnLabel.cpp" line="44"/>
         <source>Feedback</source>
-        <translation type="unfinished"></translation>
+        <translation>Feedback</translation>
     </message>
     <message>
         <location filename="../src/Widget/BtnLabel.cpp" line="56"/>
         <source>OK</source>
         <comment>button</comment>
-        <translation type="unfinished"></translation>
+        <translation>OK</translation>
     </message>
 </context>
 <context>
@@ -33,17 +33,17 @@
     <message>
         <location filename="../src/Tool/commontools.cpp" line="107"/>
         <source>EC_NOTIFY_NETWORK</source>
-        <translation type="unfinished"></translation>
+        <translation>Notificare rețea</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="108"/>
         <source>EC_REINSTALL</source>
-        <translation type="unfinished"></translation>
+        <translation>Reinstalare</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="109"/>
         <source>EC_6</source>
-        <translation type="unfinished"></translation>
+        <translation>EC_6</translation>
     </message>
 </context>
 <context>
@@ -86,7 +86,7 @@
     <message>
         <location filename="../src/Widget/DetailViewDelegate.cpp" line="232"/>
         <source>Unavailable</source>
-        <translation type="unfinished"></translation>
+        <translation>Neprezentabil</translation>
     </message>
 </context>
 <context>
@@ -94,872 +94,872 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="967"/>
         <source>Core(s)</source>
-        <translation type="unfinished">Nucleu(e)</translation>
+        <translation>Nucleu(e)</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="968"/>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1251"/>
         <source>Processor</source>
-        <translation type="unfinished">Procesor</translation>
+        <translation>Procesor</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="969"/>
         <source>ACL MTU</source>
-        <translation type="unfinished">ACL MTU</translation>
+        <translation>ACL MTU</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="970"/>
         <source>Address</source>
-        <translation type="unfinished">Adresă</translation>
+        <translation>Adresă</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="971"/>
         <source>Alias</source>
-        <translation type="unfinished"></translation>
+        <translation>Alias</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="972"/>
         <source>ansiversion</source>
-        <translation type="unfinished">VersiuneAnsi</translation>
+        <translation>VersiuneAnsi</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="973"/>
         <source>Application</source>
-        <translation type="unfinished">Aplicație</translation>
+        <translation>Aplicație</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="974"/>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1242"/>
         <source>Architecture</source>
-        <translation type="unfinished">Arhitectură</translation>
+        <translation>Arhitectură</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="975"/>
         <source>Array Handle</source>
-        <translation type="unfinished">Manipulare Matrice</translation>
+        <translation>Manipulare Matrice</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="976"/>
         <source>Asset Tag</source>
-        <translation type="unfinished">Etichetă Bun</translation>
+        <translation>Etichetă Bun</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="977"/>
         <source>Auto Negotiation</source>
-        <translation type="unfinished">Auto Negociere</translation>
+        <translation>Auto Negociere</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="978"/>
         <source>Bank Locator</source>
-        <translation type="unfinished">Locație Banc</translation>
+        <translation>Locație Banc</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="979"/>
         <source>Base Board Information</source>
-        <translation type="unfinished">Informații Placă de Bază</translation>
+        <translation>Informații Placă de Bază</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="980"/>
         <source>BD Address</source>
-        <translation type="unfinished">Adresă BD</translation>
+        <translation>Adresă BD</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="981"/>
         <source>BIOS Information</source>
-        <translation type="unfinished">Informații BIOS</translation>
+        <translation>Informații BIOS</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="982"/>
         <source>BIOS Revision</source>
-        <translation type="unfinished">Revizie BIOS</translation>
+        <translation>Revizie BIOS</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="983"/>
         <source>BIOS ROMSIZE</source>
-        <translation type="unfinished">MĂRIMEROM BIOS</translation>
+        <translation>MĂRIMEROM BIOS</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="984"/>
         <source>Board name</source>
-        <translation type="unfinished">Nume Placa</translation>
+        <translation>Nume Placa</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="985"/>
         <source>BogoMIPS</source>
-        <translation type="unfinished">BogoMIPS</translation>
+        <translation>BogoMIPS</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="986"/>
         <source>Boot-up State</source>
-        <translation type="unfinished">Starea de pornire</translation>
+        <translation>Starea de pornire</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="987"/>
         <source>Broadcast</source>
-        <translation type="unfinished">Difuzare</translation>
+        <translation>Difuzare</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="988"/>
         <source>Bus</source>
-        <translation type="unfinished">Bus</translation>
+        <translation>Bus</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="989"/>
         <source>bus info</source>
-        <translation type="unfinished">Info Bus</translation>
+        <translation>Info Bus</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="990"/>
         <source>Bus Info</source>
-        <translation type="unfinished">Info Bus</translation>
+        <translation>Info Bus</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="991"/>
         <source>Cache Size</source>
-        <translation type="unfinished">Dimensiune Cache</translation>
+        <translation>Dimensiune Cache</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="992"/>
         <source>Capabilities</source>
-        <translation type="unfinished">Capabilități</translation>
+        <translation>Capabilități</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="993"/>
         <source>Capacity</source>
-        <translation type="unfinished">Capacitate</translation>
+        <translation>Capacitate</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="994"/>
         <source>Characteristics</source>
-        <translation type="unfinished">Caracteristici</translation>
+        <translation>Caracteristici</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="995"/>
         <source>Chassis Handle</source>
-        <translation type="unfinished">Mâner Șasiu</translation>
+        <translation>Mâner Șasiu</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="996"/>
         <source>Chassis Information</source>
-        <translation type="unfinished">Informații Șasiu</translation>
+        <translation>Informații Șasiu</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="997"/>
         <source>Chip</source>
-        <translation type="unfinished">Cip</translation>
+        <translation>Cip</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="998"/>
         <source>Chipset</source>
-        <translation type="unfinished">Chipset</translation>
+        <translation>Chipset</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="999"/>
         <source>Class</source>
-        <translation type="unfinished">Clasă</translation>
+        <translation>Clasă</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1000"/>
         <source>Clock</source>
-        <translation type="unfinished"></translation>
+        <translation>Ceas</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1001"/>
         <source>Config Status</source>
-        <translation type="unfinished">Stare Configurare</translation>
+        <translation>Stare Configurare</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1002"/>
         <source>Configured Speed</source>
-        <translation type="unfinished">Viteză Configurată</translation>
+        <translation>Viteză Configurată</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1003"/>
         <source>Configured Voltage</source>
-        <translation type="unfinished">Voltaj Configurat</translation>
+        <translation>Voltaj Configurat</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1004"/>
         <source>Contained Elements</source>
-        <translation type="unfinished">Elemente Conținute</translation>
+        <translation>Elemente Conținute</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1005"/>
         <source>Contained Object Handles</source>
-        <translation type="unfinished">Mânerele obiectelor conținute</translation>
+        <translation>Mânerele obiectelor conținute</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1006"/>
         <source>copies</source>
-        <translation type="unfinished">copii</translation>
+        <translation>copii</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1007"/>
         <source>Core ID</source>
-        <translation type="unfinished">ID Nucleu</translation>
+        <translation>ID Nucleu</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1008"/>
         <source>CPU architecture</source>
-        <translation type="unfinished">Arhitectură CPU</translation>
+        <translation>Arhitectură CPU</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1009"/>
         <source>CPU Family</source>
-        <translation type="unfinished">Familie CPU</translation>
+        <translation>Familie CPU</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1010"/>
         <source>CPU ID</source>
-        <translation type="unfinished">ID CPU</translation>
+        <translation>ID CPU</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1011"/>
         <source>CPU implementer</source>
-        <translation type="unfinished">Implementator CPU</translation>
+        <translation>Implementator CPU</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1012"/>
         <source>CPU part</source>
-        <translation type="unfinished">Partea CPU</translation>
+        <translation>Partea CPU</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1013"/>
         <source>CPU revision</source>
-        <translation type="unfinished">Revizie CPU</translation>
+        <translation>Revizie CPU</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1014"/>
         <source>CPU variant</source>
-        <translation type="unfinished">Varianta CPU</translation>
+        <translation>Varianta CPU</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1015"/>
         <source>critical-action</source>
-        <translation type="unfinished">acțiune-critică</translation>
+        <translation>acțiune-critică</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1016"/>
         <source>Currently Installed Language</source>
-        <translation type="unfinished">Limba Curentă Instalată</translation>
+        <translation>Limba Curentă Instalată</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1017"/>
         <source>Current Resolution</source>
-        <translation type="unfinished">Rezoluție curentă</translation>
+        <translation>Rezoluție curentă</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1018"/>
         <source>daemon-version</source>
-        <translation type="unfinished">versiune-demon</translation>
+        <translation>versiune-demon</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1019"/>
         <source>Data Width</source>
-        <translation type="unfinished">Lățime date</translation>
+        <translation>Lățime date</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1020"/>
         <source>Date</source>
-        <translation type="unfinished">Dată</translation>
+        <translation>Dată</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1021"/>
         <source>description</source>
-        <translation type="unfinished">Descriere</translation>
+        <translation>Descriere</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1022"/>
         <source>Description</source>
-        <translation type="unfinished">Descriere</translation>
+        <translation>Descriere</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1023"/>
         <source>Design Capacity</source>
-        <translation type="unfinished">Capacitate Proiectată</translation>
+        <translation>Capacitate Proiectată</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1024"/>
         <source>Design Voltage</source>
-        <translation type="unfinished">Voltaj Proiectat</translation>
+        <translation>Voltaj Proiectat</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1025"/>
         <source>Device</source>
-        <translation type="unfinished">Dispozitiv</translation>
+        <translation>Dispozitiv</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1026"/>
         <source>Device Class</source>
-        <translation type="unfinished">Clasă Dispozitiv</translation>
+        <translation>Clasă Dispozitiv</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1027"/>
         <source>Device File</source>
-        <translation type="unfinished">Dosar Dispozitiv</translation>
+        <translation>Dosar Dispozitiv</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1028"/>
         <source>Device Files</source>
-        <translation type="unfinished">Dosare Dispozitiv</translation>
+        <translation>Dosare Dispozitiv</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1029"/>
         <source>Device Name</source>
-        <translation type="unfinished">Nume dispozitiv</translation>
+        <translation>Nume dispozitiv</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1030"/>
         <source>Device Number</source>
-        <translation type="unfinished">Număr Dispozitiv</translation>
+        <translation>Număr Dispozitiv</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1031"/>
         <source>DigitalOutput</source>
-        <translation type="unfinished"></translation>
+        <translation>DigitalOutput</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1032"/>
         <source>Disable</source>
-        <translation type="unfinished">Dezactivează</translation>
+        <translation>Dezactivează</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1033"/>
         <source>Discoverable</source>
-        <translation type="unfinished">Descoperibil</translation>
+        <translation>Descoperibil</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1034"/>
         <source>Discovering</source>
-        <translation type="unfinished">Descoperire</translation>
+        <translation>Descoperire</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1035"/>
         <source>Display Input</source>
-        <translation type="unfinished">Intrare Afișaj</translation>
+        <translation>Intrare Afișaj</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1036"/>
         <source>Display Output</source>
-        <translation type="unfinished">Ieșire Afișaj</translation>
+        <translation>Ieșire Afișaj</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1037"/>
         <source>Display Ratio</source>
-        <translation type="unfinished">Rație Afișaj</translation>
+        <translation>Rație Afișaj</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1038"/>
         <source>DP</source>
-        <translation type="unfinished">DP</translation>
+        <translation>DP</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1039"/>
         <source>Driver</source>
-        <translation type="unfinished">Driver</translation>
+        <translation>Driver</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1040"/>
         <source>Driver Activation Cmd</source>
-        <translation type="unfinished">Comandă Activare Driver</translation>
+        <translation>Comandă Activare Driver</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1041"/>
         <source>Driver Modules</source>
-        <translation type="unfinished">Module Driver</translation>
+        <translation>Module Driver</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1042"/>
         <source>Driver Status</source>
-        <translation type="unfinished">Stare Driver</translation>
+        <translation>Stare Driver</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1043"/>
         <source>Driver Version</source>
-        <translation type="unfinished">Versiune Driver</translation>
+        <translation>Versiune Driver</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1044"/>
         <source>Duplex</source>
-        <translation type="unfinished">Duplex</translation>
+        <translation>Duplex</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1045"/>
         <source>DVI</source>
-        <translation type="unfinished">DVI</translation>
+        <translation>DVI</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1046"/>
         <source>eDP</source>
-        <translation type="unfinished">eDP</translation>
+        <translation>eDP</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1047"/>
         <source>EGL client APIs</source>
-        <translation type="unfinished">API client EGL</translation>
+        <translation>API client EGL</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1048"/>
         <source>EGL version</source>
-        <translation type="unfinished">Versiune EGL</translation>
+        <translation>Versiune EGL</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1049"/>
         <source>energy</source>
-        <translation type="unfinished">energie</translation>
+        <translation>energie</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1050"/>
         <source>energy-empty</source>
-        <translation type="unfinished">energie-gol</translation>
+        <translation>energie-gol</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1051"/>
         <source>energy-full</source>
-        <translation type="unfinished">energie-plină</translation>
+        <translation>energie-plină</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1052"/>
         <source>energy-full-design</source>
-        <translation type="unfinished">energie-plină-proiectată</translation>
+        <translation>energie-plină-proiectată</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1053"/>
         <source>energy-rate</source>
-        <translation type="unfinished">rată-energie</translation>
+        <translation>rată-energie</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1054"/>
         <source>Error Correction Type</source>
-        <translation type="unfinished">Tip Corecție Erori</translation>
+        <translation>Tip Corecție Erori</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1055"/>
         <source>Error Information Handle</source>
-        <translation type="unfinished">Manevrare Informații Erori</translation>
+        <translation>Manevrare Informații Erori</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1056"/>
         <source>EV</source>
-        <translation type="unfinished">EV</translation>
+        <translation>EV</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1057"/>
         <source>Extensions</source>
-        <translation type="unfinished">Extensii</translation>
+        <translation>Extensii</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1058"/>
         <source>Family</source>
-        <translation type="unfinished">Familie</translation>
+        <translation>Familie</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1059"/>
         <source>Features</source>
-        <translation type="unfinished">Caracteristici</translation>
+        <translation>Caracteristici</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1060"/>
         <source>Firmware</source>
-        <translation type="unfinished">Firmware</translation>
+        <translation>Firmware</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1061"/>
         <source>Firmware Revision</source>
-        <translation type="unfinished">Revizie Firmware</translation>
+        <translation>Revizie Firmware</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1062"/>
         <source>Firmware Version</source>
-        <translation type="unfinished">Versiune Firmware</translation>
+        <translation>Versiune Firmware</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1063"/>
         <source>Flags</source>
-        <translation type="unfinished">Steaguri</translation>
+        <translation>Steaguri</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1064"/>
         <source>Form Factor</source>
-        <translation type="unfinished">Factor Formă</translation>
+        <translation>Factor Formă</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1065"/>
         <source>GDDR capacity</source>
-        <translation type="unfinished">Capacitate GDDR</translation>
+        <translation>Capacitate GDDR</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1066"/>
         <source>Geometry (Logical)</source>
-        <translation type="unfinished">Geometrie (Logică)</translation>
+        <translation>Geometrie (Logică)</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1067"/>
         <source>GLSL version</source>
-        <translation type="unfinished">Versiune GLSL</translation>
+        <translation>Versiune GLSL</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1068"/>
         <source>GL version</source>
-        <translation type="unfinished">Versiune GL</translation>
+        <translation>Versiune GL</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1069"/>
         <source>GPU type</source>
-        <translation type="unfinished">Tip GPU</translation>
+        <translation>Tip GPU</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1070"/>
         <source>GPU vendor</source>
-        <translation type="unfinished">Furnizor GPU</translation>
+        <translation>Furnizor GPU</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1071"/>
         <source>Graphics Memory</source>
-        <translation type="unfinished">Memorie Grafică</translation>
+        <translation>Memorie Grafică</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1072"/>
         <source>guid</source>
-        <translation type="unfinished">guid</translation>
+        <translation>guid</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1073"/>
         <source>Handlers</source>
-        <translation type="unfinished">Manipulatori</translation>
+        <translation>Manipulatori</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1074"/>
         <source>Hardware Class</source>
-        <translation type="unfinished">Clasă Hardware</translation>
+        <translation>Clasă Hardware</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1075"/>
         <source>has history</source>
-        <translation type="unfinished">are istorie</translation>
+        <translation>are istorie</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1076"/>
         <source>has statistics</source>
-        <translation type="unfinished">are statistici</translation>
+        <translation>are statistici</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1077"/>
         <source>HCI Version</source>
-        <translation type="unfinished">Versiune HCI</translation>
+        <translation>Versiune HCI</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1078"/>
         <source>HDMI</source>
-        <translation type="unfinished">HDMI</translation>
+        <translation>HDMI</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1079"/>
         <source>Height</source>
-        <translation type="unfinished">Înalțime</translation>
+        <translation>Înalțime</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1080"/>
         <source>icon-name</source>
-        <translation type="unfinished">nume-icoană</translation>
+        <translation>nume-icoană</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1081"/>
         <source>Input/Output</source>
-        <translation type="unfinished">Intrare/Ieșire</translation>
+        <translation>Intrare/Ieșire</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1082"/>
         <source>Installable Languages</source>
-        <translation type="unfinished">Limbi instalabile</translation>
+        <translation>Limbi instalabile</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1083"/>
         <source>Interface</source>
-        <translation type="unfinished">Interfață</translation>
+        <translation>Interfață</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1084"/>
         <source>Interface Type</source>
-        <translation type="unfinished">Tip Interfață</translation>
+        <translation>Tip Interfață</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1085"/>
         <source>ioport</source>
-        <translation type="unfinished">ioport</translation>
+        <translation>ioport</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1086"/>
         <source>IO Port</source>
-        <translation type="unfinished">Port IO</translation>
+        <translation>Port IO</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1087"/>
         <source>IP</source>
-        <translation type="unfinished">IP</translation>
+        <translation>IP</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1088"/>
         <source>IRQ</source>
-        <translation type="unfinished">IRQ</translation>
+        <translation>IRQ</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1089"/>
         <source>job-cancel-after</source>
-        <translation type="unfinished">anulare-job-după</translation>
+        <translation>anulare-job-după</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1090"/>
         <source>job-hold-until</source>
-        <translation type="unfinished">ține-job-până</translation>
+        <translation>ține-job-până</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1091"/>
         <source>job-priority</source>
-        <translation type="unfinished">prioritate-job</translation>
+        <translation>prioritate-job</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1092"/>
         <source>KernelModeDriver</source>
-        <translation type="unfinished"></translation>
+        <translation>Driver în mod kernel</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1093"/>
         <source>KEY</source>
-        <translation type="unfinished">CHEIE</translation>
+        <translation>CHEIE</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1094"/>
         <source>L1d Cache</source>
-        <translation type="unfinished">Cache L1d</translation>
+        <translation>Cache L1d</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1095"/>
         <source>L1i Cache</source>
-        <translation type="unfinished">Cache L1i</translation>
+        <translation>Cache L1i</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1096"/>
         <source>L2 Cache</source>
-        <translation type="unfinished">Cache L2</translation>
+        <translation>Cache L2</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1097"/>
         <source>L3 Cache</source>
-        <translation type="unfinished">Cache L3</translation>
+        <translation>Cache L3</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1098"/>
         <source>L4 Cache</source>
-        <translation type="unfinished">Cache L2 {4 ?}</translation>
+        <translation>Cache L4</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1099"/>
         <source>Language Description Format</source>
-        <translation type="unfinished">Format Limbă Descriere</translation>
+        <translation>Format Limbă Descriere</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1100"/>
         <source>latency</source>
-        <translation type="unfinished">Latență</translation>
+        <translation>Latență</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1101"/>
         <source>Latency</source>
-        <translation type="unfinished">Latență</translation>
+        <translation>Latență</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1102"/>
         <source>lid-is-closed</source>
-        <translation type="unfinished">capacul-este-închis</translation>
+        <translation>capacul-este-închis</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1103"/>
         <source>lid-is-present</source>
-        <translation type="unfinished">capacul-este-prezent</translation>
+        <translation>capacul-este-prezent</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1104"/>
         <source>Link</source>
-        <translation type="unfinished">Legătură</translation>
+        <translation>Legătură</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1105"/>
         <source>Link mode</source>
-        <translation type="unfinished">Mod Legătură</translation>
+        <translation>Mod Legătură</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1106"/>
         <source>Link policy</source>
-        <translation type="unfinished">Politică Legătura</translation>
+        <translation>Politică Legătura</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1107"/>
         <source>LMP Version</source>
-        <translation type="unfinished">Versiune LMP</translation>
+        <translation>Versiune LMP</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1108"/>
         <source>Location</source>
-        <translation type="unfinished">Locație</translation>
+        <translation>Locație</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1109"/>
         <source>Location In Chassis</source>
-        <translation type="unfinished">Locația in Șasiu</translation>
+        <translation>Locația in Șasiu</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1110"/>
         <source>Locator</source>
-        <translation type="unfinished">Localizator</translation>
+        <translation>Localizator</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1111"/>
         <source>Lock</source>
-        <translation type="unfinished">Lacăt</translation>
+        <translation>Lacăt</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1112"/>
         <source>logical name</source>
-        <translation type="unfinished">Nume Logic</translation>
+        <translation>Nume Logic</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1113"/>
         <source>Logical Name</source>
-        <translation type="unfinished">Nume Logic</translation>
+        <translation>Nume Logic</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1114"/>
         <source>logicalsectorsize</source>
-        <translation type="unfinished">DimensiuneSectorLogic</translation>
+        <translation>DimensiuneSectorLogic</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1115"/>
         <source>Logical Size</source>
-        <translation type="unfinished">Dimensiune Logică</translation>
+        <translation>Dimensiune Logică</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1116"/>
         <source>MAC Address</source>
-        <translation type="unfinished">Adresă MAC</translation>
+        <translation>Adresă MAC</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1117"/>
         <source>marker-change-time</source>
-        <translation type="unfinished">marker-schimbare-timp</translation>
+        <translation>marker-schimbare-timp</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1118"/>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1244"/>
         <source>Max Frequency</source>
-        <translation type="unfinished"></translation>
+        <translation>Frecvența maximă</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1119"/>
         <source>Maximum Capacity</source>
-        <translation type="unfinished">Capacitate Maximă</translation>
+        <translation>Capacitate Maximă</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1120"/>
         <source>Maximum Current</source>
-        <translation type="unfinished"></translation>
+        <translation>Curent maxim</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1121"/>
         <source>Maximum Power</source>
-        <translation type="unfinished">Putere Maximă</translation>
+        <translation>Putere Maximă</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1122"/>
         <source>Maximum Rate</source>
-        <translation type="unfinished"></translation>
+        <translation>Rată maximă</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1123"/>
         <source>Maximum Resolution</source>
-        <translation type="unfinished">Rezoluție Maximă</translation>
+        <translation>Rezoluție Maximă</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1124"/>
         <source>Maximum Voltage</source>
-        <translation type="unfinished">Voltaj Maxim</translation>
+        <translation>Voltaj Maxim</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1125"/>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1245"/>
         <source>Media Type</source>
-        <translation type="unfinished">Tip Media</translation>
+        <translation>Tip Media</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1126"/>
         <source>Memory</source>
-        <translation type="unfinished">Memorie</translation>
+        <translation>Memorie</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1127"/>
         <source>Memory Address</source>
-        <translation type="unfinished"></translation>
+        <translation>Adresă de memorie</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1128"/>
         <source>Memory Operating Mode Capability</source>
-        <translation type="unfinished">Capacitatea Modului de Operare a Memoriei</translation>
+        <translation>Capacitatea Modului de Operare a Memoriei</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1129"/>
         <source>Memory Subsystem Controller Manufacturer ID</source>
-        <translation type="unfinished">ID Producător al Controlerului Subsistemului de Memorie</translation>
+        <translation>ID Producător al Controlerului Subsistemului de Memorie</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1130"/>
         <source>Memory Subsystem Controller Product ID</source>
-        <translation type="unfinished">ID Controler Subsistem Memorie</translation>
+        <translation>ID Controler Subsistem Memorie</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1131"/>
         <source>Memory Technology</source>
-        <translation type="unfinished">Tehnologie Memorie</translation>
+        <translation>Tehnologie Memorie</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1132"/>
         <source>Minimum Resolution</source>
-        <translation type="unfinished">Rezoluție Minimă</translation>
+        <translation>Rezoluție Minimă</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1133"/>
         <source>Minimum Voltage</source>
-        <translation type="unfinished">Voltaj Minim</translation>
+        <translation>Voltaj Minim</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1134"/>
         <source>Modalias</source>
-        <translation type="unfinished">Modalias</translation>
+        <translation>Modalias</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1136"/>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1137"/>
         <source>Module Alias</source>
-        <translation type="unfinished">Module Alias</translation>
+        <translation>Alias ​​de modul</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1138"/>
         <source>Module Manufacturer ID</source>
-        <translation type="unfinished">ID Producător Modul</translation>
+        <translation>ID Producător Modul</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1139"/>
         <source>Module Product ID</source>
-        <translation type="unfinished">ID Produs Modul</translation>
+        <translation>ID Produs Modul</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1140"/>
         <source>MSC</source>
-        <translation type="unfinished">MSC</translation>
+        <translation>MSC</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1141"/>
         <source>Multicast</source>
-        <translation type="unfinished">Multicast</translation>
+        <translation>Multicast</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1142"/>
@@ -970,439 +970,439 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1143"/>
         <source>native-path</source>
-        <translation type="unfinished">cale-nativă</translation>
+        <translation>cale-nativă</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1144"/>
         <source>Negotiation Rate</source>
-        <translation type="unfinished"></translation>
+        <translation>Rată negociere</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1145"/>
         <source>network</source>
-        <translation type="unfinished">rețea</translation>
+        <translation>rețea</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1146"/>
         <source>Non-Volatile Size</source>
-        <translation type="unfinished">Dimensiune Non-Volatilă</translation>
+        <translation>Dimensiune Non-Volatilă</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1147"/>
         <source>Number Of Devices</source>
-        <translation type="unfinished">Număr De Dispozitive</translation>
+        <translation>Număr De Dispozitive</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1148"/>
         <source>Number Of Power Cords</source>
-        <translation type="unfinished">Număr Cabluri Alimentare</translation>
+        <translation>Număr Cabluri Alimentare</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1149"/>
         <source>number-up</source>
-        <translation type="unfinished">mărește-număr</translation>
+        <translation>mărește-număr</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1150"/>
         <source>OEM Information</source>
-        <translation type="unfinished">Informații OEM</translation>
+        <translation>Informații OEM</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1151"/>
         <source>on-battery</source>
-        <translation type="unfinished">pe-baterie</translation>
+        <translation>pe-baterie</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1152"/>
         <source>online</source>
-        <translation type="unfinished">online</translation>
+        <translation>online</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1153"/>
         <source>orientation-requested</source>
-        <translation type="unfinished">orientare-cerută</translation>
+        <translation>orientare-cerută</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1154"/>
         <source>Packet type</source>
-        <translation type="unfinished">Tip Pachet</translation>
+        <translation>Tip Pachet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1155"/>
         <source>Pairable</source>
-        <translation type="unfinished">Împerecheabil</translation>
+        <translation>Împerecheabil</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1156"/>
         <source>Part Number</source>
-        <translation type="unfinished">Număr Piesă</translation>
+        <translation>Număr Piesă</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1157"/>
         <source>percentage</source>
-        <translation type="unfinished">procentual</translation>
+        <translation>procentual</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1158"/>
         <source>Phys</source>
-        <translation type="unfinished">Fizic</translation>
+        <translation>Fizic</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1159"/>
         <source>physical id</source>
-        <translation type="unfinished"></translation>
+        <translation>id fizic</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1160"/>
         <source>Physical ID</source>
-        <translation type="unfinished">ID fizic</translation>
+        <translation>ID fizic</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1161"/>
         <source>Physical Memory Array</source>
-        <translation type="unfinished">Matrice Memorie Fizică</translation>
+        <translation>Matrice Memorie Fizică</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1162"/>
         <source>Port</source>
-        <translation type="unfinished">Port</translation>
+        <translation>Port</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1163"/>
         <source>Powered</source>
-        <translation type="unfinished">Alimentat</translation>
+        <translation>Alimentat</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1164"/>
         <source>power supply</source>
-        <translation type="unfinished">Sursa Alimentare</translation>
+        <translation>Sursa Alimentare</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1165"/>
         <source>Power Supply State</source>
-        <translation type="unfinished">Stare Sursa Alimentare</translation>
+        <translation>Stare Sursa Alimentare</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1166"/>
         <source>Primary Monitor</source>
-        <translation type="unfinished">Monitor Principal</translation>
+        <translation>Monitor Principal</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1167"/>
         <source>print-color-mode</source>
-        <translation type="unfinished">mod-printare-color</translation>
+        <translation>mod-printare-color</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1168"/>
         <source>printer-is-accepting-jobs</source>
-        <translation type="unfinished">imprimanta-acceptă-servicii</translation>
+        <translation>imprimanta-acceptă-servicii</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1169"/>
         <source>printer-is-shared</source>
-        <translation type="unfinished">imprimanta-este-partajată</translation>
+        <translation>imprimanta-este-partajată</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1170"/>
         <source>printer-is-temporary</source>
-        <translation type="unfinished">imprimanta-este-temporară</translation>
+        <translation>imprimanta-este-temporară</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1171"/>
         <source>printer-make-and-model</source>
-        <translation type="unfinished">imprimantă-producător-și-model</translation>
+        <translation>imprimantă-producător-și-model</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1172"/>
         <source>printer-state-change-time</source>
-        <translation type="unfinished">timp-schimbare-status-imprimantă</translation>
+        <translation>timp-schimbare-status-imprimantă</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1173"/>
         <source>printer-state-reasons</source>
-        <translation type="unfinished">motiv-stare-imprimantă</translation>
+        <translation>motiv-stare-imprimantă</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1174"/>
         <source>printer-type</source>
-        <translation type="unfinished">tip-imprimantă</translation>
+        <translation>tip-imprimantă</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1175"/>
         <source>printer-uri-supported</source>
-        <translation type="unfinished">printer-uri-suportat</translation>
+        <translation>printer-uri-suportat</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1176"/>
         <source>product</source>
-        <translation type="unfinished">Produs</translation>
+        <translation>Produs</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1177"/>
         <source>Product Date</source>
-        <translation type="unfinished"></translation>
+        <translation>Data produsului</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1178"/>
         <source>Product Name</source>
-        <translation type="unfinished">Nume Produs</translation>
+        <translation>Nume Produs</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1179"/>
         <source>PROP</source>
-        <translation type="unfinished">PROP</translation>
+        <translation>PROP</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1180"/>
         <source>Rank</source>
-        <translation type="unfinished">Rang</translation>
+        <translation>Rang</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1181"/>
         <source>rechargeable</source>
-        <translation type="unfinished">reîncărcabilă</translation>
+        <translation>reîncărcabilă</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1182"/>
         <source>Refresh Rate</source>
-        <translation type="unfinished"></translation>
+        <translation>Rata de reîmprospătare</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1183"/>
         <source>Release date</source>
-        <translation type="unfinished">Dată Emitere</translation>
+        <translation>Dată Emitere</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1184"/>
         <source>Release Date</source>
-        <translation type="unfinished">Dată Emitere</translation>
+        <translation>Dată Emitere</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1185"/>
         <source>Revision</source>
-        <translation type="unfinished"></translation>
+        <translation>Revizie</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1186"/>
         <source>ROM Size</source>
-        <translation type="unfinished">Mărime ROM</translation>
+        <translation>Mărime ROM</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1187"/>
         <source>Rotation Rate</source>
-        <translation type="unfinished">Rată Rotație</translation>
+        <translation>Rată Rotație</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1188"/>
         <source>Runtime Size</source>
-        <translation type="unfinished">Dimensiune Execuție</translation>
+        <translation>Dimensiune Execuție</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1189"/>
         <source>SBDS Chemistry</source>
-        <translation type="unfinished">Chimie SBDS</translation>
+        <translation>Chimie SBDS</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1190"/>
         <source>SBDS Manufacture Date</source>
-        <translation type="unfinished">Dată Fabricație SBDS</translation>
+        <translation>Dată Fabricație SBDS</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1191"/>
         <source>SBDS Serial Number</source>
-        <translation type="unfinished">Numar Serie SBDS</translation>
+        <translation>Numar Serie SBDS</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1192"/>
         <source>SBDS Version</source>
-        <translation type="unfinished">Versiune SBDS</translation>
+        <translation>Versiune SBDS</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1193"/>
         <source>SCO MTU</source>
-        <translation type="unfinished">SCO MTU</translation>
+        <translation>SCO MTU</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1194"/>
         <source>sectorsize</source>
-        <translation type="unfinished">DimensiuneSector</translation>
+        <translation>DimensiuneSector</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1195"/>
         <source>Security Status</source>
-        <translation type="unfinished">Status Securitate</translation>
+        <translation>Status Securitate</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1196"/>
         <source>Serial ID</source>
-        <translation type="unfinished">ID Serie</translation>
+        <translation>ID Serie</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1197"/>
         <source>Serial Number</source>
-        <translation type="unfinished"></translation>
+        <translation>Numar Serie</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1198"/>
         <source>Service Classes</source>
-        <translation type="unfinished">Clase Servicii</translation>
+        <translation>Clase Servicii</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1199"/>
         <source>Set</source>
-        <translation type="unfinished">Set</translation>
+        <translation>Set</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1200"/>
         <source>Shared</source>
-        <translation type="unfinished">Partajat</translation>
+        <translation>Partajat</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1201"/>
         <source>sides</source>
-        <translation type="unfinished">fețe</translation>
+        <translation>fețe</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1202"/>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1247"/>
         <source>Size</source>
-        <translation type="unfinished">Mărime</translation>
+        <translation>Mărime</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1203"/>
         <source>SKU Number</source>
-        <translation type="unfinished">Număr SKU</translation>
+        <translation>Număr SKU</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1204"/>
         <source>Slot</source>
-        <translation type="unfinished">Slot</translation>
+        <translation>Slot</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1205"/>
         <source>SMBIOS Version</source>
-        <translation type="unfinished">Versiune SMBIOS</translation>
+        <translation>Versiune SMBIOS</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1206"/>
         <source>state</source>
-        <translation type="unfinished">Stare</translation>
+        <translation>Stare</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1207"/>
         <source>status</source>
-        <translation type="unfinished">Stare</translation>
+        <translation>Stare</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1208"/>
         <source>Status</source>
-        <translation type="unfinished">Stare</translation>
+        <translation>Stare</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1209"/>
         <source>Stepping</source>
-        <translation type="unfinished">Pași</translation>
+        <translation>Pași</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1210"/>
         <source>SubDevice</source>
-        <translation type="unfinished">SubDispozitiv</translation>
+        <translation>SubDispozitiv</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1211"/>
         <source>SubVendor</source>
-        <translation type="unfinished">SubFurnizor</translation>
+        <translation>SubFurnizor</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1212"/>
         <source>Subversion</source>
-        <translation type="unfinished">SubVersiune</translation>
+        <translation>SubVersiune</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1213"/>
         <source>Support Resolution</source>
-        <translation type="unfinished">Rezoluție Suportată</translation>
+        <translation>Rezoluție Suportată</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1214"/>
         <source>Sysfs</source>
-        <translation type="unfinished">Sysfs</translation>
+        <translation>Sysfs</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1215"/>
         <source>SysFS_Path</source>
-        <translation type="unfinished"></translation>
+        <translation>SysFS_Path</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1216"/>
         <source>System Information</source>
-        <translation type="unfinished">Informații Sistem</translation>
+        <translation>Informații Sistem</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1217"/>
         <source>technology</source>
-        <translation type="unfinished">tehnologie</translation>
+        <translation>tehnologie</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1218"/>
         <source>temperature</source>
-        <translation type="unfinished"></translation>
+        <translation>temperatură</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1219"/>
         <source>Temperature</source>
-        <translation type="unfinished">Temperatură</translation>
+        <translation>Temperatură</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1220"/>
         <source>Thermal State</source>
-        <translation type="unfinished">Stare Termică</translation>
+        <translation>Stare Termică</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1221"/>
         <source>Threads</source>
-        <translation type="unfinished">Thread-uri</translation>
+        <translation>Thread-uri</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1222"/>
         <source>Total Width</source>
-        <translation type="unfinished">Lățime totală</translation>
+        <translation>Lățime totală</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1223"/>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1249"/>
         <source>Type</source>
-        <translation type="unfinished">Tip</translation>
+        <translation>Tip</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1224"/>
         <source>Type Detail</source>
-        <translation type="unfinished">Detalii Tip</translation>
+        <translation>Detalii Tip</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1225"/>
         <source>Unavailable</source>
-        <translation type="unfinished"></translation>
+        <translation>Neprezentabil</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1226"/>
         <source>Uniq</source>
-        <translation type="unfinished">Unic</translation>
+        <translation>Unic</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1227"/>
         <source>updated</source>
-        <translation type="unfinished">actualizat</translation>
+        <translation>actualizat</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1228"/>
         <source>URI</source>
-        <translation type="unfinished">URI</translation>
+        <translation>URI</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1229"/>
         <source>UUID</source>
-        <translation type="unfinished">UUID</translation>
+        <translation>UUID</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1230"/>
@@ -1413,87 +1413,87 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1231"/>
         <source>Version</source>
-        <translation type="unfinished">Versiune</translation>
+        <translation>Versiune</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1232"/>
         <source>VGA</source>
-        <translation type="unfinished">VGA</translation>
+        <translation>VGA</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1233"/>
         <source>Virtualization</source>
-        <translation type="unfinished">Virtualizare</translation>
+        <translation>Virtualizare</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1234"/>
         <source>Volatile Size</source>
-        <translation type="unfinished">Dimensiune Volatilă</translation>
+        <translation>Dimensiune Volatilă</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1235"/>
         <source>voltage</source>
-        <translation type="unfinished">Voltaj</translation>
+        <translation>Voltaj</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1236"/>
         <source>Voltage</source>
-        <translation type="unfinished">Voltaj</translation>
+        <translation>Voltaj</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1237"/>
         <source>Wake-up Type</source>
-        <translation type="unfinished">Tipul de trezire</translation>
+        <translation>Tipul de trezire</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1238"/>
         <source>warning-level</source>
-        <translation type="unfinished">Nivel Avertizare</translation>
+        <translation>Nivel Avertizare</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1239"/>
         <source>Width</source>
-        <translation type="unfinished"></translation>
+        <translation>Lățime</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1240"/>
         <source>battery</source>
-        <translation type="unfinished">baterie</translation>
+        <translation>baterie</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1241"/>
         <source>inch</source>
-        <translation type="unfinished">inch</translation>
+        <translation>inch</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1243"/>
         <source>Frequency</source>
-        <translation type="unfinished"></translation>
+        <translation>Frecvență</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1248"/>
         <source>Speed</source>
-        <translation type="unfinished">Viteză</translation>
+        <translation>Viteză</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1252"/>
         <source>Max Boost Clock</source>
-        <translation type="unfinished"></translation>
+        <translation>Ceas Max Boost</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1253"/>
         <source>Unknown</source>
-        <translation type="unfinished">Necunoscut</translation>
+        <translation>Necunoscut</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1254"/>
         <source>SSD</source>
-        <translation type="unfinished">SSD</translation>
+        <translation>SSD</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1255"/>
         <source>HDD</source>
-        <translation type="unfinished">HDD</translation>
+        <translation>HDD</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1135"/>
@@ -1506,652 +1506,652 @@
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="11"/>
         <source>One</source>
-        <translation type="unfinished">Unul</translation>
+        <translation>Unul</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="12"/>
         <source>Two</source>
-        <translation type="unfinished">Două</translation>
+        <translation>Două</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="13"/>
         <source>Three</source>
-        <translation type="unfinished"></translation>
+        <translation>Trei</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="14"/>
         <source>Four</source>
-        <translation type="unfinished">Patru</translation>
+        <translation>Patru</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="15"/>
         <source>Five</source>
-        <translation type="unfinished"></translation>
+        <translation>Cinci</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="16"/>
         <source>Six</source>
-        <translation type="unfinished">Șase</translation>
+        <translation>Șase</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="17"/>
         <source>Seven</source>
-        <translation type="unfinished"></translation>
+        <translation>Șapte</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="18"/>
         <source>Eight</source>
-        <translation type="unfinished">Opt</translation>
+        <translation>Opt</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="19"/>
         <source>Nine</source>
-        <translation type="unfinished"></translation>
+        <translation>Nouă</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="20"/>
         <source>Ten</source>
-        <translation type="unfinished">Zece</translation>
+        <translation>Zece</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="21"/>
         <source>Eleven</source>
-        <translation type="unfinished"></translation>
+        <translation>Unsprezece</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="22"/>
         <source>Twelve</source>
-        <translation type="unfinished">Doisprezece</translation>
+        <translation>Doisprezece</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="23"/>
         <source>Thirteen</source>
-        <translation type="unfinished"></translation>
+        <translation>Treisprezece</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="24"/>
         <source>Fourteen</source>
-        <translation type="unfinished">Paisprezece</translation>
+        <translation>Paisprezece</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="25"/>
         <source>Fifteen</source>
-        <translation type="unfinished"></translation>
+        <translation>Cincisprezece</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="26"/>
         <source>Sixteen</source>
-        <translation type="unfinished">Şaisprezece</translation>
+        <translation>Şaisprezece</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="27"/>
         <source>Seventeen</source>
-        <translation type="unfinished"></translation>
+        <translation>Şaptesprezece</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="28"/>
         <source>Eighteen</source>
-        <translation type="unfinished">Optsprezece</translation>
+        <translation>Optsprezece</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="29"/>
         <source>Nineteen</source>
-        <translation type="unfinished"></translation>
+        <translation>Nouăsprezece</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="30"/>
         <source>Twenty</source>
-        <translation type="unfinished">Douăzeci</translation>
+        <translation>Douăzeci</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="31"/>
         <source>Twenty-one</source>
-        <translation type="unfinished"></translation>
+        <translation>Douăzeci și unu</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="32"/>
         <source>Twenty-two</source>
-        <translation type="unfinished">Douăzeci și Doi</translation>
+        <translation>Douăzeci și Doi</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="33"/>
         <source>Twenty-three</source>
-        <translation type="unfinished"></translation>
+        <translation>Douăzeci și trei</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="34"/>
         <source>Twenty-four</source>
-        <translation type="unfinished">Douăzeci și Patru</translation>
+        <translation>Douăzeci și Patru</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="35"/>
         <source>Twenty-five</source>
-        <translation type="unfinished"></translation>
+        <translation>Douăzeci și cinci</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="36"/>
         <source>Twenty-six</source>
-        <translation type="unfinished">Douăzeci și Șase</translation>
+        <translation>Douăzeci și Șase</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="37"/>
         <source>Twenty-seven</source>
-        <translation type="unfinished"></translation>
+        <translation>Douăzeci și șapte</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="38"/>
         <source>Twenty-eight</source>
-        <translation type="unfinished">Douăzeci și Opt</translation>
+        <translation>Douăzeci și Opt</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="39"/>
         <source>Twenty-nine</source>
-        <translation type="unfinished"></translation>
+        <translation>Douăzeci și nouă</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="40"/>
         <source>Thirty</source>
-        <translation type="unfinished">Treizeci</translation>
+        <translation>Treizeci</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="41"/>
         <source>Thirty-one</source>
-        <translation type="unfinished"></translation>
+        <translation>Treizeci și unu</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="42"/>
         <source>Thirty-two</source>
-        <translation type="unfinished">Treizeci și Doi</translation>
+        <translation>Treizeci și Doi</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="43"/>
         <source>Thirty-three</source>
-        <translation type="unfinished"></translation>
+        <translation>Treizeci și trei</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="44"/>
         <source>Thirty-four</source>
-        <translation type="unfinished">Treizeci și Patru</translation>
+        <translation>Treizeci și Patru</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="45"/>
         <source>Thirty-five</source>
-        <translation type="unfinished"></translation>
+        <translation>Treizeci și cinci</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="46"/>
         <source>Thirty-six</source>
-        <translation type="unfinished">Treizeci și șase</translation>
+        <translation>Treizeci și șase</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="47"/>
         <source>Thirty-seven</source>
-        <translation type="unfinished"></translation>
+        <translation>Treizeci și șapte</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="48"/>
         <source>Thirty-eight</source>
-        <translation type="unfinished">Treizeci și opt</translation>
+        <translation>Treizeci și opt</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="49"/>
         <source>Thirty-nine</source>
-        <translation type="unfinished"></translation>
+        <translation>Treizeci și nouă</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="50"/>
         <source>Forty</source>
-        <translation type="unfinished">Patruzeci</translation>
+        <translation>Patruzeci</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="51"/>
         <source>Forty-one</source>
-        <translation type="unfinished"></translation>
+        <translation>Patruzeci și unu</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="52"/>
         <source>Forty-two</source>
-        <translation type="unfinished">Patruzeci și Doi</translation>
+        <translation>Patruzeci și Doi</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="53"/>
         <source>Forty-three</source>
-        <translation type="unfinished"></translation>
+        <translation>Patruzeci și trei</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="54"/>
         <source>Forty-four</source>
-        <translation type="unfinished">Patruzeci și Patru</translation>
+        <translation>Patruzeci și Patru</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="55"/>
         <source>Forty-five</source>
-        <translation type="unfinished"></translation>
+        <translation>Patruzeci și cinci</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="56"/>
         <source>Forty-six</source>
-        <translation type="unfinished">Patruzeci și Șase</translation>
+        <translation>Patruzeci și Șase</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="57"/>
         <source>Forty-seven</source>
-        <translation type="unfinished"></translation>
+        <translation>Patruzeci și șapte</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="58"/>
         <source>Forty-eight</source>
-        <translation type="unfinished">Patruzeci și Opt</translation>
+        <translation>Patruzeci și Opt</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="59"/>
         <source>Forty-nine</source>
-        <translation type="unfinished"></translation>
+        <translation>Patruzeci și nouă</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="60"/>
         <source>Fifty</source>
-        <translation type="unfinished">Cincizeci</translation>
+        <translation>Cincizeci</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="61"/>
         <source>Fifty-one</source>
-        <translation type="unfinished"></translation>
+        <translation>Cincizeci și unu</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="62"/>
         <source>Fifty-two</source>
-        <translation type="unfinished">Cincizeci și Doi</translation>
+        <translation>Cincizeci și Doi</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="63"/>
         <source>Fifty-three</source>
-        <translation type="unfinished"></translation>
+        <translation>Cincizeci și trei</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="64"/>
         <source>Fifty-four</source>
-        <translation type="unfinished">Cincizeci și Patru</translation>
+        <translation>Cincizeci și Patru</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="65"/>
         <source>Fifty-five</source>
-        <translation type="unfinished"></translation>
+        <translation>Cincizeci și cinci</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="66"/>
         <source>Fifty-six</source>
-        <translation type="unfinished">Cincizeci și Șase</translation>
+        <translation>Cincizeci și Șase</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="67"/>
         <source>Fifty-seven</source>
-        <translation type="unfinished"></translation>
+        <translation>Cincizeci și șapte</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="68"/>
         <source>Fifty-eight</source>
-        <translation type="unfinished">Cincizeci și Opt</translation>
+        <translation>Cincizeci și Opt</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="69"/>
         <source>Fifty-nine</source>
-        <translation type="unfinished"></translation>
+        <translation>Cincizeci și nouă</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="70"/>
         <source>Sixty</source>
-        <translation type="unfinished">Şaizeci</translation>
+        <translation>Şaizeci</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="71"/>
         <source>Sixty-one</source>
-        <translation type="unfinished"></translation>
+        <translation>Șaizeci și unu</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="72"/>
         <source>Sixty-two</source>
-        <translation type="unfinished">Şaizeci și Doi</translation>
+        <translation>Şaizeci și Doi</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="73"/>
         <source>Sixty-three</source>
-        <translation type="unfinished"></translation>
+        <translation>Șaizeci și trei</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="74"/>
         <source>Sixty-four</source>
-        <translation type="unfinished">Şaizeci și Patru</translation>
+        <translation>Şaizeci și Patru</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="75"/>
         <source>Sixty-five</source>
-        <translation type="unfinished"></translation>
+        <translation>Șaizeci și cinci</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="76"/>
         <source>Sixty-six</source>
-        <translation type="unfinished">Şaizeci și Șase</translation>
+        <translation>Şaizeci și Șase</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="77"/>
         <source>Sixty-seven</source>
-        <translation type="unfinished"></translation>
+        <translation>Șaizeci și șapte</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="78"/>
         <source>Sixty-eight</source>
-        <translation type="unfinished">Şaizeci și Opt</translation>
+        <translation>Şaizeci și Opt</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="79"/>
         <source>Sixty-nine</source>
-        <translation type="unfinished"></translation>
+        <translation>Șaizeci și nouă</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="80"/>
         <source>Seventy</source>
-        <translation type="unfinished">Șaptezeci</translation>
+        <translation>Șaptezeci</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="81"/>
         <source>Seventy-one</source>
-        <translation type="unfinished"></translation>
+        <translation>Șaptezeci și unu</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="82"/>
         <source>Seventy-two</source>
-        <translation type="unfinished">Șaptezeci și Doi</translation>
+        <translation>Șaptezeci și Doi</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="83"/>
         <source>Seventy-three</source>
-        <translation type="unfinished"></translation>
+        <translation>Șaptezeci și trei</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="84"/>
         <source>Seventy-four</source>
-        <translation type="unfinished">Șaptezeci și Patru</translation>
+        <translation>Șaptezeci și Patru</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="85"/>
         <source>Seventy-five</source>
-        <translation type="unfinished"></translation>
+        <translation>Șaptezeci și cinci</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="86"/>
         <source>Seventy-six</source>
-        <translation type="unfinished">Șaptezeci și Șase</translation>
+        <translation>Șaptezeci și Șase</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="87"/>
         <source>Seventy-seven</source>
-        <translation type="unfinished"></translation>
+        <translation>Șaptezeci și șapte</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="88"/>
         <source>Seventy-eight</source>
-        <translation type="unfinished">Șaptezeci și Opt</translation>
+        <translation>Șaptezeci și Opt</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="89"/>
         <source>Seventy-nine</source>
-        <translation type="unfinished"></translation>
+        <translation>Șaptezeci și nouă</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="90"/>
         <source>Eighty</source>
-        <translation type="unfinished">Optzeci</translation>
+        <translation>Optzeci</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="91"/>
         <source>Eighty-one</source>
-        <translation type="unfinished"></translation>
+        <translation>Optzeci și unu</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="92"/>
         <source>Eighty-two</source>
-        <translation type="unfinished">Optzeci și Doi</translation>
+        <translation>Optzeci și Doi</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="93"/>
         <source>Eighty-three</source>
-        <translation type="unfinished"></translation>
+        <translation>Optzeci și trei</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="94"/>
         <source>Eighty-four</source>
-        <translation type="unfinished">Optzeci și Patru</translation>
+        <translation>Optzeci și Patru</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="95"/>
         <source>Eighty-five</source>
-        <translation type="unfinished"></translation>
+        <translation>Optzeci și cinci</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="96"/>
         <source>Eighty-six</source>
-        <translation type="unfinished">Optzeci și Șase</translation>
+        <translation>Optzeci și Șase</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="97"/>
         <source>Eighty-seven</source>
-        <translation type="unfinished"></translation>
+        <translation>Optzeci și șapte</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="98"/>
         <source>Eighty-eight</source>
-        <translation type="unfinished">Optzeci și Opt</translation>
+        <translation>Optzeci și Opt</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="99"/>
         <source>Eighty-nine</source>
-        <translation type="unfinished"></translation>
+        <translation>Optzeci și nouă</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="100"/>
         <source>Ninety</source>
-        <translation type="unfinished">Nouăzeci</translation>
+        <translation>Nouăzeci</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="101"/>
         <source>Ninety-one</source>
-        <translation type="unfinished"></translation>
+        <translation>Nouăzeci și unu</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="102"/>
         <source>Ninety-two</source>
-        <translation type="unfinished">Nouăzeci și Doi</translation>
+        <translation>Nouăzeci și Doi</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="103"/>
         <source>Ninety-three</source>
-        <translation type="unfinished"></translation>
+        <translation>Nouăzeci și trei</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="104"/>
         <source>Ninety-four</source>
-        <translation type="unfinished">Nouăzeci și Patru</translation>
+        <translation>Nouăzeci și Patru</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="105"/>
         <source>Ninety-five</source>
-        <translation type="unfinished"></translation>
+        <translation>Nouăzeci și cinci</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="106"/>
         <source>Ninety-six</source>
-        <translation type="unfinished">Nouăzeci și Șase</translation>
+        <translation>Nouăzeci și Șase</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="107"/>
         <source>Ninety-seven</source>
-        <translation type="unfinished"></translation>
+        <translation>Nouăzeci și șapte</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="108"/>
         <source>Ninety-eight</source>
-        <translation type="unfinished">Nouăzeci și Opt</translation>
+        <translation>Nouăzeci și Opt</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="109"/>
         <source>Ninety-nine</source>
-        <translation type="unfinished"></translation>
+        <translation>Nouăzeci și nouă</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="110"/>
         <source>One hundred</source>
-        <translation type="unfinished">O sută</translation>
+        <translation>O sută</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="111"/>
         <source>One hundred and one</source>
-        <translation type="unfinished"></translation>
+        <translation>O sută unu</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="112"/>
         <source>One hundred and Two</source>
-        <translation type="unfinished">O sută Doi</translation>
+        <translation>O sută Doi</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="113"/>
         <source>One hundred and three</source>
-        <translation type="unfinished"></translation>
+        <translation>O sută trei</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="114"/>
         <source>One hundred and four</source>
-        <translation type="unfinished">O sută Patru</translation>
+        <translation>O sută Patru</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="115"/>
         <source>One hundred and five</source>
-        <translation type="unfinished"></translation>
+        <translation>O sută cinci</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="116"/>
         <source>One hundred and Six</source>
-        <translation type="unfinished">O sută Șase</translation>
+        <translation>O sută Șase</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="117"/>
         <source>One hundred and seven</source>
-        <translation type="unfinished"></translation>
+        <translation>O sută șapte</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="118"/>
         <source>One hundred and Eight</source>
-        <translation type="unfinished">O sută Opt</translation>
+        <translation>O sută Opt</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="119"/>
         <source>One hundred and nine</source>
-        <translation type="unfinished"></translation>
+        <translation>O sută nouă</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="120"/>
         <source>One hundred and Ten</source>
-        <translation type="unfinished">O sută Zece</translation>
+        <translation>O sută Zece</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="121"/>
         <source>One hundred and eleven</source>
-        <translation type="unfinished"></translation>
+        <translation>O sută unsprezece</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="122"/>
         <source>One hundred and Twelve</source>
-        <translation type="unfinished">O sută doisprezece</translation>
+        <translation>O sută doisprezece</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="123"/>
         <source>One hundred and thirteen</source>
-        <translation type="unfinished"></translation>
+        <translation>O sută treisprezece</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="124"/>
         <source>One hundred and Fourteen</source>
-        <translation type="unfinished">O sută paisprezece</translation>
+        <translation>O sută paisprezece</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="125"/>
         <source>One hundred and fifteen</source>
-        <translation type="unfinished"></translation>
+        <translation>O sută cincisprezece</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="126"/>
         <source>One hundred and Sixteen</source>
-        <translation type="unfinished">O sută șaisprezece</translation>
+        <translation>O sută șaisprezece</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="127"/>
         <source>One hundred and seventeen</source>
-        <translation type="unfinished"></translation>
+        <translation>O sută șaptesprezece</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="128"/>
         <source>One hundred and Eighteen</source>
-        <translation type="unfinished">O sută optsprezece</translation>
+        <translation>O sută optsprezece</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="129"/>
         <source>One hundred and nineteen</source>
-        <translation type="unfinished"></translation>
+        <translation>O sută nouăsprezece</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="130"/>
         <source>One hundred and Twenty</source>
-        <translation type="unfinished">O suta douazeci</translation>
+        <translation>O suta douazeci</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="131"/>
         <source>One hundred and twenty-one</source>
-        <translation type="unfinished"></translation>
+        <translation>O sută douăzeci și unu</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="132"/>
         <source>One hundred and Twenty-two</source>
-        <translation type="unfinished">O sută douăzeci și doi</translation>
+        <translation>O sută douăzeci și doi</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="133"/>
         <source>One hundred and twenty-three</source>
-        <translation type="unfinished"></translation>
+        <translation>O sută douăzeci și trei</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="134"/>
         <source>One hundred and Twenty-four</source>
-        <translation type="unfinished">O sută douăzeci și patru</translation>
+        <translation>O sută douăzeci și patru</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="135"/>
         <source>One hundred and twenty-five</source>
-        <translation type="unfinished"></translation>
+        <translation>O sută douăzeci și cinci</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="136"/>
         <source>One hundred and Twenty-six</source>
-        <translation type="unfinished">O sută douăzeci și șase</translation>
+        <translation>O sută douăzeci și șase</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="137"/>
         <source>One hundred and twenty-seven</source>
-        <translation type="unfinished"></translation>
+        <translation>O sută douăzeci și șapte</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="138"/>
         <source>One hundred and Twenty-eight</source>
-        <translation type="unfinished">O sută douăzeci și opt</translation>
+        <translation>O sută douăzeci și opt</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="139"/>
         <source>One hundred and Ninety-two</source>
-        <translation type="unfinished"></translation>
+        <translation>Unul sută și nouăzeci și două</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="140"/>
         <source>Two hundred and fifty-six</source>
-        <translation type="unfinished"></translation>
+        <translation>Două sute și cincizeci și șase</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceCpu.cpp" line="296"/>
@@ -2170,47 +2170,47 @@
     <message>
         <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1492"/>
         <source>Model Name</source>
-        <translation type="unfinished"></translation>
+        <translation>Numele modelului</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1496"/>
         <source>Vendor ID</source>
-        <translation type="unfinished"></translation>
+        <translation>ID furnizor</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1500"/>
         <source>Architecture</source>
-        <translation type="unfinished">Arhitectură</translation>
+        <translation>Arhitectură</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1504"/>
         <source>CPU(s)</source>
-        <translation type="unfinished"></translation>
+        <translation>CPU(e)</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1506"/>
         <source>Thread(s)</source>
-        <translation type="unfinished"></translation>
+        <translation>fire</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1515"/>
         <source>L1d cache</source>
-        <translation type="unfinished"></translation>
+        <translation>cache L1d</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1525"/>
         <source>L1i cache</source>
-        <translation type="unfinished"></translation>
+        <translation>cache L1i</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1535"/>
         <source>L2 cache</source>
-        <translation type="unfinished"></translation>
+        <translation>cache L2</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1545"/>
         <source>L3 cache</source>
-        <translation type="unfinished"></translation>
+        <translation>cache L3</translation>
     </message>
 </context>
 <context>
@@ -2360,7 +2360,7 @@
         <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="644"/>
         <location filename="../src/DeviceManager/DeviceMonitor.cpp" line="647"/>
         <source>%1@%2Hz</source>
-        <translation type="unfinished"></translation>
+        <translation>%1@%2Hz</translation>
     </message>
 </context>
 <context>
@@ -2369,12 +2369,12 @@
         <location filename="../src/Widget/GetDriverNameWidget.cpp" line="52"/>
         <location filename="../src/Widget/GetDriverNameWidget.cpp" line="129"/>
         <source>Select a driver for update</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-au găsit driveruri în această carpeta</translation>
     </message>
     <message>
         <location filename="../src/Widget/GetDriverNameWidget.cpp" line="123"/>
         <source>No drivers found in this folder</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-au găsit drivere în această carpeta</translation>
     </message>
 </context>
 <context>
@@ -2442,7 +2442,7 @@
     <message>
         <location filename="../src/Widget/logtreeview.cpp" line="100"/>
         <source>Unavailable</source>
-        <translation type="unfinished"></translation>
+        <translation>Neprezentabil</translation>
     </message>
 </context>
 <context>
@@ -2455,7 +2455,7 @@
     <message>
         <location filename="../src/Widget/logviewitemdelegate.cpp" line="110"/>
         <source>Unavailable</source>
-        <translation type="unfinished"></translation>
+        <translation>Neprezentabil</translation>
     </message>
 </context>
 <context>
@@ -2509,12 +2509,12 @@
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="415"/>
         <source>Hardware</source>
-        <translation type="unfinished"></translation>
+        <translation>Hardware</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="415"/>
         <source>Drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>Driver</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="574"/>
@@ -2561,39 +2561,39 @@
         <location filename="../src/Page/PageDriverBackupInfo.cpp" line="92"/>
         <location filename="../src/Page/PageDriverBackupInfo.cpp" line="104"/>
         <source>Name</source>
-        <translation type="unfinished">Nume</translation>
+        <translation>Nume</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverBackupInfo.cpp" line="93"/>
         <location filename="../src/Page/PageDriverBackupInfo.cpp" line="104"/>
         <source>Current Version</source>
-        <translation type="unfinished"></translation>
+        <translation>Versiunea curentă</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverBackupInfo.cpp" line="93"/>
         <location filename="../src/Page/PageDriverBackupInfo.cpp" line="104"/>
         <source>Driver Platform Version</source>
-        <translation type="unfinished"></translation>
+        <translation>Versiunea platformei driver</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverBackupInfo.cpp" line="94"/>
         <source>Status</source>
-        <translation type="unfinished">Stare</translation>
+        <translation>Stare</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverBackupInfo.cpp" line="94"/>
         <source>Action</source>
-        <translation type="unfinished"></translation>
+        <translation>Acțiune</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverBackupInfo.cpp" line="179"/>
         <source>Backupable Drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>Driver-urile care pot fi salvate</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverBackupInfo.cpp" line="180"/>
         <source>Backed up Drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>Driver-urile salvate</translation>
     </message>
 </context>
 <context>
@@ -2602,7 +2602,7 @@
         <location filename="../src/Page/PageDriverControl.cpp" line="98"/>
         <location filename="../src/Page/PageDriverControl.cpp" line="232"/>
         <source>Updating</source>
-        <translation type="unfinished"></translation>
+        <translation>Actualizare</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="103"/>
@@ -2615,123 +2615,123 @@
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="104"/>
         <source>Next</source>
-        <translation type="unfinished"></translation>
+        <translation>Următorul</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="122"/>
         <source>Warning</source>
-        <translation type="unfinished"></translation>
+        <translation>Avertizare</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="122"/>
         <source>The device will be unavailable after the driver uninstallation</source>
-        <translation type="unfinished"></translation>
+        <translation>Dispozitivul va fi inaccesibil după dezinstalarea driverului</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="126"/>
         <source>Uninstall</source>
         <comment>button</comment>
-        <translation type="unfinished"></translation>
+        <translation>Dezinstalare</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="130"/>
         <source>Uninstalling</source>
-        <translation type="unfinished"></translation>
+        <translation>Se dezinstalează</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="156"/>
         <source>Update successful</source>
-        <translation type="unfinished"></translation>
+        <translation>Actualizarea a eșuat</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="156"/>
         <source>Uninstallation successful</source>
-        <translation type="unfinished"></translation>
+        <translation>Dezinstalarea a eșuat</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="157"/>
         <source>Update failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Actualizarea a eșuat</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="157"/>
         <source>Uninstallation failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Dezinstalarea a eșuat</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="164"/>
         <source>OK</source>
         <comment>button</comment>
-        <translation type="unfinished"></translation>
+        <translation>OK</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="183"/>
         <source>Next</source>
         <comment>button</comment>
-        <translation type="unfinished"></translation>
+        <translation>Următorul</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="204"/>
         <source>The selected folder does not exist, please select again</source>
-        <translation type="unfinished"></translation>
+        <translation>Dosarul selectat nu există, selectați din nou</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="209"/>
         <source>Update</source>
         <comment>button</comment>
-        <translation type="unfinished"></translation>
+        <translation>Actualizare</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="210"/>
         <source>Previous</source>
         <comment>button</comment>
-        <translation type="unfinished"></translation>
+        <translation>Anterior</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="244"/>
         <source>Broken package</source>
-        <translation type="unfinished"></translation>
+        <translation>Pachet defect</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="248"/>
         <source>Unmatched package architecture</source>
-        <translation type="unfinished"></translation>
+        <translation>Arhitectura pachetului nu se potrivește</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="253"/>
         <location filename="../src/Page/PageDriverControl.cpp" line="336"/>
         <source>The selected file does not exist, please select again</source>
-        <translation type="unfinished"></translation>
+        <translation>Fișierul selectat nu există, selectați din nou</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="337"/>
         <source>It is not a driver</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu este un driver</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="338"/>
         <source>Unable to install - no digital signature</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu se poate instala - lipsa semnăturii digitale</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="332"/>
         <source>Unknown error</source>
-        <translation type="unfinished"></translation>
+        <translation>Eroare necunoscută</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="333"/>
         <source>The driver module was not found</source>
-        <translation type="unfinished"></translation>
+        <translation>Modulul driver nu a fost găsit</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="334"/>
         <source>Invalid module format</source>
-        <translation type="unfinished"></translation>
+        <translation>Formatul modulului este invalid</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="335"/>
         <source>The driver module has dependencies</source>
-        <translation type="unfinished"></translation>
+        <translation>Modulul driver are dependențe</translation>
     </message>
 </context>
 <context>
@@ -2741,55 +2741,55 @@
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="126"/>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="139"/>
         <source>Device Name</source>
-        <translation type="unfinished">Nume dispozitiv</translation>
+        <translation>Nume dispozitiv</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="114"/>
         <source>Version Available</source>
-        <translation type="unfinished"></translation>
+        <translation>Versiunea disponibilă</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="115"/>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="128"/>
         <source>Size</source>
-        <translation type="unfinished">Mărime</translation>
+        <translation>Mărime</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="116"/>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="129"/>
         <source>Status</source>
-        <translation type="unfinished">Stare</translation>
+        <translation>Stare</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="117"/>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="130"/>
         <source>Action</source>
-        <translation type="unfinished"></translation>
+        <translation>Acțiune</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="127"/>
         <source>New Version</source>
-        <translation type="unfinished"></translation>
+        <translation>Versiune nouă</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="139"/>
         <source>Current Version</source>
-        <translation type="unfinished"></translation>
+        <translation>Versiunea curentă</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="223"/>
         <source>Missing drivers (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Driveruri lipsă (%1)</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="224"/>
         <source>Outdated drivers (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Driveruri arhivate (%1)</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverInstallInfo.cpp" line="225"/>
         <source>Up-to-date drivers (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Driveruri actualizate (%1)</translation>
     </message>
 </context>
 <context>
@@ -2799,7 +2799,7 @@
         <location filename="../src/Page/PageDriverManager.cpp" line="111"/>
         <location filename="../src/Page/PageDriverManager.cpp" line="483"/>
         <source>Driver Install</source>
-        <translation type="unfinished"></translation>
+        <translation>Instalare driver</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverManager.cpp" line="95"/>
@@ -2807,23 +2807,23 @@
         <location filename="../src/Page/PageDriverManager.cpp" line="112"/>
         <location filename="../src/Page/PageDriverManager.cpp" line="485"/>
         <source>Driver Backup</source>
-        <translation type="unfinished"></translation>
+        <translation>Backup driver</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverManager.cpp" line="113"/>
         <location filename="../src/Page/PageDriverManager.cpp" line="487"/>
         <source>Driver Restore</source>
-        <translation type="unfinished"></translation>
+        <translation>Restaurare driver</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverManager.cpp" line="629"/>
         <source>OK</source>
-        <translation type="unfinished"></translation>
+        <translation>OK</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverManager.cpp" line="630"/>
         <source>Feedback</source>
-        <translation type="unfinished"></translation>
+        <translation>Feedback</translation>
     </message>
 </context>
 <context>
@@ -2831,37 +2831,37 @@
     <message>
         <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="93"/>
         <source>You do not have any drivers to restore, please backup first</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu aveți niciun driver de restaurat, vă rugăm să faceți un backup înainte</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="96"/>
         <source>Go to Backup Driver</source>
-        <translation type="unfinished"></translation>
+        <translation>Mergeți la Backup Driver</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="122"/>
         <source>Name</source>
-        <translation type="unfinished">Nume</translation>
+        <translation>Nume</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="123"/>
         <source>Current Version</source>
-        <translation type="unfinished"></translation>
+        <translation>Versiunea curentă</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="124"/>
         <source>Backup Version</source>
-        <translation type="unfinished"></translation>
+        <translation>Versiunea de backup</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="125"/>
         <source>Action</source>
-        <translation type="unfinished"></translation>
+        <translation>Acțiune</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="167"/>
         <source>Restorable Drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>Driveruri restorabile</translation>
     </message>
 </context>
 <context>
@@ -2884,17 +2884,17 @@
     <message>
         <location filename="../src/Page/PageListView.cpp" line="111"/>
         <source>Driver Install</source>
-        <translation type="unfinished"></translation>
+        <translation>Instalare driver</translation>
     </message>
     <message>
         <location filename="../src/Page/PageListView.cpp" line="111"/>
         <source>Driver Backup</source>
-        <translation type="unfinished"></translation>
+        <translation>Backup driver</translation>
     </message>
     <message>
         <location filename="../src/Page/PageListView.cpp" line="111"/>
         <source>Driver Restore</source>
-        <translation type="unfinished"></translation>
+        <translation>Restaurare driver</translation>
     </message>
 </context>
 <context>
@@ -2904,21 +2904,21 @@
         <location filename="../src/Page/PageMultiInfo.cpp" line="169"/>
         <location filename="../src/Page/PageMultiInfo.cpp" line="177"/>
         <source>Storage</source>
-        <translation type="unfinished">Stocare</translation>
+        <translation>Stocare</translation>
     </message>
     <message>
         <location filename="../src/Page/PageMultiInfo.cpp" line="130"/>
         <location filename="../src/Page/PageMultiInfo.cpp" line="169"/>
         <location filename="../src/Page/PageMultiInfo.cpp" line="177"/>
         <source>Memory</source>
-        <translation type="unfinished">Memorie</translation>
+        <translation>Memorie</translation>
     </message>
     <message>
         <location filename="../src/Page/PageMultiInfo.cpp" line="130"/>
         <location filename="../src/Page/PageMultiInfo.cpp" line="169"/>
         <location filename="../src/Page/PageMultiInfo.cpp" line="177"/>
         <source>Monitor</source>
-        <translation type="unfinished">Monitor</translation>
+        <translation>Monitor</translation>
     </message>
     <message>
         <location filename="../src/Page/PageMultiInfo.cpp" line="211"/>
@@ -2933,17 +2933,17 @@
     <message>
         <location filename="../src/Page/PageMultiInfo.cpp" line="219"/>
         <source>Failed to disable it: unable to get the device SN</source>
-        <translation type="unfinished"></translation>
+        <translation>Eșec la dezactivare: imposibil de obținut seria dispozitivului</translation>
     </message>
     <message>
         <location filename="../src/Page/PageMultiInfo.cpp" line="241"/>
         <source>Update Drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>Actualizare driver</translation>
     </message>
     <message>
         <location filename="../src/Page/PageMultiInfo.cpp" line="259"/>
         <source>Uninstall Drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>Dezinstalare driver</translation>
     </message>
 </context>
 <context>
@@ -2995,17 +2995,17 @@
     <message>
         <location filename="../src/Page/PageSingleInfo.cpp" line="46"/>
         <source>Update drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>Actualizare driver</translation>
     </message>
     <message>
         <location filename="../src/Page/PageSingleInfo.cpp" line="47"/>
         <source>Uninstall drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>Dezinstalare driver</translation>
     </message>
     <message>
         <location filename="../src/Page/PageSingleInfo.cpp" line="48"/>
         <source>Allow it to wake the computer</source>
-        <translation type="unfinished"></translation>
+        <translation>Permite-i să îl trezească pe computer</translation>
     </message>
     <message>
         <location filename="../src/Page/PageSingleInfo.cpp" line="206"/>
@@ -3016,7 +3016,7 @@
         <location filename="../src/Page/PageSingleInfo.cpp" line="292"/>
         <location filename="../src/Page/PageSingleInfo.cpp" line="309"/>
         <source>Failed to disable it: unable to get the device SN</source>
-        <translation type="unfinished"></translation>
+        <translation>Eșec la dezactivare: imposibil de obținut seria dispozitivului</translation>
     </message>
     <message>
         <location filename="../src/Page/PageSingleInfo.cpp" line="296"/>
@@ -3031,12 +3031,12 @@
     <message>
         <location filename="../src/Page/PageSingleInfo.cpp" line="328"/>
         <source>Update Drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>Actualizare driver</translation>
     </message>
     <message>
         <location filename="../src/Page/PageSingleInfo.cpp" line="345"/>
         <source>Uninstall Drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>Dezinstalare driver</translation>
     </message>
 </context>
 <context>
@@ -3108,18 +3108,18 @@
     <message>
         <location filename="../src/Page/PageDriverManager.cpp" line="627"/>
         <source>Driver restore failed!</source>
-        <translation type="unfinished"></translation>
+        <translation>Restaurarea driverele a eșuat!</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverManager.cpp" line="623"/>
         <location filename="../src/Widget/BtnLabel.cpp" line="35"/>
         <source>Please try again or give us feedback</source>
-        <translation type="unfinished"></translation>
+        <translation>Vă rugăm încercați din nou sau oferiți-ne feedback</translation>
     </message>
     <message>
         <location filename="../src/Widget/BtnLabel.cpp" line="41"/>
         <source>Driver backup failed!</source>
-        <translation type="unfinished"></translation>
+        <translation>Backup-ul driverele a eșuat!</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1563"/>
@@ -3358,186 +3358,186 @@
     <message>
         <location filename="../src/main.cpp" line="177"/>
         <source>New drivers available! Install or update them now.</source>
-        <translation type="unfinished"></translation>
+        <translation>Sunt disponibile drivere noi! Instalați-le sau actualizați-le acum.</translation>
     </message>
     <message>
         <location filename="../src/main.cpp" line="178"/>
         <source>View</source>
-        <translation type="unfinished"></translation>
+        <translation>Vizualizare</translation>
     </message>
     <message>
         <location filename="../src/Widget/GetDriverPathWidget.cpp" line="14"/>
         <source>Include subfolders</source>
-        <translation type="unfinished"></translation>
+        <translation>Includeți subfoldere</translation>
     </message>
     <message>
         <location filename="../src/Widget/GetDriverPathWidget.cpp" line="55"/>
         <source>Search for drivers in this path</source>
-        <translation type="unfinished"></translation>
+        <translation>Căutați drivere în acest folder</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="97"/>
         <source>%1 driver updates available</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 actualizări de drivere disponibile</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="103"/>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="373"/>
         <source>Time checked: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Timp verificat: %1</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="153"/>
         <source>Downloading drivers for %1...</source>
-        <translation type="unfinished"></translation>
+        <translation>Descarcare drivere pentru %1...</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="155"/>
         <source>Download speed: %1 Downloaded %2/%3</source>
-        <translation type="unfinished"></translation>
+        <translation>Viteza de descărcare: %1 Descărcat %2/%3</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="201"/>
         <source>Installing drivers for %1...</source>
-        <translation type="unfinished"></translation>
+        <translation>Instalare drivere pentru %1...</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="243"/>
         <source>%1 drivers installed, %2 drivers failed</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 drivere instalate, %2 drivere eșuate</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="245"/>
         <source>%1 drivers installed</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 drivere instalate</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="285"/>
         <source>Failed to install drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>Eșec instalarea drivere</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="327"/>
         <source>Network error. Reconnecting...</source>
-        <translation type="unfinished"></translation>
+        <translation>Eroare de rețea. Reconectare...</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="329"/>
         <source>Download speed: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Viteza de descărcare: %1</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="370"/>
         <source>Your drivers are up to date</source>
-        <translation type="unfinished"></translation>
+        <translation>Driverele dvs. sunt la zi</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="460"/>
         <source>All drivers have been backed up</source>
-        <translation type="unfinished"></translation>
+        <translation>Toate driverele au fost salvate</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="462"/>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="504"/>
         <source>A total of %1 drivers, of which %2 have been backed up</source>
-        <translation type="unfinished"></translation>
+        <translation>Un total de %1 drivere, dintre care %2 au fost salvate</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="500"/>
         <source>You have %1 drivers that can be backed up, it is recommended to do so immediately</source>
-        <translation type="unfinished"></translation>
+        <translation>Aveți %1 drivere care pot fi salvate; este recomandat să faceți acest lucru imediat</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="503"/>
         <source>You have %1 drivers that can be backed up</source>
-        <translation type="unfinished"></translation>
+        <translation>Aveți %1 drivere care pot fi salvate</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="548"/>
         <source>Backing up the %1 driver, a total of %2 drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>Se salvează driverul %1, un total de %2 drivere</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="549"/>
         <source>Backing up: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Se salvează: %1</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="587"/>
         <source>%1 drivers backed up, %2 drivers failed</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 drivere salvate, %2 drivere eșuate</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="589"/>
         <source>Failed to backup drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>Eșecul backup-ului drivere</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="591"/>
         <source>%1 drivers backed up</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 drivere salvate</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="630"/>
         <source>You have %1 drivers that can be restored</source>
-        <translation type="unfinished"></translation>
+        <translation>Ai %1 drivere care pot fi restaurate</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="631"/>
         <source>Please select a driver to restore</source>
-        <translation type="unfinished"></translation>
+        <translation>Vă rugăm să selectați un driver pentru a-l restaura</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="661"/>
         <source>Driver is restoring...</source>
-        <translation type="unfinished"></translation>
+        <translation>Driverul se restaură...</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="662"/>
         <source>Restoring: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Restaurare: %1</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="805"/>
         <source>reboot</source>
-        <translation type="unfinished"></translation>
+        <translation>reboot</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="806"/>
         <source>Please %1 for the installed drivers to take effect</source>
-        <translation type="unfinished"></translation>
+        <translation>Vă rugăm să %1 pentru ca driverele instalate să fie active</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="814"/>
         <source>View backup path</source>
-        <translation type="unfinished"></translation>
+        <translation>Vizualizare cale de backup</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="827"/>
         <source>Backup All</source>
-        <translation type="unfinished"></translation>
+        <translation>Backup Toate</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="809"/>
         <location filename="../src/Widget/DriverScanWidget.cpp" line="283"/>
         <source>submit feedback</source>
-        <translation type="unfinished"></translation>
+        <translation>trimiteți feedback</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="810"/>
         <source>Please try again or %1 to us</source>
-        <translation type="unfinished"></translation>
+        <translation>Vă rugăm să încercați din nou sau %1 ne</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="817"/>
         <source>Install All</source>
-        <translation type="unfinished"></translation>
+        <translation>Instalare Toate</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="822"/>
         <location filename="../src/Widget/DriverScanWidget.cpp" line="287"/>
         <source>Scan Again</source>
-        <translation type="unfinished"></translation>
+        <translation>Scanează din nou</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="832"/>
@@ -3547,45 +3547,45 @@
     <message>
         <location filename="../src/Widget/DriverScanWidget.cpp" line="66"/>
         <source>Scanning hardware device drivers, please wait...</source>
-        <translation type="unfinished"></translation>
+        <translation>Scanează driverele hardware, vă rugăm așteptați...</translation>
     </message>
     <message>
         <location filename="../src/Widget/DriverScanWidget.cpp" line="74"/>
         <location filename="../src/Widget/DriverScanWidget.cpp" line="354"/>
         <source>Scanning %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Scanează %1</translation>
     </message>
     <message>
         <location filename="../src/Widget/DriverScanWidget.cpp" line="130"/>
         <source>Scan failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Scanează eșuat</translation>
     </message>
     <message>
         <location filename="../src/Widget/DriverScanWidget.cpp" line="188"/>
         <source>Network unavailable</source>
-        <translation type="unfinished"></translation>
+        <translation>Rețea inutilizabilă</translation>
     </message>
     <message>
         <location filename="../src/Widget/DriverScanWidget.cpp" line="192"/>
         <source>Please check your network connection</source>
-        <translation type="unfinished"></translation>
+        <translation>Vă rugăm să verificați conexiunea la rețea</translation>
     </message>
     <message>
         <location filename="../src/Widget/DriverScanWidget.cpp" line="284"/>
         <source>Please scan again or %1 to us</source>
-        <translation type="unfinished"></translation>
+        <translation>Vă rugăm să scanează din nou sau %1 ne</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="696"/>
         <source>You are installing a driver, which will be interrupted if you exit.</source>
-        <translation type="unfinished"></translation>
+        <translation>Instalați un driver, care va fi întrerupt dacă ieșiți.</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="697"/>
         <location filename="../src/Page/MainWindow.cpp" line="710"/>
         <location filename="../src/Page/MainWindow.cpp" line="723"/>
         <source>Are you sure you want to exit?</source>
-        <translation type="unfinished"></translation>
+        <translation>Sunteți sigur(ă) că doriți să ieșiți?</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="700"/>
@@ -3593,7 +3593,7 @@
         <location filename="../src/Page/MainWindow.cpp" line="726"/>
         <source>Exit</source>
         <comment>button</comment>
-        <translation type="unfinished"></translation>
+        <translation>Ieșire</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="701"/>
@@ -3606,143 +3606,143 @@
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="709"/>
         <source>You are backing up drivers, which will be interrupted if you exit.</source>
-        <translation type="unfinished"></translation>
+        <translation>Salvați drivere, care va fi întrerupt dacă ieșiți.</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="722"/>
         <source>You are restoring drivers, which will be interrupted if you exit.</source>
-        <translation type="unfinished"></translation>
+        <translation>Restaurați drivere, care va fi întrerupt dacă ieșiți.</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="58"/>
         <source>Bluetooth adapter</source>
-        <translation type="unfinished"></translation>
+        <translation>Adapter Bluetooth</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="59"/>
         <location filename="../src/Tool/commontools.cpp" line="66"/>
         <source>Imaging device</source>
-        <translation type="unfinished"></translation>
+        <translation>Dispozitiv de imagine</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="60"/>
         <source>Display adapter</source>
-        <translation type="unfinished"></translation>
+        <translation>Adapter de afișare</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="62"/>
         <source>Sound card</source>
-        <translation type="unfinished"></translation>
+        <translation>Placă de sunet</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="64"/>
         <source>Network adapter</source>
-        <translation type="unfinished"></translation>
+        <translation>Adapter de rețea</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="68"/>
         <source>Wireless network adapter</source>
-        <translation type="unfinished"></translation>
+        <translation>Adapter de rețea wireless</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="88"/>
         <source>Installation successful</source>
-        <translation type="unfinished"></translation>
+        <translation>Instalare reușită</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="89"/>
         <source>Installation failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Instalare eșuată</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="90"/>
         <source>Downloading</source>
-        <translation type="unfinished"></translation>
+        <translation>Descărcare</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="91"/>
         <source>Installing</source>
-        <translation type="unfinished"></translation>
+        <translation>Instalare</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="92"/>
         <source>Not installed</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu este instalat</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="93"/>
         <source>Out-of-date</source>
-        <translation type="unfinished"></translation>
+        <translation>Veche</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="94"/>
         <source>Waiting</source>
-        <translation type="unfinished"></translation>
+        <translation>Așteptare</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="95"/>
         <source>Not backed up</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu este salvat</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="96"/>
         <source>Backing up</source>
-        <translation type="unfinished"></translation>
+        <translation>Se salvează</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="97"/>
         <source>Backup failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Salvare eșuată</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="98"/>
         <source>Backup successful</source>
-        <translation type="unfinished"></translation>
+        <translation>Salvare reușită</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="99"/>
         <source>Restoring</source>
-        <translation type="unfinished"></translation>
+        <translation>Restaurare</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="103"/>
         <source>Unknown error</source>
-        <translation type="unfinished"></translation>
+        <translation>Eroare necunoscută</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="104"/>
         <source>Network error</source>
-        <translation type="unfinished"></translation>
+        <translation>Eroare de rețea</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="105"/>
         <source>Canceled</source>
-        <translation type="unfinished"></translation>
+        <translation>Anulat</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="106"/>
         <source>Failed to get driver files</source>
-        <translation type="unfinished"></translation>
+        <translation>Eșec la obținerea fișierelor de driver</translation>
     </message>
     <message>
         <location filename="../src/Widget/driveritem.cpp" line="235"/>
         <source>Update</source>
-        <translation type="unfinished"></translation>
+        <translation>Actualizare</translation>
     </message>
     <message>
         <location filename="../src/Widget/driveritem.cpp" line="240"/>
         <source>Backup</source>
-        <translation type="unfinished"></translation>
+        <translation>Salvare</translation>
     </message>
     <message>
         <location filename="../src/Widget/driveritem.cpp" line="245"/>
         <source>Restore</source>
-        <translation type="unfinished"></translation>
+        <translation>Restaurare</translation>
     </message>
     <message>
         <location filename="../src/Widget/driveritem.cpp" line="231"/>
         <source>Install</source>
-        <translation type="unfinished"></translation>
+        <translation>Instalare</translation>
     </message>
 </context>
 <context>
@@ -3766,17 +3766,17 @@
     <message>
         <location filename="../src/Widget/TableWidget.cpp" line="37"/>
         <source>Update drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>Actualizare driver</translation>
     </message>
     <message>
         <location filename="../src/Widget/TableWidget.cpp" line="38"/>
         <source>Uninstall drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>Dezinstalare driver</translation>
     </message>
     <message>
         <location filename="../src/Widget/TableWidget.cpp" line="39"/>
         <source>Allow it to wake the computer</source>
-        <translation type="unfinished"></translation>
+        <translation>Permite-i să îl trezească pe computer</translation>
     </message>
     <message>
         <location filename="../src/Widget/TableWidget.cpp" line="214"/>
@@ -3810,7 +3810,7 @@
     <message>
         <location filename="../src/Widget/TextBrowser.cpp" line="243"/>
         <source>Unavailable</source>
-        <translation type="unfinished"></translation>
+        <translation>Neprezentabil</translation>
     </message>
 </context>
 <context>
@@ -3818,7 +3818,7 @@
     <message>
         <location filename="../src/Widget/UrlChooserEdit.cpp" line="89"/>
         <source>Select a local folder please</source>
-        <translation type="unfinished"></translation>
+        <translation>Selectați, vă rog, o carpeta locală</translation>
     </message>
 </context>
 <context>
