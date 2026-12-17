@@ -500,7 +500,22 @@ void CmdTool::loadDmesgInfo(const QString &debugfile)
     // 获取显存大小信息
     QMap<QString, QString> mapInfo;
     QStringList lines = deviceInfo.split("\n");
+    const bool isSpecialVRAM = Common::curVRAMType == Common::kSpecialVRAMType1;
+    bool hasCustomVRAMSize = false;
+    QRegularExpression regCustom(".*([0-9a-z]{4}:[0-9a-z]{2}:[0-9a-z]{2}\\.[0-9]{1}):.*Video RAM[^0-9]*([0-9]+)[\\s]{0,1}M.*");
     foreach (const QString &line, lines) {
+        if (isSpecialVRAM && regCustom.match(line).hasMatch()) {
+            qCDebug(appLog) << "Found custom Video RAM info in dmesg:" << line;
+            double size = regCustom.match(line).captured(2).toDouble();
+            QString sizeS = QString("%1GB").arg(size / 1024);
+            mapInfo["Size"] = regCustom.match(line).captured(1) + "=" + sizeS;
+            hasCustomVRAMSize = true;
+            continue;
+        }
+
+        if (hasCustomVRAMSize)
+            continue;
+
         // DeviceCdrom m_HwinfoToLshw 值为0000:01:00.0 此处同步修改,否则显存大小无法显示
         QRegularExpression reg(".*([0-9a-z]{4}:[0-9a-z]{2}:[0-9a-z]{2}.[0-9]{1}):.*VRAM([=:]{1}) ([0-9]*)[\\s]{0,1}M.*");
         if (reg.match(line).hasMatch()) {
