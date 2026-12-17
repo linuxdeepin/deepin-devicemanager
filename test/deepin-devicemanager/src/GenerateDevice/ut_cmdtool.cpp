@@ -35,6 +35,7 @@
 #include "CmdTool.h"
 #include "DeviceManager.h"
 #include "DBusInterface.h"
+#include "commonfunction.h"
 #include "ut_Head.h"
 #include "stub.h"
 
@@ -902,6 +903,44 @@ TEST_F(UT_CmdTool, loadDmesgInfo_jjwVramSpecial)
 
     // Assert: null=4GB
     EXPECT_EQ(QString("null=4GB"), m_cmdTool->m_cmdInfo["dmesg"][0]["Size"]);
+}
+
+TEST_F(UT_CmdTool, loadDmesgInfo_specialVramType1)
+{
+    // Arrange: 特殊机型(X5d G1d, specialVRAMType=1) 从 Video RAM 字段解析显存
+    struct VramTypeGuard {
+        Common::SpecialVRAMType saved = Common::curVRAMType;
+        ~VramTypeGuard() { Common::curVRAMType = saved; }
+    } guard;
+    Stub stub;
+    stub.set(ADDR(CmdTool, getDeviceInfo), ut_ct_getDeviceInfo);
+    ut_ct_payload = "[   12.345] 0000:01:00.0: Video RAM: 2048M\n";
+    Common::curVRAMType = Common::kSpecialVRAMType1;
+
+    // Act
+    m_cmdTool->loadDmesgInfo("dmesg.txt");
+
+    // Assert: 2048M→2GB
+    EXPECT_EQ(QString("0000:01:00.0=2GB"), m_cmdTool->m_cmdInfo["dmesg"][0]["Size"]);
+}
+
+TEST_F(UT_CmdTool, loadDmesgInfo_normalVramIgnoresVideoRamField)
+{
+    // Arrange: 普通机型不启用 Video RAM 定制解析
+    struct VramTypeGuard {
+        Common::SpecialVRAMType saved = Common::curVRAMType;
+        ~VramTypeGuard() { Common::curVRAMType = saved; }
+    } guard;
+    Stub stub;
+    stub.set(ADDR(CmdTool, getDeviceInfo), ut_ct_getDeviceInfo);
+    ut_ct_payload = "[   12.345] 0000:01:00.0: Video RAM: 2048M\n";
+    Common::curVRAMType = Common::kNormalVRAMType;
+
+    // Act
+    m_cmdTool->loadDmesgInfo("dmesg.txt");
+
+    // Assert: 不产生 Size 记录
+    EXPECT_FALSE(m_cmdTool->m_cmdInfo["dmesg"][0].contains("Size"));
 }
 
 // void loadHciconfigInfo(const QString &debugfile);
