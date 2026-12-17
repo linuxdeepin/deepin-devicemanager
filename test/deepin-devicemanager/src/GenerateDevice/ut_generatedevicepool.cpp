@@ -298,8 +298,9 @@ TEST_F(UT_GenerateDevicePool, GenerateDevice_Twice_RerunsDispatch)
     pool.generateDevice();
     // Assert
     EXPECT_EQ(pool.m_FinishedGenerator, 0);
-    EXPECT_GE(s_factoryCalls - callsAfterFirst, 17); // 第二轮 16 任务 + others
+    // waitForDone before assertion: 16 async tasks must complete before counting
     QThreadPool::globalInstance()->waitForDone();
+    EXPECT_GE(s_factoryCalls - callsAfterFirst, 17); // 第二轮 16 任务 + others
     s_factoryNext = nullptr; // run() 内部已 delete, 置空防止悬垂
 }
 
