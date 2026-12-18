@@ -101,6 +101,17 @@ include_directories(${CMAKE_CURRENT_LIST_DIR}/src/DDLog/)
 file(GLOB_RECURSE SRC_CPP ${CMAKE_CURRENT_LIST_DIR}/src/*.cpp ${CMAKE_CURRENT_LIST_DIR}/3rdparty/*.cpp)
 file(GLOB_RECURSE SRC_H ${CMAKE_CURRENT_LIST_DIR}/src/*.h ${CMAKE_CURRENT_LIST_DIR}/3rdparty/*.h)
 
+# 静态截图钩子（调试/验证用，DM_SHOT / DM_SHOT_DIR 环境变量门控，见 src/Tool/shot_hook.h）
+# 显式列出而非依赖 GLOB：改 CMakeLists 会触发已有 build 目录自动 reconfigure，
+# 避免新增文件时 GLOB 不刷新导致 undefined reference
+# 发布打包可用 -DENABLE_SHOT_HOOK=OFF 完全去掉（此时为死代码零残留）
+option(ENABLE_SHOT_HOOK "Enable env-gated static screenshot hook (debug/verification only)" ON)
+if(ENABLE_SHOT_HOOK)
+    add_definitions(-DENABLE_SHOT_HOOK)
+    list(APPEND SRC_CPP ${CMAKE_CURRENT_LIST_DIR}/src/Tool/shot_hook.cpp)
+    list(APPEND SRC_H ${CMAKE_CURRENT_LIST_DIR}/src/Tool/shot_hook.h)
+endif()
+
 # Define Qt components
 set(QT_COMPONENTS
     Gui

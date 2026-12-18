@@ -46,6 +46,10 @@
 #include <QRegularExpression>
 #include <QtConcurrent/QtConcurrent>
 
+#ifdef ENABLE_SHOT_HOOK
+#include "shot_hook.h"   // 静态截图钩子（DM_SHOT / DM_SHOT_DIR，未设置时为空操作）
+#endif
+
 DWIDGET_USE_NAMESPACE
 using namespace DDLog;
 // 主界面需要的一些宏定义
@@ -145,6 +149,11 @@ MainWindow::MainWindow(QWidget *parent)
         qCDebug(appLog) << "MainWindow finishedReadFilePool triggered";
         refreshDataBaseLater();
     });
+
+#ifdef ENABLE_SHOT_HOOK
+    // 静态截图钩子：环境变量未设置时直接返回，不影响正常运行
+    ShotHook::arm(this);
+#endif
 }
 void MainWindow::refreshDataBaseLater()
 {
