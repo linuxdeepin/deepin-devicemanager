@@ -205,6 +205,13 @@ bool DeviceStorage::setHwinfoInfo(const QMap<QString, QString> &mapInfo)
         m_Interface.replace("Controller", "");
         m_Interface.replace("controller", "");
     }
+    // 部分存储设备 hwinfo 没有找到父设备
+    if (!mapInfo.contains("Attached to") && m_Interface.isEmpty()) {
+        if (mapInfo.contains("SysFS Device Link") && mapInfo.contains("Driver")) {
+            if (mapInfo["SysFS Device Link"].contains("ata") && mapInfo["Driver"].contains("ahci"))
+                m_Interface = "SATA";
+        }
+    }
 
     setAttribute(mapInfo, "Revision", m_Version);
     setAttribute(mapInfo, "Hardware Class", m_Description);
