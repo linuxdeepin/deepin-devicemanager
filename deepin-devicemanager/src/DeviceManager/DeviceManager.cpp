@@ -16,6 +16,7 @@
 // 其它头文件
 #include "DeviceCpu.h"
 #include "DeviceGpu.h"
+#include "DeviceNpu.h"
 #include "DeviceStorage.h"
 #include "DeviceMemory.h"
 #include "DeviceMonitor.h"
@@ -110,6 +111,9 @@ void DeviceManager::clear()
     foreach (auto device, m_ListDeviceGPU)
         delete device;
 
+    foreach (auto device, m_ListDeviceNpu)
+        delete device;
+
     foreach (auto device, m_ListDeviceMemory)
         delete device;
 
@@ -133,6 +137,7 @@ void DeviceManager::clear()
     m_ListDeviceNetwork.clear();
     m_ListDeviceBios.clear();
     m_ListDeviceGPU.clear();
+    m_ListDeviceNpu.clear();
     m_ListDeviceMemory.clear();
     m_ListDeviceCPU.clear();
     m_DeviceClassMap.clear();
@@ -189,6 +194,12 @@ const QList<QPair<QString, QString>> &DeviceManager::getDeviceTypes()
     if (m_ListDeviceGPU.size() > 0) {
         qCDebug(appLog) << "Adding Display Adapter information";
         m_ListDeviceType.append(QPair<QString, QString>(tr("Display Adapter"), "displayadapter##GPU"));
+        addSeperator = true;
+    }
+
+    if (m_ListDeviceNpu.size() > 0) {
+        qCDebug(appLog) << "Adding NPU information";
+        m_ListDeviceType.append(QPair<QString, QString>(tr("NPU"), "npu##NPU"));
         addSeperator = true;
     }
 
@@ -297,6 +308,7 @@ void DeviceManager::setDeviceListClass()
     m_DeviceClassMap[tr("Motherboard")] =  m_ListDeviceBios;
     m_DeviceClassMap[tr("Memory")]  =  m_ListDeviceMemory;
     m_DeviceClassMap[tr("Display Adapter")] =  m_ListDeviceGPU;
+    m_DeviceClassMap[tr("NPU")] =  m_ListDeviceNpu;
     m_DeviceClassMap[tr("Sound Adapter")] =  m_ListDeviceAudio;
     m_DeviceClassMap[tr("Storage")]  =  m_ListDeviceStorage;
     m_DeviceClassMap[tr("Other PCI Devices")] =  m_ListDeviceOtherPCI;
@@ -351,6 +363,7 @@ QString DeviceManager::convertDeviceTomlClassName(DeviceType deviceType)
     if (deviceType == DT_Print)     {return "tomlPrinter";}
     if (deviceType == DT_Image)     {return "tomlCamera";}
     if (deviceType == DT_Others)    {return "tomlOtherDevices";}
+    if (deviceType == DT_Npu)       {return "tomlNpu";}
     return "";
 }
 
@@ -376,6 +389,7 @@ QList<DeviceBaseInfo *> *DeviceManager::convertDeviceListAddr(DeviceType deviceT
     if (deviceType == DT_Print)     {return &m_ListDevicePrint;}
     if (deviceType == DT_Image)     {return &m_ListDeviceImage;}
     if (deviceType == DT_Others)    {return &m_ListDeviceOthers;}
+    if (deviceType == DT_Npu)       {return &m_ListDeviceNpu;}
     return &m_ListDeviceOthers;
 }
 QList<DeviceBaseInfo *> DeviceManager::convertDeviceList(DeviceType deviceType)
@@ -400,6 +414,7 @@ QList<DeviceBaseInfo *> DeviceManager::convertDeviceList(DeviceType deviceType)
     if (deviceType == DT_Print)     {return m_ListDevicePrint;}
     if (deviceType == DT_Image)     {return m_ListDeviceImage;}
     if (deviceType == DT_Others)    {return m_ListDeviceOthers;}
+    if (deviceType == DT_Npu)       {return m_ListDeviceNpu;}
 
     return QList<DeviceBaseInfo *>();
 }
@@ -426,6 +441,7 @@ DeviceBaseInfo *DeviceManager::createDevice(DeviceType deviceType)
     if (deviceType == DT_Print)     {vTemp = new DevicePrint();  return vTemp;}
     if (deviceType == DT_Image)     {vTemp = new DeviceImage();  return vTemp;}
     if (deviceType == DT_Others)    {vTemp = new DeviceOthers();  return vTemp;}
+    if (deviceType == DT_Npu)       {vTemp = new DeviceNpu();  return vTemp;}
     return vTemp;
 }
 
@@ -512,6 +528,10 @@ TomlFixMethod DeviceManager::tomlDeviceMapSet(DeviceType deviceType,  DeviceBase
         DevicePower *tomldevice = dynamic_cast<DevicePower *>(device);
         (TOML_Del == tomldevice->setInfoFromTomlBase(mapInfo)) ? ret = TOML_Del : ret = tomldevice->setInfoFromTomlOneByOne(mapInfo);
     } break;
+    case DT_Npu: {
+        DeviceNpu *tomldevice = dynamic_cast<DeviceNpu *>(device);
+        ret = tomldevice->setInfoFromTomlOneByOne(mapInfo);
+    } break;
     }
     return ret;
 }
@@ -594,6 +614,10 @@ QString DeviceManager::tomlDeviceReadKeyValue(DeviceType deviceType, DeviceBaseI
     };
     case DT_Power: {
         DevicePower *tomldevice = dynamic_cast<DevicePower *>(device);
+        return tomldevice->readDeviceInfoKeyValue(key);
+    };
+    case DT_Npu: {
+        DeviceNpu *tomldevice = dynamic_cast<DeviceNpu *>(device);
         return tomldevice->readDeviceInfoKeyValue(key);
     };
     }
@@ -1094,6 +1118,12 @@ void DeviceManager::addGpuDevice(DeviceGpu *const device)
     // qCDebug(appLog) << "Adding GPU device";
     // 添加显示适配器
     m_ListDeviceGPU.append(device);
+}
+
+void DeviceManager::addNpuDevice(DeviceNpu *const device)
+{
+    // 添加 NPU 设备
+    m_ListDeviceNpu.append(device);
 }
 
 void DeviceManager::setGpuInfoFromLshw(const QMap<QString, QString> &mapInfo)
@@ -1784,6 +1814,7 @@ bool DeviceManager::exportToTxt(const QString &filePath)
     EXPORT_TO_TXT(out, m_ListDeviceMemory, QObject::tr("Memory"), QObject::tr("No memory found"));
     EXPORT_TO_TXT(out, m_ListDeviceStorage, QObject::tr("Storage"), QObject::tr("No disk found"));
     EXPORT_TO_TXT(out, m_ListDeviceGPU, QObject::tr("Display Adapter"), QObject::tr("No GPU found"));
+    EXPORT_TO_TXT(out, m_ListDeviceNpu, QObject::tr("NPU"), QObject::tr("No NPU found"));
     EXPORT_TO_TXT(out, m_ListDeviceMonitor, QObject::tr("Monitor"), QObject::tr("No monitor found"));
     EXPORT_TO_TXT(out, m_ListDeviceNetwork, QObject::tr("Network Adapter"), QObject::tr("No network adapter found"));
     EXPORT_TO_TXT(out, m_ListDeviceAudio, QObject::tr("Sound Adapter"), QObject::tr("No audio device found"));
@@ -1813,6 +1844,7 @@ bool DeviceManager::exportToXlsx(const QString &filePath)
     EXPORT_TO_XLSX(xlsx, boldFont, m_ListDeviceMemory, QObject::tr("Memory"), QObject::tr("No memory found"));
     EXPORT_TO_XLSX(xlsx, boldFont, m_ListDeviceStorage, QObject::tr("Storage"), QObject::tr("No disk found"));
     EXPORT_TO_XLSX(xlsx, boldFont, m_ListDeviceGPU, QObject::tr("Display Adapter"), QObject::tr("No GPU found"));
+    EXPORT_TO_XLSX(xlsx, boldFont, m_ListDeviceNpu, QObject::tr("NPU"), QObject::tr("No NPU found"));
     EXPORT_TO_XLSX(xlsx, boldFont, m_ListDeviceMonitor, QObject::tr("Monitor"), QObject::tr("No monitor found"));
     EXPORT_TO_XLSX(xlsx, boldFont, m_ListDeviceNetwork, QObject::tr("Network Adapter"), QObject::tr("No network adapter found"));
     EXPORT_TO_XLSX(xlsx, boldFont, m_ListDeviceAudio, QObject::tr("Sound Adapter"), QObject::tr("No audio device found"));
@@ -1840,6 +1872,7 @@ bool DeviceManager::exportToDoc(const QString &filePath)
     EXPORT_TO_DOC(doc, m_ListDeviceMemory, QObject::tr("Memory"), QObject::tr("No memory found"));
     EXPORT_TO_DOC(doc, m_ListDeviceStorage, QObject::tr("Storage"), QObject::tr("No disk found"));
     EXPORT_TO_DOC(doc, m_ListDeviceGPU, QObject::tr("Display Adapter"), QObject::tr("No GPU found"));
+    EXPORT_TO_DOC(doc, m_ListDeviceNpu, QObject::tr("NPU"), QObject::tr("No NPU found"));
     EXPORT_TO_DOC(doc, m_ListDeviceMonitor, QObject::tr("Monitor"), QObject::tr("No monitor found"));
     EXPORT_TO_DOC(doc, m_ListDeviceNetwork, QObject::tr("Network Adapter"), QObject::tr("No network adapter found"));
     EXPORT_TO_DOC(doc, m_ListDeviceAudio, QObject::tr("Sound Adapter"), QObject::tr("No audio device found"));
@@ -1875,6 +1908,7 @@ bool DeviceManager::exportToHtml(const QString &filePath)
     EXPORT_TO_HTML(html, m_ListDeviceMemory, QObject::tr("Memory"), QObject::tr("No memory found"));
     EXPORT_TO_HTML(html, m_ListDeviceStorage, QObject::tr("Storage"), QObject::tr("No disk found"));
     EXPORT_TO_HTML(html, m_ListDeviceGPU, QObject::tr("Display Adapter"), QObject::tr("No GPU found"));
+    EXPORT_TO_HTML(html, m_ListDeviceNpu, QObject::tr("NPU"), QObject::tr("No NPU found"));
     EXPORT_TO_HTML(html, m_ListDeviceMonitor, QObject::tr("Monitor"), QObject::tr("No monitor found"));
     EXPORT_TO_HTML(html, m_ListDeviceNetwork, QObject::tr("Network Adapter"), QObject::tr("No network adapter found"));
     EXPORT_TO_HTML(html, m_ListDeviceAudio, QObject::tr("Sound Adapter"), QObject::tr("No audio device found"));

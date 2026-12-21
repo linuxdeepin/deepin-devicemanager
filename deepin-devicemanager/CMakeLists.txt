@@ -1,4 +1,4 @@
-# Copyright (C) 2019 ~ 2020 Uniontech Software Technology Co.,Ltd.
+# Copyright (C) 2019 - 2026 Uniontech Software Technology Co.,Ltd.
 #
 # Author:     V4fr3e <V4fr3e@deepin.io>
 #
@@ -51,6 +51,13 @@ else()
 endif()
 
 option (PERF_ON "Use provided math implementation" ON)
+
+option(ENABLE_SHOT_HOOK "Enable env-gated static screenshot hook (debug/verification only)" OFF)
+if(ENABLE_SHOT_HOOK)
+    add_definitions(-DENABLE_SHOT_HOOK)
+    list(APPEND SRC_CPP ${CMAKE_CURRENT_LIST_DIR}/src/Tool/shot_hook.cpp)
+    list(APPEND SRC_H   ${CMAKE_CURRENT_LIST_DIR}/src/Tool/shot_hook.h)
+endif()
 
 if (${CMAKE_SYSTEM_PROCESSOR} MATCHES "sw_64")
     set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -mieee")

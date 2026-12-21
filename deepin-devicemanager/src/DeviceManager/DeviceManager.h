@@ -38,6 +38,7 @@ class DeviceOtherPCI;
 class DeviceComputer;
 class DeviceCdrom;
 class DeviceInput;
+class DeviceNpu;
 class DeviceBaseInfo;
 
 /**
@@ -224,6 +225,12 @@ public:
      * @param device:被添加的显卡
      */
     void addGpuDevice(DeviceGpu *const device);
+
+    /**
+     * @brief addNpuDevice:添加 NPU 设备
+     * @param device:被添加的 NPU 设备
+     */
+    void addNpuDevice(DeviceNpu *const device);
 
     /**
      * @brief setGpuInfoFromLshw:设置由lshw获取的显卡信息
@@ -655,6 +662,7 @@ private:
     QList<DeviceBaseInfo *>              m_ListDeviceCPU;                  //<! cpu设备
     QList<DeviceBaseInfo *>              m_ListDeviceStorage;              //<! 存储设备
     QList<DeviceBaseInfo *>              m_ListDeviceGPU;                  //<! gpu设备
+    QList<DeviceBaseInfo *>              m_ListDeviceNpu;                  //<! npu设备
     QList<DeviceBaseInfo *>              m_ListDeviceMemory;               //<! memory设备
     QList<DeviceBaseInfo *>              m_ListDeviceMonitor;              //<! monitor设备
     QList<DeviceBaseInfo *>              m_ListDeviceBios;                 //<! bios设备

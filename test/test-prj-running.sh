@@ -120,6 +120,18 @@ else
     echo "WARNING: customgpuinfo-test not found, skipping customgpuinfo tests"
 fi
 
+# deepin-npuinfo-test(独立 NPU 信息采集, 自带 main 的独立测试二进制)如果存在则运行
+# 仅依赖 Qt Core, 无外部调用
+if [ -f ./test/deepin-devicemanager-server/deepin-npuinfo-test ]; then
+    echo " =================== DEEPIN-NPUINFO TEST BEGIN ==================== "
+    QT_QPA_PLATFORM=offscreen ./test/deepin-devicemanager-server/deepin-npuinfo-test         --gtest_output=xml:./report/report_deepin_npuinfo.xml
+    rc=$?
+    test_exit_code=$((test_exit_code || rc))
+    echo " =================== DEEPIN-NPUINFO TEST END (rc=${rc}) ==================== "
+else
+    echo "WARNING: deepin-npuinfo-test not found, skipping deepin-npuinfo tests"
+fi
+
 workdir="${build_path}"
 
 #统计代码覆盖率并生成html报告 (各步骤失败仅降级,不中断)

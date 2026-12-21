@@ -14,11 +14,11 @@
 //   Memory/Storage/Gpu/Monitor/Network/Audio/Bluetoorh/Keyboard/Mouse/Print/Image/Cdrom/Power);
 //   B18 default -> 不生成;
 //   B19 尾部: emit finished(getBusIDFromHwinfo()) -> delete generator
-// GenerateDevicePool::GenerateDevicePool: initType() 装载 16 类
+// GenerateDevicePool::GenerateDevicePool: initType() 装载 17 类
 // GenerateDevicePool::generateDevice(115-150, complexity:5/cognitive:8):
-//   B1 16 个任务投递 globalInstance; B2 忙等: finished==size 或 >4000ms -> getDeviceGenerator
+//   B1 17 个任务投递 globalInstance; B2 忙等: finished==size 或 >4000ms -> getDeviceGenerator
 //   + generatorOthersDevice + generatorInfoFromToml(DT_Others)
-// GenerateDevicePool::initType(152-172): 16 个 DT_* 按固定顺序入 m_TypeList
+// GenerateDevicePool::initType(152-172): 17 个 DT_* 按固定顺序入 m_TypeList
 // GenerateDevicePool::slotFinished(174-178): addBusId(lst) + m_FinishedGenerator++
 // 说明: 生成器经 DeviceFactory::getDeviceGenerator 打桩注入 HWGenerator;
 // QProcess/QDir/tomlDeviceSet 打桩保证无真实设备依赖; 忙等经 QDateTime::currentMSecsSinceEpoch
@@ -190,7 +190,7 @@ public:
 // GenerateDevicePool
 // ============================================================================
 
-/// 构造: initType 装载 16 个设备类型
+/// 构造: initType 装载 17 个设备类型
 
 /// 构造: 两个实例各自 initType, 类型列表独立且一致
 
@@ -202,7 +202,7 @@ TEST_F(UT_GenerateDevicePool, Constructor_TwoInstances_SameTypeList)
     // Act
     GenerateDevicePool second;
     // Assert
-    EXPECT_EQ(second.m_TypeList.size(), 16);
+    EXPECT_EQ(second.m_TypeList.size(), 17);
     EXPECT_EQ(second.m_TypeList, first.m_TypeList);
 }
 
@@ -215,7 +215,7 @@ TEST_F(UT_GenerateDevicePool, Constructor_TypeList_Loads16DeviceTypes)
     // Act
     GenerateDevicePool pool;
     // Assert
-    EXPECT_EQ(pool.m_TypeList.size(), 16);
+    EXPECT_EQ(pool.m_TypeList.size(), 17);
     EXPECT_EQ(pool.m_TypeList[0], DT_Bluetoorh);
     EXPECT_EQ(pool.m_TypeList[1], DT_Keyboard);
     EXPECT_EQ(pool.m_TypeList[2], DT_Mouse);
@@ -280,7 +280,7 @@ TEST_F(UT_GenerateDevicePool, SlotFinished_EmptyList_StillCounts)
 
 
 
-/// generateDevice: 投递 16 任务 + 超时走 others 生成; 忙等期间队列槽不投递,
+/// generateDevice: 投递 17 任务 + 超时走 others 生成; 忙等期间队列槽不投递,
 /// m_FinishedGenerator 保持 0(QDateTime 打桩使其立即超时, 不真实忙等 4s)
 
 /// generateDevice: 二次调用重新派发任务(忙等窗口槽不可达 -> 计数恒 0)
@@ -298,7 +298,7 @@ TEST_F(UT_GenerateDevicePool, GenerateDevice_Twice_RerunsDispatch)
     pool.generateDevice();
     // Assert
     EXPECT_EQ(pool.m_FinishedGenerator, 0);
-    EXPECT_GE(s_factoryCalls - callsAfterFirst, 17); // 第二轮 16 任务 + others
+    EXPECT_GE(s_factoryCalls - callsAfterFirst, 18); // 第二轮 17 任务 + others
     QThreadPool::globalInstance()->waitForDone();
     s_factoryNext = nullptr; // run() 内部已 delete, 置空防止悬垂
 }
@@ -319,10 +319,10 @@ TEST_F(UT_GenerateDevicePool, GenerateDevice_TasksDispatched_TimeoutRunsOthers)
     // 忙等期间 finished 槽经队列连接无法投递 -> 计数不变
     // Assert
     EXPECT_EQ(pool.m_FinishedGenerator, 0);
-    // 16 个任务各调一次工厂 + DT_Others 再调一次(任务异步执行, 仅断言下界)
+    // 17 个任务各调一次工厂 + DT_Others 再调一次(任务异步执行, 仅断言下界)
     EXPECT_GE(s_factoryCalls, 1);
     QThreadPool::globalInstance()->waitForDone();
-    EXPECT_GE(s_factoryCalls, 17); // 16 任务 + 1 others
+    EXPECT_GE(s_factoryCalls, 18); // 17 任务 + 1 others
     s_factoryNext = nullptr; // run() 内部已 delete, 置空防止悬垂
 }
 

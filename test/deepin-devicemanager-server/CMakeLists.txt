@@ -249,6 +249,34 @@ elseif(${QT_VERSION_MAJOR} EQUAL 5)
     )
 endif()
 set_property(TARGET customgpuinfo-test PROPERTY CXX_STANDARD 17)
+
+# deepin-npuinfo 自带 main() 且仅依赖 Qt Core，使用独立测试二进制
+add_executable(deepin-npuinfo-test
+    ${CMAKE_CURRENT_LIST_DIR}/npumodelinfo/test_deepin_npuinfo_main.cpp
+)
+target_include_directories(deepin-npuinfo-test PRIVATE
+    ${CMAKE_CURRENT_LIST_DIR}/3rdparty/stub
+)
+target_sources(deepin-npuinfo-test PRIVATE
+    ${CMAKE_CURRENT_LIST_DIR}/3rdparty/stub/stub-shadow.cpp
+)
+if(${QT_VERSION_MAJOR} EQUAL 6)
+    target_link_libraries(deepin-npuinfo-test
+        Qt6::Core
+        ${GTEST_LIBRARIES}
+        ${GTEST_MAIN_LIBRARIES}
+        pthread
+    )
+elseif(${QT_VERSION_MAJOR} EQUAL 5)
+    target_link_libraries(deepin-npuinfo-test
+        Qt5::Core
+        ${GTEST_LIBRARIES}
+        ${GTEST_MAIN_LIBRARIES}
+        pthread
+    )
+endif()
+set_property(TARGET deepin-npuinfo-test PROPERTY CXX_STANDARD 17)
+
 # ---------------- APPEND (ut-t25): ControlInterface(devicecontrol) 专用测试二进制 ----------------
 # deepin-devicecontrol 与 deepin-deviceinfo 各有一个同名 ControlInterface(均含 Q_OBJECT)，
 # 不能与主测试二进制(已编 deviceinfo 侧)同链；本目标只编 devicecontrol 侧源码 + control-ut/ 用例。

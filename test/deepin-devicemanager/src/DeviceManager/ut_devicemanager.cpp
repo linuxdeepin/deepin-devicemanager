@@ -172,11 +172,11 @@ TEST_F(UT_DeviceManager, UT_DeviceManager_setDeviceListClass)
     // Arrange: 清空单例, 确保类别映射从零开始构建
     DeviceManager::instance()->clear();
 
-    // Act: 构建 17 类设备类别映射
+    // Act: 构建 18 类设备类别映射
     DeviceManager::instance()->setDeviceListClass();
 
-    // Assert: 映射大小为 17, 且包含 CPU 类别键
-    EXPECT_EQ(17, DeviceManager::instance()->m_DeviceClassMap.size());
+    // Assert: 映射大小为 18, 且包含 CPU 类别键
+    EXPECT_EQ(18, DeviceManager::instance()->m_DeviceClassMap.size());
     EXPECT_TRUE(DeviceManager::instance()->m_DeviceClassMap.contains(QObject::tr("CPU")));
 
     // Cleanup
@@ -1287,4 +1287,31 @@ TEST_F(UT_DeviceManager, UT_DeviceManager_setCpuNum)
 
     // Cleanup
     DeviceManager::instance()->m_CpuNum = 0;
+}
+
+// ---------- convertDeviceListAddr / convertDeviceList (rework: DT_Others before DT_Npu) ----------
+TEST_F(UT_DeviceManager, UT_DeviceManager_convertDeviceListAddr_DT_Others)
+{
+    QList<DeviceBaseInfo *> *ptr = DeviceManager::instance()->convertDeviceListAddr(DT_Others);
+    EXPECT_NE(nullptr, ptr);
+    EXPECT_EQ(&DeviceManager::instance()->m_ListDeviceOthers, ptr);
+}
+
+TEST_F(UT_DeviceManager, UT_DeviceManager_convertDeviceListAddr_DT_Npu)
+{
+    QList<DeviceBaseInfo *> *ptr = DeviceManager::instance()->convertDeviceListAddr(DT_Npu);
+    EXPECT_NE(nullptr, ptr);
+    EXPECT_EQ(&DeviceManager::instance()->m_ListDeviceNpu, ptr);
+}
+
+TEST_F(UT_DeviceManager, UT_DeviceManager_convertDeviceList_DT_Others)
+{
+    QList<DeviceBaseInfo *> list = DeviceManager::instance()->convertDeviceList(DT_Others);
+    EXPECT_EQ(DeviceManager::instance()->m_ListDeviceOthers, list);
+}
+
+TEST_F(UT_DeviceManager, UT_DeviceManager_convertDeviceList_DT_Npu)
+{
+    QList<DeviceBaseInfo *> list = DeviceManager::instance()->convertDeviceList(DT_Npu);
+    EXPECT_EQ(DeviceManager::instance()->m_ListDeviceNpu, list);
 }

@@ -1,4 +1,4 @@
-// Copyright (C) 2019 ~ 2020 Uniontech Software Technology Co.,Ltd.
+// Copyright (C) 2019 - 2026 Uniontech Software Technology Co.,Ltd.
 // SPDX-FileCopyrightText: 2022 UnionTech Software Technology Co., Ltd.
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
@@ -32,7 +32,8 @@ enum DeviceType {
     DT_Storage    = 15,
     DT_Power      = 16,
     DT_Print      = 17,
-    DT_Others     = 18
+    DT_Others     = 18,
+    DT_Npu        = 19
 };
 
 
