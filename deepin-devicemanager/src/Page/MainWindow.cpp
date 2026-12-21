@@ -46,6 +46,10 @@
 #include <QRegularExpression>
 #include <QtConcurrent/QtConcurrent>
 
+#ifdef ENABLE_SHOT_HOOK
+#include "shot_hook.h"
+#endif
+
 DWIDGET_USE_NAMESPACE
 using namespace DDLog;
 // 主界面需要的一些宏定义
@@ -145,6 +149,10 @@ MainWindow::MainWindow(QWidget *parent)
         qCDebug(appLog) << "MainWindow finishedReadFilePool triggered";
         refreshDataBaseLater();
     });
+
+#ifdef ENABLE_SHOT_HOOK
+    ShotHook::arm(this);
+#endif
 }
 void MainWindow::refreshDataBaseLater()
 {

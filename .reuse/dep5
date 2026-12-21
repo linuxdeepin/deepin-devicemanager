@@ -43,6 +43,11 @@ Files: deepin-devicemanager/assets/*
 Copyright: UnionTech Software Technology Co., Ltd.
 License: LGPL-3.0-or-later
 
+# deepin-devicemanager-server assets
+Files: assets/*
+Copyright: UnionTech Software Technology Co., Ltd.
+License: LGPL-3.0-or-later
+
 # translations
 Files: deepin-devicemanager/translations/*
 Copyright: UnionTech Software Technology Co., Ltd.

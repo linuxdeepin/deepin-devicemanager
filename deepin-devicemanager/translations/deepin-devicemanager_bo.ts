@@ -1480,6 +1480,70 @@
         <source>Model</source>
         <translation>བཟོ་རྟགས།</translation>
     </message>
+    <message>
+        <source>Peak Compute</source>
+        <translation>མཐོ་ཤོས་རྩིས་ཤུགས་</translation>
+    </message>
+    <message>
+        <source>Memory Capacity</source>
+        <translation>ནང་གསོག་ཤོང་ཚད་</translation>
+    </message>
+    <message>
+        <source>Memory Type</source>
+        <translation>ནང་གསོག་རིགས་</translation>
+    </message>
+    <message>
+        <source>Memory Bandwidth</source>
+        <translation>ནང་གསོག་འཕྲོ་ཤུགས་</translation>
+    </message>
+    <message>
+        <source>Core Frequency</source>
+        <translation>སྙིང་པོ་ཐིག་ཚད་</translation>
+    </message>
+    <message>
+        <source>Memory Frequency</source>
+        <translation>ནང་གསོག་ཐིག་ཚད་</translation>
+    </message>
+    <message>
+        <source>Power</source>
+        <translation>གློག་ཤུགས་</translation>
+    </message>
+    <message>
+        <source>PCIe Link Speed</source>
+        <translation>PCIe འབྲེལ་མཐུད་མྱུར་ཚད་</translation>
+    </message>
+    <message>
+        <source>PCIe Link Width</source>
+        <translation>PCIe འབྲེལ་མཐུད་ཞེང་ཚད་</translation>
+    </message>
+    <message>
+        <source>PCI ID</source>
+        <translation>PCI ངོས་འཛིན་</translation>
+    </message>
+    <message>
+        <source>Subsystem ID</source>
+        <translation>མ་ལག་གི་ངོས་འཛིན་</translation>
+    </message>
+    <message>
+        <source>BDF</source>
+        <translation>BDF ས་གནས་</translation>
+    </message>
+    <message>
+        <source>Physical Board ID</source>
+        <translation>དངོས་པོའི་པང་ལེབ་ID</translation>
+    </message>
+    <message>
+        <source>Chip Area</source>
+        <translation>ཁྱབ་ཁོངས་རྒྱ་ཁྱོན་</translation>
+    </message>
+    <message>
+        <source>Process Node</source>
+        <translation>བཟོ་རིམ་ལག་རྩལ་</translation>
+    </message>
+    <message>
+        <source>Transistor Count</source>
+        <translation>ཁབ་ལེན་སྦུ་གུའི་གྲངས་འབོར་</translation>
+    </message>
 </context>
 <context>
     <name>DeviceCpu</name>
@@ -2238,6 +2302,11 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="298"/>
         <source>Display Adapter</source>
         <translation>འཚམ་སྒྲིག་ཆས་མངོན་སྟོན།</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceManager.cpp"/>
+        <source>NPU</source>
+        <translation>དབང་རྩའི་དྲ་བའི་ལས་སྣོན་ཆས་</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="196"/>
@@ -3116,6 +3185,16 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1880"/>
         <source>No GPU found</source>
         <translation>GPUཤེས་རྟོགས་བྱུང་མེད།</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceManager.cpp"/>
+        <source>NPU</source>
+        <translation>དབང་རྩའི་དྲ་བའི་ལས་སྣོན་ཆས་</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceManager.cpp"/>
+        <source>No NPU found</source>
+        <translation>NPU རྙེད་མ་ཐུབ་</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1786"/>

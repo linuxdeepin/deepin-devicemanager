@@ -113,6 +113,11 @@ public:
     virtual void generatorPowerDevice();
 
     /**
+     * @brief generatorNpuDevice:生成 NPU 设备
+     */
+    virtual void generatorNpuDevice();
+
+    /**
      * @brief addBusIDFromHwinfo:添加从hwinfo中获取的BusID
      * @param sysfsBusID:被添加的BusID
      */

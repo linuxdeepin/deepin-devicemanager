@@ -1,4 +1,4 @@
-// SPDX-FileCopyrightText: 2022 UnionTech Software Technology Co., Ltd.
+// SPDX-FileCopyrightText: 2022 - 2026 UnionTech Software Technology Co., Ltd.
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 
@@ -122,6 +122,11 @@ void GenerateTask::run()
         generator->generatorPowerDevice();
         generator->generatorInfoFromToml(m_Type);
         break;
+    case DT_Npu:
+        qCDebug(appLog) << "GenerateTask::run generate npu device";
+        generator->generatorNpuDevice();
+        generator->generatorInfoFromToml(m_Type);
+        break;
     default:
         qCDebug(appLog) << "GenerateTask::run generate unknown device";
         break;
@@ -195,6 +200,7 @@ void GenerateDevicePool::initType()
     m_TypeList.push_back(DT_Cdrom);
     m_TypeList.push_back(DT_Power);
 //    m_TypeList.push_back(DT_Others);
+    m_TypeList.push_back(DT_Npu);
     qCDebug(appLog) << "GenerateDevicePool::initType end, initialized" << m_TypeList.size() << "device types";
 }
 

@@ -1480,6 +1480,70 @@
         <source>Geometry (Logical)</source>
         <translation>几何数据（逻辑）</translation>
     </message>
+    <message>
+        <source>Peak Compute</source>
+        <translation>峰值算力</translation>
+    </message>
+    <message>
+        <source>Memory Capacity</source>
+        <translation>内存容量</translation>
+    </message>
+    <message>
+        <source>Memory Type</source>
+        <translation>内存类型</translation>
+    </message>
+    <message>
+        <source>Memory Bandwidth</source>
+        <translation>内存带宽</translation>
+    </message>
+    <message>
+        <source>Core Frequency</source>
+        <translation>核心频率</translation>
+    </message>
+    <message>
+        <source>Memory Frequency</source>
+        <translation>内存频率</translation>
+    </message>
+    <message>
+        <source>Power</source>
+        <translation>功率</translation>
+    </message>
+    <message>
+        <source>PCIe Link Speed</source>
+        <translation>PCIe链路速率</translation>
+    </message>
+    <message>
+        <source>PCIe Link Width</source>
+        <translation>PCIe链路宽度</translation>
+    </message>
+    <message>
+        <source>PCI ID</source>
+        <translation>PCI标识</translation>
+    </message>
+    <message>
+        <source>Subsystem ID</source>
+        <translation>子系统标识</translation>
+    </message>
+    <message>
+        <source>BDF</source>
+        <translation>BDF地址</translation>
+    </message>
+    <message>
+        <source>Physical Board ID</source>
+        <translation>物理板ID</translation>
+    </message>
+    <message>
+        <source>Chip Area</source>
+        <translation>芯片面积</translation>
+    </message>
+    <message>
+        <source>Process Node</source>
+        <translation>制程工艺</translation>
+    </message>
+    <message>
+        <source>Transistor Count</source>
+        <translation>晶体管数量</translation>
+    </message>
 </context>
 <context>
     <name>DeviceCpu</name>
@@ -2238,6 +2302,11 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="298"/>
         <source>Display Adapter</source>
         <translation>显示适配器</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceManager.cpp"/>
+        <source>NPU</source>
+        <translation>神经网络处理器</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="196"/>
@@ -3116,6 +3185,16 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1880"/>
         <source>No GPU found</source>
         <translation>未发现GPU</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceManager.cpp"/>
+        <source>NPU</source>
+        <translation>神经网络处理器</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceManager.cpp"/>
+        <source>No NPU found</source>
+        <translation>未找到 NPU</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1786"/>

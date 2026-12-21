@@ -1480,6 +1480,70 @@
         <source>Model</source>
         <translation>型號</translation>
     </message>
+    <message>
+        <source>Peak Compute</source>
+        <translation>峰值算力</translation>
+    </message>
+    <message>
+        <source>Memory Capacity</source>
+        <translation>記憶體容量</translation>
+    </message>
+    <message>
+        <source>Memory Type</source>
+        <translation>記憶體類型</translation>
+    </message>
+    <message>
+        <source>Memory Bandwidth</source>
+        <translation>記憶體頻寬</translation>
+    </message>
+    <message>
+        <source>Core Frequency</source>
+        <translation>核心頻率</translation>
+    </message>
+    <message>
+        <source>Memory Frequency</source>
+        <translation>記憶體頻率</translation>
+    </message>
+    <message>
+        <source>Power</source>
+        <translation>功率</translation>
+    </message>
+    <message>
+        <source>PCIe Link Speed</source>
+        <translation>PCIe鏈路速率</translation>
+    </message>
+    <message>
+        <source>PCIe Link Width</source>
+        <translation>PCIe鏈路寬度</translation>
+    </message>
+    <message>
+        <source>PCI ID</source>
+        <translation>PCI識別</translation>
+    </message>
+    <message>
+        <source>Subsystem ID</source>
+        <translation>子系統識別</translation>
+    </message>
+    <message>
+        <source>BDF</source>
+        <translation>BDF地址</translation>
+    </message>
+    <message>
+        <source>Physical Board ID</source>
+        <translation>實體板ID</translation>
+    </message>
+    <message>
+        <source>Chip Area</source>
+        <translation>晶片面積</translation>
+    </message>
+    <message>
+        <source>Process Node</source>
+        <translation>製程工藝</translation>
+    </message>
+    <message>
+        <source>Transistor Count</source>
+        <translation>電晶體數量</translation>
+    </message>
 </context>
 <context>
     <name>DeviceCpu</name>
@@ -2238,6 +2302,11 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="298"/>
         <source>Display Adapter</source>
         <translation>顯示適配器</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceManager.cpp"/>
+        <source>NPU</source>
+        <translation>神經網路處理器</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="196"/>
@@ -3116,6 +3185,16 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1880"/>
         <source>No GPU found</source>
         <translation>未發現GPU</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceManager.cpp"/>
+        <source>NPU</source>
+        <translation>神經網路處理器</translation>
+    </message>
+    <message>
+        <location filename="../src/DeviceManager/DeviceManager.cpp"/>
+        <source>No NPU found</source>
+        <translation>未找到 NPU</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1786"/>

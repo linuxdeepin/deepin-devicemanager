@@ -11,6 +11,7 @@
 #include "DeviceManager/DeviceManager.h"
 #include "DeviceManager/DeviceCpu.h"
 #include "DeviceManager/DeviceGpu.h"
+#include "DeviceManager/DeviceNpu.h"
 #include "DeviceManager/DeviceStorage.h"
 #include "DeviceManager/DeviceMemory.h"
 #include "DeviceManager/DeviceMonitor.h"
@@ -619,6 +620,43 @@ void DeviceGenerator::generatorPowerDevice()
         DeviceManager::instance()->addPowerDevice(device);
     }
     qCDebug(appLog) << "DeviceGenerator::generatorPowerDevice end";
+}
+
+void DeviceGenerator::generatorNpuDevice()
+{
+    qCDebug(appLog) << "DeviceGenerator::generatorNpuDevice start";
+
+    QProcess process;
+    process.start("/usr/share/deepin-devicemanager/deepin-npuinfo");
+    if (!process.waitForFinished(5000)) {
+        qWarning() << "Failed to execute deepin-npuinfo:" << process.errorString();
+        return;
+    }
+    QString output = QString::fromLocal8Bit(process.readAllStandardOutput());
+    if (output.isEmpty()) {
+        qCDebug(appLog) << "deepin-npuinfo produced no output";
+        return;
+    }
+
+    QStringList mapBlocks = output.split("\n\n");
+    for (const QString &block : mapBlocks) {
+        QMap<QString, QString> infoMap;
+        const QStringList lines = block.split("\n");
+        for (const QString &line : lines) {
+            int colonIndex = line.indexOf(":");
+            if (colonIndex != -1)
+                infoMap.insert(line.left(colonIndex).trimmed(), line.mid(colonIndex + 1).trimmed());
+        }
+        if (infoMap.isEmpty())
+            continue;
+
+        DeviceNpu *device = new DeviceNpu();
+        device->setCanUninstall(false);
+        device->setForcedDisplay(true);
+        device->setNpuInfoFromCustom(infoMap);
+        DeviceManager::instance()->addNpuDevice(device);
+    }
+    qCDebug(appLog) << "DeviceGenerator::generatorNpuDevice end";
 }
 
 void DeviceGenerator::getBiosInfo()
