@@ -205,8 +205,11 @@ void DeviceInput::setInfoFromHwinfo(const QMap<QString, QString> &mapInfo)
 
     // PS/2鼠标不支持启用/禁用（需在getMouseInfoFromBusDevice之后判断，
     // 因为接口类型可能在getMouseInfoFromBusDevice中被更正，如蓝牙鼠标）
-    if ("PS/2" == m_Interface && m_Model.contains("Mouse", Qt::CaseInsensitive)) {
-        qCDebug(appLog) << "PS/2 Mouse, setting m_CanEnable to false.";
+    // PS/2键盘同理，不支持启用/禁用
+    if ("PS/2" == m_Interface &&
+        (m_Model.contains("Mouse", Qt::CaseInsensitive) ||
+         m_Name.contains("keyboard", Qt::CaseInsensitive))) {
+        qCDebug(appLog) << "PS/2 Mouse/Keyboard, setting m_CanEnable to false.";
         m_CanEnable = false;
     }
     // 获取其他设备信息
