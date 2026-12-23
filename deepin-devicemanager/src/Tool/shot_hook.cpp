@@ -5,6 +5,9 @@
 #include "shot_hook.h"
 
 #include <DButtonBox>
+#include <DGuiApplicationHelper>
+#include <DCommandLinkButton>
+#include <QMainWindow>
 #include <DStackedWidget>
 
 #include <QAbstractItemModel>
@@ -13,7 +16,10 @@
 #include <QApplication>
 #include <QCoreApplication>
 #include <QDir>
+#include <QFileInfo>
 #include <QElapsedTimer>
+#include <QEventLoop>
+#include <QMenu>
 #include <QContextMenuEvent>
 #include <QHelpEvent>
 #include <QHoverEvent>
@@ -26,6 +32,7 @@
 #include <QScreen>
 #include <QScrollBar>
 #include <QTimer>
+#include <QTranslator>
 #include <QWidget>
 #include <QtDebug>
 
@@ -93,8 +100,9 @@ public:
         m_hover = qEnvironmentVariable("DM_SHOT_HOVER");
         m_tooltip = qEnvironmentVariable("DM_SHOT_TOOLTIP");
         m_context = qEnvironmentVariable("DM_SHOT_CONTEXT");
+        m_contextDir = qEnvironmentVariable("DM_SHOT_DIR");
         m_grabScreen = qEnvironmentVariable("DM_SHOT_GRAB") == QLatin1String("screen");
-        m_margin = envInt("DM_SHOT_MARGIN", 0);
+        m_margin = qBound(0, envInt("DM_SHOT_MARGIN", 0), 512);   // 整屏抓余量封顶
         m_elapsed.start();
     }
 
@@ -148,12 +156,109 @@ private:
         if (size.isEmpty()) {
             return;
         }
-        const QStringList wh = size.split(QLatin1Char('x'), Qt::SkipEmptyParts);
-        if (wh.size() != 2) {
-            qWarning() << "[shot] bad DM_SHOT_SIZE:" << size;
+        if (size == QLatin1String("auto")) {
+            m_autoHeight = true;
+            m_baseHeight = m_win->height();
             return;
         }
-        m_win->resize(wh.at(0).toInt(), wh.at(1).toInt());
+        const int kMaxDim = 8192;
+        const QStringList wh = size.split(QLatin1Char('x'), Qt::SkipEmptyParts);
+        bool okW = false, okH = false;
+        const int w = wh.size() >= 1 ? wh.at(0).toInt(&okW) : 0;
+        const int h = wh.size() == 2 ? wh.at(1).toInt(&okH) : 0;
+        if (wh.size() == 1 && okW) {
+            m_win->resize(m_win->width(), qBound(1, w, kMaxDim));
+        } else if (wh.size() == 2 && okW && okH) {
+            m_win->resize(qBound(1, w, kMaxDim), qBound(1, h, kMaxDim));
+        } else {
+            qWarning() << "[shot] bad DM_SHOT_SIZE:" << size;
+        }
+    }
+
+    int contentHeight()
+    {
+        int h = 0;
+        const QList<QAbstractScrollArea *> areas = m_win->findChildren<QAbstractScrollArea *>();
+        for (QAbstractScrollArea *area : areas) {
+            if (!area->isVisible()) {
+                continue;
+            }
+            QWidget *viewport = area->viewport();
+            int inner = 0;
+            const QList<QWidget *> kids = viewport->findChildren<QWidget *>(QString(), Qt::FindDirectChildrenOnly);
+            for (QWidget *k : kids) {
+                inner = qMax(inner, k->sizeHint().height() + k->y());
+            }
+            if (inner <= 0) {
+                continue;
+            }
+            area->setVerticalScrollBarPolicy(Qt::ScrollBarAlwaysOff);
+            area->setHorizontalScrollBarPolicy(Qt::ScrollBarAlwaysOff);
+            area->setMinimumHeight(inner);
+            area->setMaximumHeight(inner);
+            m_fittedAreas << area;
+            h = qMax(h, inner);
+        }
+        return h;
+    }
+
+    void resetAutoHeight()
+    {
+        if (!m_autoHeight) {
+            return;
+        }
+        for (QAbstractScrollArea *sa : m_fittedAreas) {
+            sa->setMinimumHeight(0);
+            sa->setMaximumHeight(QWIDGETSIZE_MAX);
+            sa->setVerticalScrollBarPolicy(Qt::ScrollBarAsNeeded);
+        }
+        m_fittedAreas.clear();
+        m_win->setMaximumHeight(QWIDGETSIZE_MAX);
+        m_win->resize(m_win->width(), m_baseHeight);
+    }
+
+    void preGrowWindowForExpand()
+    {
+        const QList<QAbstractItemView *> views = m_win->findChildren<QAbstractItemView *>();
+        int rows = 0;
+        for (QAbstractItemView *v : views) {
+            if (v->isVisible() && v->model()) {
+                rows = qMax(rows, v->model()->rowCount());
+            }
+        }
+        if (rows <= 0) {
+            return;
+        }
+        const int ROW_HEIGHT = 36;   // DetailTreeView::ROW_HEIGHT
+        auto *mw = qobject_cast<QMainWindow *>(m_win);
+        QWidget *central = mw ? mw->centralWidget() : nullptr;
+        const int chrome = central ? (m_win->height() - central->height()) : 120;
+        const int want = rows * ROW_HEIGHT + chrome + 400;   // 400：表格上方的头部/摘要区
+        if (want > m_win->height()) {
+            m_win->setMaximumHeight(qMax(want, m_win->maximumHeight()));
+            m_win->resize(m_win->width(), qMin(want, 8000));
+            qWarning() << "[shot] pre-grow for expand: rows" << rows << "-> height" << m_win->height();
+        }
+    }
+
+    void fitHeightToContent()
+    {
+        auto *mw = qobject_cast<QMainWindow *>(m_win);
+        QWidget *central = mw ? mw->centralWidget() : nullptr;
+        if (central == nullptr) {
+            return;
+        }
+        const int inner = contentHeight();
+        if (inner <= 0) {
+            return;
+        }
+        const int chrome = m_win->height() - central->height();
+        const int h = qBound(m_win->height(), inner + chrome + 8, 8000);
+        if (h != m_win->height()) {
+            m_win->setMaximumHeight(h);
+            m_win->resize(m_win->width(), h);
+            qWarning() << "[shot] auto height" << m_win->width() << "x" << h;
+        }
     }
 
     // ── 等设备信息加载完成（分类列表填充 + 已切到设备页）─────────────────
@@ -199,6 +304,7 @@ private:
             finish();
             return;
         }
+        resetAutoHeight();
         const Step &s = m_steps.at(m_index);
         applyMenu(s.menu);
         applyCategory(s.cat);
@@ -323,6 +429,48 @@ private:
 
     void grabAndAdvance()
     {
+        if (m_contextAuto) {
+            return;   // auto 右键扫描期间由 shootAllContextMenus 接管
+        }
+        if (m_autoHeight) {
+            QTimer::singleShot(m_settleMs, this, [this]() {
+                fitHeightToContent();
+                QTimer::singleShot(m_settleMs / 2, this, &Runner::grabNow);
+            });
+            return;
+        }
+        grabNow();
+    }
+
+    QPixmap trimBottomBlank(const QPixmap &src) const
+    {
+        QImage img = src.toImage();
+        const int w = img.width();
+        const int h = img.height();
+        int minH = qMin(m_baseHeight, h);
+        int y = h - 1;
+        while (y >= minH) {
+            const QRgb row = img.pixel(w / 2, y);
+            bool blank = true;
+            for (int x = 4; x < w - 4; x += 7) {
+                if (qAbs(qGray(img.pixel(x, y)) - qGray(row)) > 12) {
+                    blank = false;
+                    break;
+                }
+            }
+            if (!blank) {
+                break;
+            }
+            --y;
+        }
+        if (y + 1 >= h) {
+            return src;
+        }
+        return QPixmap::fromImage(img.copy(0, 0, w, qMax(minH, y + 9)));
+    }
+
+    void grabNow()
+    {
         applyScroll();   // 布局在展开后可能重算过滚动范围，抓图前再滚一次（幂等）
         const QString path = currentShotPath();
         QPixmap pix = m_grabScreen ? grabScreen() : QPixmap();
@@ -332,6 +480,9 @@ private:
         if (pix.isNull()) {
             qWarning() << "[shot] grab failed:" << path;
         } else {
+            if (m_autoHeight) {
+                pix = trimBottomBlank(pix);   // 撑高后底部可能多留白，裁掉
+            }
             paintOverlays(pix);   // 气泡/右键菜单是独立顶层窗口，屏幕里抓不到就贴回来
             if (!pix.save(path)) {
                 qWarning() << "[shot] save failed:" << path;
@@ -386,15 +537,26 @@ private:
         if (!m_expand || m_deviceWidget == nullptr) {
             return;
         }
-        const QList<DetailButton *> buttons = m_deviceWidget->findChildren<DetailButton *>();
-        int n = 0;
-        for (DetailButton *b : buttons) {
-            if (b->isVisible()) {
-                b->click();   // 与鼠标点击同一条链路（slotBtnClicked → 展开正文）
-                ++n;
-            }
+        if (m_autoHeight) {
+            preGrowWindowForExpand();
         }
-        qWarning() << "[shot] expanded" << n << "of" << buttons.size() << "\"More\" buttons";
+        const QList<DCommandLinkButton *> buttons = m_deviceWidget->findChildren<DCommandLinkButton *>();
+        int n = 0;
+        int already = 0;
+        for (DCommandLinkButton *b : buttons) {
+            if (!b->isVisible()) {
+                continue;
+            }
+            const QString text = b->text();
+            const bool expanded = text.contains(QChar(0x6536)) || text.contains(QLatin1String("Collapse"), Qt::CaseInsensitive);
+            if (expanded) {
+                ++already;
+                continue;
+            }
+            b->click();
+            ++n;
+        }
+        qWarning() << "[shot] expanded" << n << "(\"More\"->clicked)," << already << "already expanded, total" << buttons.size();
     }
 
     // DM_SHOT_SCROLL=<像素|bottom>：把右侧滚动区滚到指定位置
@@ -520,9 +682,120 @@ private:
     // DM_SHOT_CONTEXT=x,y：在坐标处的控件上模拟右键，触发应用自己的右键菜单
     // 注意：应用用的是 QMenu::exec()（嵌套事件循环），本函数会一直阻塞到菜单关闭；
     // 抓图定时器在嵌套循环里照样触发，抓完图由 closePopups() 关掉菜单再退出。
+    void shootAllContextMenus()
+    {
+        QAbstractItemModel *model = m_catList ? m_catList->model() : nullptr;
+        if (model == nullptr) {
+            qWarning() << "[shot] no category model, auto context aborted";
+            return;
+        }
+        m_contextAuto = true;
+        int seq = 0;
+        for (int row = 0; row < model->rowCount(); ++row) {
+            const QString text = model->index(row, 0).data(Qt::DisplayRole).toString();
+            if (text.isEmpty() || text == QLatin1String("Separator")) {
+                continue;
+            }
+            applyCategory(QString::number(seq));
+            const QString catText = text;
+            const int seqCopy = seq;
+            QTimer::singleShot(m_settleMs, this, [this, seqCopy, catText]() {
+                triggerMenusForPage(seqCopy, catText);
+            });
+            ++seq;
+            QEventLoop loop;
+            m_pageLoop = &loop;
+            QTimer::singleShot(m_settleMs * 3 + 4000, &loop, &QEventLoop::quit);
+            loop.exec();
+            m_pageLoop = nullptr;
+        }
+        closeMenus();
+        m_contextAuto = false;
+        qWarning() << "[shot] all context menus done";
+        ++m_index;
+        nextStep();   // auto 扫描接管了本 step 的抓图，由这里推进
+    }
+
+    void quitPageLoop()
+    {
+        if (m_pageLoop != nullptr) {
+            m_pageLoop->quit();
+        }
+    }
+
+    void triggerMenusForPage(int seq, const QString &catText)
+    {
+        QList<QObject *> targets;
+        if (m_pageList) {
+            targets << m_pageList;
+        }
+        const QList<QWidget *> pages = m_deviceWidget->findChildren<QWidget *>();
+        for (QWidget *w : pages) {
+            if (w->metaObject()->indexOfSlot("slotShowMenu(QPoint)") >= 0) {
+                targets << w;
+            }
+        }
+        int i = 0;
+        for (QObject *obj : targets) {
+            QTimer::singleShot(i * 1800, this, [this, obj, seq, i, catText]() {
+                invokeShowMenuAndGrab(obj, seq, i, catText);
+            });
+            ++i;
+        }
+        QTimer::singleShot(i * 1800 + m_settleMs, this, &Runner::quitPageLoop);
+    }
+
+    void invokeShowMenuAndGrab(QObject *obj, int seq, int idx, const QString &catText)
+    {
+        QTimer::singleShot(m_settleMs / 2, this, &Runner::closeMenus);
+        QMetaObject::invokeMethod(obj, "slotShowMenu", Qt::DirectConnection, Q_ARG(QPoint, QPoint(10, 10)));
+        QTimer::singleShot(m_settleMs, this, [this, seq, idx, catText]() {
+            const QList<QMenu *> menus = m_deviceWidget->findChildren<QMenu *>();
+            int k = 0;
+            for (QMenu *menu : menus) {
+                if (menu->isVisible() || menu->actions().isEmpty()) {
+                    continue;
+                }
+                const QString action = slugify(menu->actions().first()->text());
+                const QString cat = slugify(catText);
+                const QString name = QStringLiteral("%1-m%2-%3.png").arg(cat).arg(idx).arg(action);
+                const QString path = QDir(m_contextDir).filePath(name);
+                menu->popup(QCursor::pos());
+                QTimer::singleShot(m_settleMs / 2, this, [this, path]() {
+                    saveRawShot(path);
+                    closeMenus();
+                });
+                ++k;
+            }
+            if (k == 0) {
+                qWarning() << "[shot] no menu built for page" << seq << "target" << idx;
+            }
+        });
+    }
+
+    void saveRawShot(const QString &path)
+    {
+        QPixmap pix = m_grabScreen ? grabScreen() : m_win->grab();
+        if (pix.isNull()) {
+            qWarning() << "[shot] save failed:" << path;
+            return;
+        }
+        paintOverlays(pix);   // 菜单是独立 Popup 窗口，合成进图里
+        if (pix.save(path)) {
+            ++m_shots;
+            qWarning() << "[shot] saved" << path << pix.width() << "x" << pix.height();
+        } else {
+            qWarning() << "[shot] save failed:" << path;
+        }
+    }
+
     void applyContextMenu()
     {
         if (m_context.isEmpty()) {
+            return;
+        }
+        if (m_context == QLatin1String("auto")) {
+            shootAllContextMenus();
             return;
         }
         const QStringList xy = m_context.split(QLatin1Char(','));
@@ -668,15 +941,90 @@ private:
     QString m_tooltip;
     QString m_context;
     bool m_grabScreen = false;
+    bool m_autoHeight = false;
+    bool m_contextAuto = false;
+    QEventLoop *m_pageLoop = nullptr;
+    QString m_contextDir;
+    int m_baseHeight = 0;
+    QList<QAbstractScrollArea *> m_fittedAreas;
     int m_margin = 0;
     QElapsedTimer m_elapsed;
 };
 
 } // namespace
 
+namespace {
+QTranslator *g_debugTranslator = nullptr;
+
+QString findQm(const QString &lang)
+{
+    const QString app = QCoreApplication::applicationName();
+    const QString dir = QCoreApplication::applicationDirPath();
+
+    QStringList dirs;
+    const QString envDir = qEnvironmentVariable("DM_SHOT_QM_DIR");
+    if (!envDir.isEmpty()) {
+        dirs << envDir;
+    }
+    dirs << dir                                             // 有的项目 .qm 直接放 bin 目录
+         << dir + QStringLiteral("/translations")
+         << dir + QStringLiteral("/../translations")
+         << dir + QStringLiteral("/../../deepin-devicemanager/translations")   // 源码树
+         << QStringLiteral("/usr/share/") + app + QStringLiteral("/translations")
+         << QStringLiteral("/usr/share/") + app;
+
+    const QStringList names = {app + QStringLiteral("_") + lang + QStringLiteral(".qm"),
+                               lang + QStringLiteral(".qm")};
+    for (const QString &d : dirs) {
+        for (const QString &n : names) {
+            const QString path = d + QStringLiteral("/") + n;
+            if (QFileInfo::exists(path)) {
+                return path;
+            }
+        }
+    }
+    return QString();
+}
+} // namespace
+
 bool armed()
 {
     return !qEnvironmentVariableIsEmpty("DM_SHOT") || !qEnvironmentVariableIsEmpty("DM_SHOT_DIR");
+}
+
+void installDebugTranslator()
+{
+    const QString qm = qEnvironmentVariable("DM_SHOT_QM");
+    const QString lang = qEnvironmentVariable("DM_SHOT_LANG");
+    if (qm.isEmpty() && lang.isEmpty()) {
+        return;
+    }
+    const QString path = qm.isEmpty() ? findQm(lang) : qm;
+    if (path.isEmpty() || !QFileInfo::exists(path)) {
+        qWarning() << "[shot] debug translator not found, qm:" << qm << "lang:" << lang;
+        return;
+    }
+    g_debugTranslator = new QTranslator(QCoreApplication::instance());
+    if (!g_debugTranslator->load(path)) {
+        qWarning() << "[shot] debug translator load failed:" << path;
+        delete g_debugTranslator;
+        g_debugTranslator = nullptr;
+        return;
+    }
+    QCoreApplication::installTranslator(g_debugTranslator);
+    qWarning() << "[shot] debug translator installed:" << path;
+}
+
+void applyDebugTheme()
+{
+    const QString theme = qEnvironmentVariable("DM_SHOT_THEME").toLower();
+    if (theme.isEmpty()) {
+        return;
+    }
+    const auto type = (theme == QLatin1String("dark")) ? DGuiApplicationHelper::DarkType
+                                                       : DGuiApplicationHelper::LightType;
+    DGuiApplicationHelper::instance()->setPaletteType(type);
+    qWarning() << "[shot] theme forced:" << theme;
 }
 
 void arm(QWidget *mainWindow)
