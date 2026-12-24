@@ -30,6 +30,16 @@
 #include <DLog>
 #include "LogConfigread.h"
 
+#ifdef ENABLE_SHOT_HOOK
+#include "shot_hook.h"
+#endif
+
+#ifdef ENABLE_SHOT_HOOK
+static inline bool shotModeEnabled() { return ShotHook::armed(); }
+#else
+static inline bool shotModeEnabled() { return false; }
+#endif
+
 #if QT_VERSION < QT_VERSION_CHECK(6, 0, 0)
 #include <polkit-qt5-1/PolkitQt1/Authority>
 #else
@@ -93,6 +103,12 @@ int main(int argc, char *argv[])
     /*if (DGuiApplicationHelper::instance()->setSingleInstance("deepin-devicemanager",
                                                              DGuiApplicationHelper::UserScope))*/ {
         app.loadTranslator();
+#ifdef ENABLE_SHOT_HOOK
+        if (shotModeEnabled()) {
+            ShotHook::installDebugTranslator();
+            ShotHook::applyDebugTheme();
+        }
+#endif
         app.setOrganizationName("deepin");
         app.setApplicationName("deepin-devicemanager");
         app.setApplicationDisplayName(QObject::tr("Device Manager"));
@@ -103,7 +119,8 @@ int main(int argc, char *argv[])
         app.setApplicationAcknowledgementPage(acknowledgementLink);
 
         qCDebug(appLog) << "Checking single instance...";
-        if (!DGuiApplicationHelper::instance()->setSingleInstance(app.applicationName(), DGuiApplicationHelper::UserScope)) {
+        if (!shotModeEnabled()
+                && !DGuiApplicationHelper::instance()->setSingleInstance(app.applicationName(), DGuiApplicationHelper::UserScope)) {
             qCDebug(appLog) << "Another instance is running, exiting";
             exit(0);
         }
@@ -163,7 +180,8 @@ int main(int argc, char *argv[])
 
         QDBusConnection dbus = QDBusConnection::sessionBus();
         qCDebug(appLog) << "Registering DBus service...";
-        if (dbus.registerService("com.deepin.DeviceManagerNotify")) {
+        const bool registered = dbus.registerService("com.deepin.DeviceManagerNotify");
+        if (registered || shotModeEnabled()) {
             qCDebug(appLog) << "DBus service registered successfully";
             dbus.registerObject("/com/deepin/DeviceManagerNotify", &app, QDBusConnection::ExportScriptableSlots);
             app.parseCmdLine();
