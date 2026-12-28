@@ -144,12 +144,12 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1192"/>
         <source>Auto Negotiation</source>
-        <translation>Automatisk förhandling</translation>
+        <translation>Automatisk förhandling av länkhastighet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1193"/>
         <source>Bank Locator</source>
-        <translation>Minnesbankens placering</translation>
+        <translation>Minnesbankens position</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1194"/>
@@ -1248,7 +1248,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1414"/>
         <source>Set</source>
-        <translation>Uppställning</translation>
+        <translation>Uppsättning</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1415"/>
@@ -1354,7 +1354,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1435"/>
         <source>Thermal State</source>
-        <translation>Termiskt tillstånd</translation>
+        <translation>Temperaturtillstånd</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1436"/>
@@ -2162,7 +2162,7 @@
     <message>
         <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1550"/>
         <source>CPU(s)</source>
-        <translation>CPU:er</translation>
+        <translation>Processorer</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1552"/>
@@ -2910,7 +2910,7 @@
     <message>
         <location filename="../src/Page/PageMultiInfo.cpp" line="244"/>
         <source>Failed to disable it: unable to get the device SN</source>
-        <translation>Det gick inte att inaktivera: kunde inte hämta enhetens serienummer</translation>
+        <translation>Det gick inte att inaktivera enheten: enhetens serienummer kunde inte hämtas</translation>
     </message>
     <message>
         <location filename="../src/Page/PageMultiInfo.cpp" line="271"/>
@@ -3350,7 +3350,7 @@
     <message>
         <location filename="../src/Widget/GetDriverPathWidget.cpp" line="64"/>
         <source>Search for drivers in this path</source>
-        <translation>Sök efter drivrutiner i denna sökväg</translation>
+        <translation>Sök efter drivrutiner i den här sökvägen</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="117"/>
@@ -3361,7 +3361,7 @@
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="123"/>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="410"/>
         <source>Time checked: %1</source>
-        <translation>Kontrollerad tid: %1</translation>
+        <translation>Tid för kontroll: %1</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="176"/>
