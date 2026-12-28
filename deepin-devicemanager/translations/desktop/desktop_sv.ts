@@ -14,7 +14,7 @@
 <message>
 <location filename="Desktop Entry]Name" line="0"/>
 <source>Deepin Device Manager</source>
-<translation>Deepin enhetshanterare</translation>
+<translation>Deepin-enhetshanteraren</translation>
 </message>
 </context>
 </TS>
