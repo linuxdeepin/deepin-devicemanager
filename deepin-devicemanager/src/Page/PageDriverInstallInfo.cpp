@@ -61,13 +61,14 @@ void PageDriverInstallInfo::initUI()
     area->setFrameShape(QFrame::NoFrame);
     area->setWidgetResizable(true);
 
-    // 启用触摸屏滚动支持
-    QScroller::grabGesture(area, QScroller::LeftMouseButtonGesture);
+    // 启用触摸屏滚动支持（手势挂在 viewport 上，避免拦截滚动条的拖拽事件）
+    QWidget *areaViewport = area->viewport();
+    QScroller::grabGesture(areaViewport, QScroller::LeftMouseButtonGesture);
     QScrollerProperties sp;
     sp.setScrollMetric(QScrollerProperties::OvershootScrollDistanceFactor, SCROLLER_OVERSHOOT_DISTANCE_FACTOR);
     sp.setScrollMetric(QScrollerProperties::OvershootDragResistanceFactor, SCROLLER_OVERSHOOT_DRAG_RESIST_FACTOR);
     sp.setScrollMetric(QScrollerProperties::DragVelocitySmoothingFactor, SCROLLER_DRAG_VELOCITY_SMOOTH_FACTOR);
-    QScroller::scroller(area)->setScrollerProperties(sp);
+    QScroller::scroller(areaViewport)->setScrollerProperties(sp);
 
     DWidget *frame = new DWidget(this);
     frame->setContentsMargins(0, 0, 0, 0);

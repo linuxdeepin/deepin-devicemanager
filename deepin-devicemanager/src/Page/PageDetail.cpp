@@ -183,13 +183,14 @@ PageDetail::PageDetail(QWidget *parent)
     mp_ScrollWidget->setContentsMargins(15, 0, 0, 0);
     mp_ScrollArea->setWidget(mp_ScrollWidget);
 
-    // 启用触摸屏滚动支持
-    QScroller::grabGesture(mp_ScrollArea, QScroller::LeftMouseButtonGesture);
+    // 启用触摸屏滚动支持（手势挂在 viewport 上，避免拦截滚动条的拖拽事件）
+    QWidget *scrollViewport = mp_ScrollArea->viewport();
+    QScroller::grabGesture(scrollViewport, QScroller::LeftMouseButtonGesture);
     QScrollerProperties sp;
     sp.setScrollMetric(QScrollerProperties::OvershootScrollDistanceFactor, SCROLLER_OVERSHOOT_DISTANCE_FACTOR);
     sp.setScrollMetric(QScrollerProperties::OvershootDragResistanceFactor, SCROLLER_OVERSHOOT_DRAG_RESIST_FACTOR);
     sp.setScrollMetric(QScrollerProperties::DragVelocitySmoothingFactor, SCROLLER_DRAG_VELOCITY_SMOOTH_FACTOR);
-    QScroller::scroller(mp_ScrollArea)->setScrollerProperties(sp);
+    QScroller::scroller(scrollViewport)->setScrollerProperties(sp);
 
     hLayout->addWidget(mp_ScrollArea);
     setLayout(hLayout);
