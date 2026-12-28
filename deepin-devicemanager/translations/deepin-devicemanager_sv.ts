@@ -194,7 +194,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1202"/>
         <source>Broadcast</source>
-        <translation>Utsändning</translation>
+        <translation>Sändning</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1203"/>
@@ -314,7 +314,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1226"/>
         <source>CPU implementer</source>
-        <translation>CPU-implementerare</translation>
+        <translation>CPU-tillverkare</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1227"/>
@@ -559,17 +559,17 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1275"/>
         <source>Firmware</source>
-        <translation>Fast programvara</translation>
+        <translation>Inbyggd programvara</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1276"/>
         <source>Firmware Revision</source>
-        <translation>Revision av fast programvara</translation>
+        <translation>Revision av inbyggd programvara</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1277"/>
         <source>Firmware Version</source>
-        <translation>Version av fast programvara</translation>
+        <translation>Version av inbyggd programvara</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1278"/>
@@ -983,7 +983,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1361"/>
         <source>Non-Volatile Size</source>
-        <translation>Icke-flyktig kapacitet</translation>
+        <translation>Icke-flyktig storlek</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1362"/>
@@ -1058,7 +1058,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1376"/>
         <source>Physical Memory Array</source>
-        <translation>Minnesuppsättning</translation>
+        <translation>Fysisk minnesuppsättning</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1377"/>
@@ -1073,7 +1073,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1379"/>
         <source>power supply</source>
-        <translation>power supply</translation>
+        <translation>Nätaggregat</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1380"/>
@@ -1193,7 +1193,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1403"/>
         <source>Runtime Size</source>
-        <translation>Storlek under körning</translation>
+        <translation>Storlek vid körning</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1404"/>
@@ -1299,7 +1299,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1424"/>
         <source>Stepping</source>
-        <translation>CPU-revision</translation>
+        <translation>Stegning</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1425"/>
@@ -1339,12 +1339,12 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1432"/>
         <source>technology</source>
-        <translation>technology</translation>
+        <translation>teknik</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1433"/>
         <source>temperature</source>
-        <translation>temperature</translation>
+        <translation>temperatur</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1434"/>
@@ -1426,12 +1426,12 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1449"/>
         <source>Volatile Size</source>
-        <translation>Flyktig kapacitet</translation>
+        <translation>Flyktig storlek</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1450"/>
         <source>voltage</source>
-        <translation>voltage</translation>
+        <translation>spänning</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1451"/>
@@ -3396,7 +3396,7 @@
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="362"/>
         <source>Network error. Reconnecting...</source>
-        <translation>Nätverksfel. Återansluter...</translation>
+        <translation>Nätverksfel. Ansluter igen…</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="364"/>
