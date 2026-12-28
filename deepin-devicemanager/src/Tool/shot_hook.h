@@ -46,6 +46,10 @@ namespace ShotHook {
  */
 bool armed();
 
+void installDebugTranslator();
+
+void applyDebugTheme();
+
 /**
  * @brief arm: 在主窗口构造完成后调用一次；未启用钩子时为空操作
  * @param mainWindow 应用主窗口（DMainWindow）

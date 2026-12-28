@@ -108,6 +108,11 @@ include_directories(${CMAKE_CURRENT_LIST_DIR}/src/DDLog/)
 file(GLOB_RECURSE SRC_CPP ${CMAKE_CURRENT_LIST_DIR}/src/*.cpp ${CMAKE_CURRENT_LIST_DIR}/3rdparty/*.cpp)
 file(GLOB_RECURSE SRC_H ${CMAKE_CURRENT_LIST_DIR}/src/*.h ${CMAKE_CURRENT_LIST_DIR}/3rdparty/*.h)
 
+if(NOT ENABLE_SHOT_HOOK)
+    list(REMOVE_ITEM SRC_CPP ${CMAKE_CURRENT_LIST_DIR}/src/Tool/shot_hook.cpp)
+    list(REMOVE_ITEM SRC_H   ${CMAKE_CURRENT_LIST_DIR}/src/Tool/shot_hook.h)
+endif()
+
 # Define Qt components
 set(QT_COMPONENTS
     Gui
