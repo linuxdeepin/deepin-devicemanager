@@ -406,11 +406,12 @@ TEST_F(AptInstaller_UT, IsArchMatched_NoArchInfo_ReturnsFalse)
 
     AptInstaller installer;
 
-    // Arrange
+    // Arrange: regular-file guard needs an existing file before dpkg is queried
+    const QString path = makeFile("ut.deb", "x");
     g_processOutput = " new Debian package, version 2.0.\n";
     // Act
     // Assert
-    EXPECT_FALSE(installer.isArchMatched(m_dir->filePath("ut.deb")));
+    EXPECT_FALSE(installer.isArchMatched(path));
     EXPECT_EQ(g_startedProgram, QString("dpkg"));
 }
 
@@ -425,11 +426,12 @@ TEST_F(AptInstaller_UT, IsArchMatched_AllArch_ReturnsTrue)
 
     AptInstaller installer;
 
-    // Arrange
+    // Arrange: regular-file guard needs an existing file before dpkg is queried
+    const QString path = makeFile("ut.deb", "x");
     g_processOutput = "Package: foo\nArchitecture: all\n";
     // Act
     // Assert
-    EXPECT_TRUE(installer.isArchMatched(m_dir->filePath("ut.deb")));
+    EXPECT_TRUE(installer.isArchMatched(path));
     EXPECT_EQ(g_startedProgram, QString("dpkg"));
 }
 
@@ -444,12 +446,13 @@ TEST_F(AptInstaller_UT, IsArchMatched_MatchedArch_ReturnsTrue)
 
     AptInstaller installer;
 
-    // Arrange
+    // Arrange: regular-file guard needs an existing file before dpkg is queried
+    const QString path = makeFile("ut.deb", "x");
     g_processOutput = QString("Package: foo\nArchitecture: %1\n")
                               .arg(QSysInfo::currentCpuArchitecture()).toUtf8();
     // Act
     // Assert
-    EXPECT_TRUE(installer.isArchMatched(m_dir->filePath("ut.deb")));
+    EXPECT_TRUE(installer.isArchMatched(path));
     EXPECT_EQ(g_startedProgram, QString("dpkg"));
 }
 
@@ -464,11 +467,12 @@ TEST_F(AptInstaller_UT, IsArchMatched_UnmatchedArch_ReturnsFalse)
 
     AptInstaller installer;
 
-    // Arrange
+    // Arrange: regular-file guard needs an existing file before dpkg is queried
+    const QString path = makeFile("ut.deb", "x");
     g_processOutput = "Package: foo\nArchitecture: arm64\n";
     // Act
     // Assert
-    EXPECT_FALSE(installer.isArchMatched(m_dir->filePath("ut.deb")));
+    EXPECT_FALSE(installer.isArchMatched(path));
     EXPECT_EQ(g_startedProgram, QString("dpkg"));
 }
 
