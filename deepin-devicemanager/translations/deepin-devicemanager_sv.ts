@@ -154,7 +154,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1194"/>
         <source>Base Board Information</source>
-        <translation>Information om baskort</translation>
+        <translation>Information om moderkortet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1195"/>
@@ -559,17 +559,17 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1275"/>
         <source>Firmware</source>
-        <translation>Inbyggd programvara</translation>
+        <translation>Fast programvara</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1276"/>
         <source>Firmware Revision</source>
-        <translation>Revision av inbyggd programvara</translation>
+        <translation>Revision av den fasta programvaran</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1277"/>
         <source>Firmware Version</source>
-        <translation>Version av inbyggd programvara</translation>
+        <translation>Version av den fasta programvaran</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1278"/>
@@ -901,7 +901,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1343"/>
         <source>Memory Operating Mode Capability</source>
-        <translation>Stöd för minnesdriftlägen</translation>
+        <translation>Stöd för minnets driftlägen</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1344"/>
@@ -983,7 +983,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1361"/>
         <source>Non-Volatile Size</source>
-        <translation>Icke-flyktig storlek</translation>
+        <translation>Icke-flyktig kapacitet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1362"/>
@@ -1218,7 +1218,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1408"/>
         <source>SCO MTU</source>
-        <translation>SCO MTU</translation>
+        <translation>SCO-MTU</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1409"/>
