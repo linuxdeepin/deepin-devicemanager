@@ -911,7 +911,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1345"/>
         <source>Memory Subsystem Controller Product ID</source>
-        <translation>Produkt-ID för styrkretsen i minnesundersystemet</translation>
+        <translation>Produkt-ID för styrenheten i minnesundersystemet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1346"/>
@@ -947,7 +947,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1354"/>
         <source>Module Product ID</source>
-        <translation>Produkt-ID för modul</translation>
+        <translation>Produkt-ID för modulen</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1355"/>
@@ -983,7 +983,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1361"/>
         <source>Non-Volatile Size</source>
-        <translation>Icke-flyktig kapacitet</translation>
+        <translation>Icke-flyktig storlek</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1362"/>
@@ -2602,7 +2602,7 @@
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="142"/>
         <source>The device will be unavailable after the driver uninstallation</source>
-        <translation>Enheten blir otillgänglig efter att drivrutinen har avinstallerats</translation>
+        <translation>Enheten blir otillgänglig när drivrutinen har avinstallerats</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="146"/>
@@ -2993,7 +2993,7 @@
         <location filename="../src/Page/PageSingleInfo.cpp" line="348"/>
         <location filename="../src/Page/PageSingleInfo.cpp" line="368"/>
         <source>Failed to disable it: unable to get the device SN</source>
-        <translation>Det gick inte att inaktivera: kunde inte hämta enhetens serienummer</translation>
+        <translation>Det gick inte att inaktivera enheten: serienumret kunde inte hämtas</translation>
     </message>
     <message>
         <location filename="../src/Page/PageSingleInfo.cpp" line="353"/>
@@ -3371,7 +3371,7 @@
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="178"/>
         <source>Download speed: %1 Downloaded %2/%3</source>
-        <translation>Hämtningshastighet: %1 Hämtat %2/%3</translation>
+        <translation>Hämtningshastighet: %1 Hämtat: %2/%3</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="229"/>
@@ -3524,7 +3524,7 @@
     <message>
         <location filename="../src/Widget/DriverScanWidget.cpp" line="75"/>
         <source>Scanning hardware device drivers, please wait...</source>
-        <translation>Söker efter drivrutiner för maskinvaruenheter, vänta …</translation>
+        <translation>Söker efter drivrutiner för maskinvaruenheter. Vänta …</translation>
     </message>
     <message>
         <location filename="../src/Widget/DriverScanWidget.cpp" line="83"/>
