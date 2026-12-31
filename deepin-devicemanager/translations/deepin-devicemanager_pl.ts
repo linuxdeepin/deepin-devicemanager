@@ -379,7 +379,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1239"/>
         <source>Design Voltage</source>
-        <translation>Napięcie obliczeniowe</translation>
+        <translation>Napięcie projektowe</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1240"/>
@@ -429,7 +429,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1249"/>
         <source>Discovering</source>
-        <translation>Odkrywanie</translation>
+        <translation>Wyszukiwanie</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1250"/>
@@ -444,7 +444,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1252"/>
         <source>Display Ratio</source>
-        <translation>Współczynnik wyświetlania</translation>
+        <translation>Proporcje ekranu</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1253"/>
@@ -459,7 +459,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1255"/>
         <source>Driver Activation Cmd</source>
-        <translation>Aktywacja sterownika Cmd</translation>
+        <translation>Komenda aktywacji sterownika</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1256"/>
@@ -804,7 +804,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1324"/>
         <source>Location In Chassis</source>
-        <translation>Miejsce w obudowie</translation>
+        <translation>Gniazdo w obudowie</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1325"/>
@@ -947,7 +947,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1354"/>
         <source>Module Product ID</source>
-        <translation>ID modułu produktu</translation>
+        <translation>ID produktu modułu</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1355"/>
@@ -1028,7 +1028,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1370"/>
         <source>Pairable</source>
-        <translation>Parowanie</translation>
+        <translation>Możliwość parowania</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1371"/>
@@ -1274,7 +1274,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1419"/>
         <source>Slot</source>
-        <translation>Miejsce</translation>
+        <translation>Gniazdo</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1420"/>
@@ -2307,7 +2307,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="279"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="310"/>
         <source>Camera</source>
-        <translation>Aparat</translation>
+        <translation>Kamera</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="284"/>
@@ -2404,7 +2404,7 @@
     <message>
         <location filename="../src/GenerateDevice/GetInfoPool.cpp" line="116"/>
         <source>Loading Network Adapter Info...</source>
-        <translation>Wczytywanie informacji o adapterze sieciowym...</translation>
+        <translation>Wczytywanie informacji o karcie sieciowej...</translation>
     </message>
 </context>
 <context>
@@ -3147,7 +3147,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1845"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1882"/>
         <source>No network adapter found</source>
-        <translation>Nie znaleziono adaptera sieciowego</translation>
+        <translation>Nie znaleziono karty sieciowej</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1788"/>
@@ -3272,7 +3272,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1853"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1890"/>
         <source>Camera</source>
-        <translation>Aparat</translation>
+        <translation>Kamera</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1795"/>
@@ -3280,7 +3280,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1853"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1890"/>
         <source>No camera found</source>
-        <translation>Nie znaleziono aparatu</translation>
+        <translation>Nie znaleziono kamery</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1796"/>
@@ -3619,7 +3619,7 @@
     <message>
         <location filename="../src/Tool/commontools.cpp" line="59"/>
         <source>Wireless network adapter</source>
-        <translation>Adapter sieci bezprzewodowej</translation>
+        <translation>Karta sieci bezprzewodowej</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="79"/>
