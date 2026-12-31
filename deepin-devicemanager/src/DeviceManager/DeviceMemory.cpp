@@ -96,6 +96,8 @@ bool DeviceMemory::setInfoFromDmidecode(const QMap<QString, QString> &mapInfo)
     setAttribute(mapInfo, "Type", m_Type);
     if (m_Type == "<OUT OF SPEC>")
         m_Type = "";
+    if (m_Type == "LPDDR5x" && Common::isSpecailAPlatform())
+        m_Type = "LPDDR5X";
 
     // 获取其他属性
     getOtherMapInfo(mapInfo);

@@ -57,6 +57,7 @@ public:
     static QString tomlFilesNameGet();
     static void tomlFilesNameSet(const QString &name);
     static bool isHwPlatform();
+    static bool isSpecailAPlatform();
 
     /**
      * @brief specialComType
