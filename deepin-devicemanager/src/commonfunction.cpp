@@ -224,6 +224,15 @@ bool Common::isHwPlatform()
     return true;
 }
 
+bool Common::isSpecailAPlatform()
+{
+    if (specialComType == kSpecialType5
+            || specialComType == kSpecialType9
+            || specialComType == kSpecialType10)
+        return true;
+    return false;
+}
+
 QString Common::tomlFilesNameGet()
 {
     return tomlFilesName;
