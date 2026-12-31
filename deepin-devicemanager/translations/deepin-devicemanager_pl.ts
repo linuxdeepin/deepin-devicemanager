@@ -144,7 +144,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1192"/>
         <source>Auto Negotiation</source>
-        <translation>Auto Negotiation</translation>
+        <translation>Autonegocjacja</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1193"/>
@@ -314,7 +314,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1226"/>
         <source>CPU implementer</source>
-        <translation>Realizator CPU</translation>
+        <translation>Projektant CPU</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1227"/>
@@ -714,7 +714,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1306"/>
         <source>job-priority</source>
-        <translation>priorytet-pracy</translation>
+        <translation>priorytet-zadania</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1307"/>
@@ -906,12 +906,12 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1344"/>
         <source>Memory Subsystem Controller Manufacturer ID</source>
-        <translation>ID producenta kontrolera pamięci podsystemu</translation>
+        <translation>ID producenta kontrolera podsystemu pamięci</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1345"/>
         <source>Memory Subsystem Controller Product ID</source>
-        <translation>ID kontrolera pamięci podsystemu</translation>
+        <translation>ID kontrolera podsystemu pamięci</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1346"/>
@@ -1118,7 +1118,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1388"/>
         <source>printer-state-reasons</source>
-        <translation>stan-drukarki</translation>
+        <translation>przyczyny-stanu-drukarki</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1389"/>
@@ -2369,7 +2369,7 @@
     <message>
         <location filename="../src/GenerateDevice/GetInfoPool.cpp" line="101"/>
         <source>Loading CD-ROM Info...</source>
-        <translation>Wczytywanie informacji o płycie CD-ROM...</translation>
+        <translation>Wczytywanie informacji o napędzie CD-ROM...</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/GetInfoPool.cpp" line="106"/>
@@ -3296,7 +3296,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1854"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1891"/>
         <source>No CD-ROM found</source>
-        <translation>Nie znaleziono dysku CD-ROM</translation>
+        <translation>Nie znaleziono napędu CD-ROM</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1797"/>
@@ -3401,7 +3401,7 @@
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="364"/>
         <source>Download speed: %1</source>
-        <translation>Prędkość pobierania %1</translation>
+        <translation>Prędkość pobierania: %1</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="407"/>
@@ -3699,7 +3699,7 @@
     <message>
         <location filename="../src/Tool/commontools.cpp" line="97"/>
         <source>Failed to get driver files</source>
-        <translation>Nie udało się zdobyć plików sterownika</translation>
+        <translation>Nie udało się pobrać plików sterownika</translation>
     </message>
     <message>
         <location filename="../src/Widget/driveritem.cpp" line="272"/>
