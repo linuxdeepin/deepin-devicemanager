@@ -349,7 +349,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1233"/>
         <source>daemon-version</source>
-        <translation>wersja-daemon</translation>
+        <translation>wersja-daemona</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1234"/>
@@ -1088,7 +1088,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1382"/>
         <source>print-color-mode</source>
-        <translation>tryb-kolorowego-wydruku</translation>
+        <translation>tryb-koloru-wydruku</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1383"/>
@@ -1128,7 +1128,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1390"/>
         <source>printer-uri-supported</source>
-        <translation>drukarka-uri-wspierane</translation>
+        <translation>wspierane-uri-drukarki</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1391"/>
