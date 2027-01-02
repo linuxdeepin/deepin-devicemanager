@@ -2235,7 +2235,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="190"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="298"/>
         <source>Display Adapter</source>
-        <translation>Anzeigeadapter</translation>
+        <translation>Grafikanbindung</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="196"/>
@@ -2271,7 +2271,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="233"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="304"/>
         <source>Network Adapter</source>
-        <translation>Netzwerkadapter</translation>
+        <translation>Netzwerkanbindung</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="246"/>
@@ -2404,7 +2404,7 @@
     <message>
         <location filename="../src/GenerateDevice/GetInfoPool.cpp" line="116"/>
         <source>Loading Network Adapter Info...</source>
-        <translation>Netzwerkadapter-Info wird geladen ...</translation>
+        <translation>Netzwerkanbindung-Info wird geladen ...</translation>
     </message>
 </context>
 <context>
@@ -2506,7 +2506,7 @@
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="635"/>
         <source>Display Adapter</source>
-        <translation>Anzeigeadapter</translation>
+        <translation>Grafikanbindung</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="639"/>
@@ -2516,7 +2516,7 @@
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="643"/>
         <source>Network Adapter</source>
-        <translation>Netzwerkadapter</translation>
+        <translation>Netzwerkanbindung</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="649"/>
@@ -3105,7 +3105,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1880"/>
         <location filename="../src/Page/PageDriverManager.cpp" line="776"/>
         <source>Display Adapter</source>
-        <translation>Anzeigeadapter</translation>
+        <translation>Grafikanbindung</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1785"/>
@@ -3139,7 +3139,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1882"/>
         <location filename="../src/Page/PageDriverManager.cpp" line="785"/>
         <source>Network Adapter</source>
-        <translation>Netzwerkadapter</translation>
+        <translation>Netzwerkanbindung</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1787"/>
@@ -3147,7 +3147,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1845"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1882"/>
         <source>No network adapter found</source>
-        <translation>Kein Netzwerkadapter gefunden</translation>
+        <translation>Keine Netzwerkanbindung gefunden</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1788"/>
@@ -3604,7 +3604,7 @@
     <message>
         <location filename="../src/Tool/commontools.cpp" line="51"/>
         <source>Display adapter</source>
-        <translation>Anzeigeadapter</translation>
+        <translation>Grafikanbindung</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="53"/>
@@ -3614,12 +3614,12 @@
     <message>
         <location filename="../src/Tool/commontools.cpp" line="55"/>
         <source>Network adapter</source>
-        <translation>Netzwerkadapter</translation>
+        <translation>Netzwerkanbindung</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="59"/>
         <source>Wireless network adapter</source>
-        <translation>Drahtloser Netzwerkadapter</translation>
+        <translation>WLAN-Karte</translation>
     </message>
     <message>
         <location filename="../src/Tool/commontools.cpp" line="79"/>
