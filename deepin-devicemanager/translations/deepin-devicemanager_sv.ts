@@ -134,7 +134,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1190"/>
         <source>Array Handle</source>
-        <translation>Arrayreferens</translation>
+        <translation>Referens till minnesmatris</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1191"/>
@@ -144,17 +144,17 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1192"/>
         <source>Auto Negotiation</source>
-        <translation>Automatisk förhandling</translation>
+        <translation>Automatisk förhandling av länkhastighet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1193"/>
         <source>Bank Locator</source>
-        <translation>Minnesbankens placering</translation>
+        <translation>Minnesbankens position</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1194"/>
         <source>Base Board Information</source>
-        <translation>Information om baskort</translation>
+        <translation>Information om moderkortet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1195"/>
@@ -179,7 +179,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1199"/>
         <source>Board name</source>
-        <translation>Kortnamn</translation>
+        <translation>Kortets namn</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1200"/>
@@ -194,7 +194,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1202"/>
         <source>Broadcast</source>
-        <translation>Utsändning</translation>
+        <translation>Sändning</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1203"/>
@@ -314,7 +314,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1226"/>
         <source>CPU implementer</source>
-        <translation>CPU-implementerare</translation>
+        <translation>CPU-tillverkare</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1227"/>
@@ -374,7 +374,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1238"/>
         <source>Design Capacity</source>
-        <translation>Nominell kapacitet</translation>
+        <translation>Konstruktionskapacitet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1239"/>
@@ -424,7 +424,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1248"/>
         <source>Discoverable</source>
-        <translation>Synlig</translation>
+        <translation>Upptäckbar</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1249"/>
@@ -564,12 +564,12 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1276"/>
         <source>Firmware Revision</source>
-        <translation>Revision av fast programvara</translation>
+        <translation>Revision av den fasta programvaran</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1277"/>
         <source>Firmware Version</source>
-        <translation>Version av fast programvara</translation>
+        <translation>Version av den fasta programvaran</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1278"/>
@@ -809,7 +809,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1325"/>
         <source>Locator</source>
-        <translation>Minnesplats</translation>
+        <translation>Placering</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1326"/>
@@ -870,7 +870,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1337"/>
         <source>Maximum Rate</source>
-        <translation>Högsta hastighet</translation>
+        <translation>Högsta överföringshastighet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1338"/>
@@ -901,7 +901,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1343"/>
         <source>Memory Operating Mode Capability</source>
-        <translation>Stöd för minnesdriftlägen</translation>
+        <translation>Stöd för minnets driftlägen</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1344"/>
@@ -911,7 +911,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1345"/>
         <source>Memory Subsystem Controller Product ID</source>
-        <translation>Produkt-ID för styrkretsen i minnesundersystemet</translation>
+        <translation>Produkt-ID för styrenheten i minnesundersystemet</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1346"/>
@@ -947,7 +947,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1354"/>
         <source>Module Product ID</source>
-        <translation>Produkt-ID för modul</translation>
+        <translation>Produkt-ID för modulen</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1355"/>
@@ -983,7 +983,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1361"/>
         <source>Non-Volatile Size</source>
-        <translation>Icke-flyktig kapacitet</translation>
+        <translation>Icke-flyktig storlek</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1362"/>
@@ -1058,7 +1058,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1376"/>
         <source>Physical Memory Array</source>
-        <translation>Minnesuppsättning</translation>
+        <translation>Fysisk minnesuppsättning</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1377"/>
@@ -1073,7 +1073,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1379"/>
         <source>power supply</source>
-        <translation>power supply</translation>
+        <translation>Nätaggregat</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1380"/>
@@ -1193,7 +1193,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1403"/>
         <source>Runtime Size</source>
-        <translation>Storlek under körning</translation>
+        <translation>Storlek vid körning</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1404"/>
@@ -1218,7 +1218,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1408"/>
         <source>SCO MTU</source>
-        <translation>SCO MTU</translation>
+        <translation>SCO-MTU</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1409"/>
@@ -1233,7 +1233,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1411"/>
         <source>Serial ID</source>
-        <translation>Serienummer</translation>
+        <translation>Serie-ID</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1412"/>
@@ -1248,7 +1248,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1414"/>
         <source>Set</source>
-        <translation>Uppställning</translation>
+        <translation>Uppsättning</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1415"/>
@@ -1274,7 +1274,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1419"/>
         <source>Slot</source>
-        <translation>Plats</translation>
+        <translation>Kortplats</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1420"/>
@@ -1299,7 +1299,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1424"/>
         <source>Stepping</source>
-        <translation>CPU-revision</translation>
+        <translation>Stegning</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1425"/>
@@ -1309,7 +1309,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1426"/>
         <source>SubVendor</source>
-        <translation>Undertillverkare</translation>
+        <translation>Underleverantör</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1427"/>
@@ -1319,7 +1319,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1428"/>
         <source>Support Resolution</source>
-        <translation>Upplösningar som stöds</translation>
+        <translation>Upplösning som stöds</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1429"/>
@@ -1339,12 +1339,12 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1432"/>
         <source>technology</source>
-        <translation>technology</translation>
+        <translation>teknik</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1433"/>
         <source>temperature</source>
-        <translation>temperature</translation>
+        <translation>temperatur</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1434"/>
@@ -1354,7 +1354,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1435"/>
         <source>Thermal State</source>
-        <translation>Termiskt tillstånd</translation>
+        <translation>Värmetillstånd</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1436"/>
@@ -1375,7 +1375,7 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1439"/>
         <source>Type Detail</source>
-        <translation>Typdetalj</translation>
+        <translation>Typinformation</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1440"/>
@@ -1426,12 +1426,12 @@
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1449"/>
         <source>Volatile Size</source>
-        <translation>Flyktig kapacitet</translation>
+        <translation>Flyktig storlek</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1450"/>
         <source>voltage</source>
-        <translation>voltage</translation>
+        <translation>spänning</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceInfo.cpp" line="1451"/>
@@ -2162,7 +2162,7 @@
     <message>
         <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1550"/>
         <source>CPU(s)</source>
-        <translation>CPU:er</translation>
+        <translation>Processorer</translation>
     </message>
     <message>
         <location filename="../src/GenerateDevice/DeviceGenerator.cpp" line="1552"/>
@@ -2602,7 +2602,7 @@
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="142"/>
         <source>The device will be unavailable after the driver uninstallation</source>
-        <translation>Enheten blir otillgänglig efter att drivrutinen har avinstallerats</translation>
+        <translation>Enheten blir otillgänglig när drivrutinen har avinstallerats</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="146"/>
@@ -2667,12 +2667,12 @@
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="275"/>
         <source>Broken package</source>
-        <translation>Trasigt paket</translation>
+        <translation>Skadat paket</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="280"/>
         <source>Unmatched package architecture</source>
-        <translation>Paketarkitekturen stämmer inte överens</translation>
+        <translation>Paketarkitekturen stämmer inte</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverControl.cpp" line="286"/>
@@ -2828,7 +2828,7 @@
     <message>
         <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="133"/>
         <source>Backup Version</source>
-        <translation>Säkerhetskopierad version</translation>
+        <translation>Säkerhetskopians version</translation>
     </message>
     <message>
         <location filename="../src/Page/PageDriverRestoreInfo.cpp" line="134"/>
@@ -2910,7 +2910,7 @@
     <message>
         <location filename="../src/Page/PageMultiInfo.cpp" line="244"/>
         <source>Failed to disable it: unable to get the device SN</source>
-        <translation>Det gick inte att inaktivera: kunde inte hämta enhetens serienummer</translation>
+        <translation>Det gick inte att inaktivera enheten: enhetens serienummer kunde inte hämtas</translation>
     </message>
     <message>
         <location filename="../src/Page/PageMultiInfo.cpp" line="271"/>
@@ -2993,7 +2993,7 @@
         <location filename="../src/Page/PageSingleInfo.cpp" line="348"/>
         <location filename="../src/Page/PageSingleInfo.cpp" line="368"/>
         <source>Failed to disable it: unable to get the device SN</source>
-        <translation>Det gick inte att inaktivera: kunde inte hämta enhetens serienummer</translation>
+        <translation>Det gick inte att inaktivera enheten: serienumret kunde inte hämtas</translation>
     </message>
     <message>
         <location filename="../src/Page/PageSingleInfo.cpp" line="353"/>
@@ -3350,7 +3350,7 @@
     <message>
         <location filename="../src/Widget/GetDriverPathWidget.cpp" line="64"/>
         <source>Search for drivers in this path</source>
-        <translation>Sök efter drivrutiner i denna sökväg</translation>
+        <translation>Sök efter drivrutiner i den här sökvägen</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="117"/>
@@ -3361,7 +3361,7 @@
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="123"/>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="410"/>
         <source>Time checked: %1</source>
-        <translation>Kontrollerad tid: %1</translation>
+        <translation>Kontrolltid: %1</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="176"/>
@@ -3371,7 +3371,7 @@
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="178"/>
         <source>Download speed: %1 Downloaded %2/%3</source>
-        <translation>Hämtningshastighet: %1 Hämtat %2/%3</translation>
+        <translation>Hämtningshastighet: %1 Hämtat: %2/%3</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="229"/>
@@ -3396,7 +3396,7 @@
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="362"/>
         <source>Network error. Reconnecting...</source>
-        <translation>Nätverksfel. Återansluter...</translation>
+        <translation>Nätverksfel. Ansluter igen…</translation>
     </message>
     <message>
         <location filename="../src/Widget/DetectedStatusWidget.cpp" line="364"/>
@@ -3524,7 +3524,7 @@
     <message>
         <location filename="../src/Widget/DriverScanWidget.cpp" line="75"/>
         <source>Scanning hardware device drivers, please wait...</source>
-        <translation>Söker efter drivrutiner för maskinvaruenheter, vänta …</translation>
+        <translation>Söker efter drivrutiner för maskinvaruenheter. Vänta …</translation>
     </message>
     <message>
         <location filename="../src/Widget/DriverScanWidget.cpp" line="83"/>
