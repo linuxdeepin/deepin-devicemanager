@@ -2241,7 +2241,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="196"/>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="299"/>
         <source>Sound Adapter</source>
-        <translation>Sound Adapter</translation>
+        <translation>Soundkarte</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="202"/>
@@ -2481,7 +2481,7 @@
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="385"/>
         <source>Device Manager</source>
-        <translation>Geräteverwaltung</translation>
+        <translation>Hardware-Info</translation>
     </message>
     <message>
         <location filename="../src/Page/MainWindow.cpp" line="462"/>
@@ -3156,7 +3156,7 @@
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1883"/>
         <location filename="../src/Page/PageDriverManager.cpp" line="779"/>
         <source>Sound Adapter</source>
-        <translation>Sound Adapter</translation>
+        <translation>Soundkarte</translation>
     </message>
     <message>
         <location filename="../src/DeviceManager/DeviceManager.cpp" line="1788"/>
@@ -3325,12 +3325,12 @@
         <location filename="../src/main.cpp" line="98"/>
         <location filename="../src/main.cpp" line="100"/>
         <source>Device Manager</source>
-        <translation>Geräteverwaltung</translation>
+        <translation>Hardware-Info</translation>
     </message>
     <message>
         <location filename="../src/main.cpp" line="101"/>
         <source>Device Manager is a handy tool for viewing hardware information and managing the devices.</source>
-        <translation>Geräteverwaltung ist ein praktisches Werkzeug zur Anzeige von Hardware-Informationen und zur Verwaltung der Geräte.</translation>
+        <translation>Hardware-Info ist ein praktisches Werkzeug zur Anzeige von Hardware-Informationen und zur Verwaltung der Geräte.</translation>
     </message>
     <message>
         <location filename="../src/main.cpp" line="194"/>
